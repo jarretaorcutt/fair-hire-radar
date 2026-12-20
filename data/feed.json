@@ -1765,8 +1765,8 @@
    "code": "NH",
    "name": "New Hampshire",
    "url": "https://fair-hire-radar.netlify.app/states/new-hampshire/",
-   "verified": 4,
-   "needs_check": 0,
+   "verified": 3,
+   "needs_check": 1,
    "updated": "2026-12-20",
    "resources": [
     {
@@ -7077,7 +7077,7 @@
    "employer": "North Branch Construction",
    "place": "Concord, NH",
    "kind": "general contractor",
-   "status": "verified",
+   "status": "needs_check",
    "quote": "People with a criminal record are encouraged to apply.",
    "proof_url": "https://www.northbranch.net/employment",
    "evidence_date": "",

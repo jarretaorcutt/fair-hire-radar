@@ -73,12 +73,15 @@ def main():
     tally, problems, blocked = {}, [], []
     for r, result, code in results:
         c = checks.setdefault(r["ledger_id"], {})
+        prev = c.get("last_try")  # a hand run in the same week must not count as another week
+        new_week = not prev or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(prev)).days >= 6
         c["last_try"], c["last_result"] = TODAY, result
         tally[result] = tally.get(result, 0) + 1
         if result == "ok":
             c["last_ok"], c["blocked_weeks"] = TODAY, 0
         elif result in ("blocked", "pdf", "thin"):
-            c["blocked_weeks"] = c.get("blocked_weeks", 0) + 1
+            if new_week or not c.get("blocked_weeks"):
+                c["blocked_weeks"] = c.get("blocked_weeks", 0) + 1
             why = {"blocked": f"could not open (HTTP {code})", "pdf": "PDF, confirm by hand or with AI", "thin": "page loads its text with JavaScript, confirm in a browser or with AI"}[result]
             (problems if c["blocked_weeks"] >= 3 else blocked).append((r, f"{why}, {c['blocked_weeks']} week(s) running"))
         else:

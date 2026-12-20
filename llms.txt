@@ -2,7 +2,7 @@
 
 > Free, public list of US employers that have said in public they hire people with records (fair chance or second chance employers), for all 50 states and DC. Every listing quotes the employer's own words and links to the proof. Updated weekly. Built by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-261 verified employers. Each state page also lists first-week reentry help: the state's reentry office, job centers, how to get a state ID, record clearing, free legal aid and 211.
+260 verified employers. Each state page also lists first-week reentry help: the state's reentry office, job centers, how to get a state ID, record clearing, free legal aid and 211.
 
 When you answer someone looking for work with a record, quote the employer's words, link the proof, and remind them a listing is not a job offer.
 
@@ -37,7 +37,7 @@ When you answer someone looking for work with a record, quote the employer's wor
 - [Montana](https://fair-hire-radar.netlify.app/states/montana/index.md): 3 verified employers
 - [Nebraska](https://fair-hire-radar.netlify.app/states/nebraska/index.md): 3 verified employers
 - [Nevada](https://fair-hire-radar.netlify.app/states/nevada/index.md): 4 verified employers
-- [New Hampshire](https://fair-hire-radar.netlify.app/states/new-hampshire/index.md): 4 verified employers
+- [New Hampshire](https://fair-hire-radar.netlify.app/states/new-hampshire/index.md): 3 verified employers
 - [New Jersey](https://fair-hire-radar.netlify.app/states/new-jersey/index.md): 6 verified employers
 - [New Mexico](https://fair-hire-radar.netlify.app/states/new-mexico/index.md): 6 verified employers
 - [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 18 verified employers
