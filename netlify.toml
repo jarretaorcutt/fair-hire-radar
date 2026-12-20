@@ -2,6 +2,8 @@
 # (.github/workflows/weekly.yml) rebuilds the pages and commits them, and each commit republishes the site.
 [build]
   publish = "."
+  # Say so plainly, or Netlify guesses a framework from config.json and tries to run Hugo.
+  command = "echo Static site, nothing to build"
 
 # Let AI assistants and other sites read the data files.
 [[headers]]
