@@ -1,14 +1,14 @@
 # Fair chance jobs in South Carolina
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 South Carolina employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Soteria at Work (Soteria CDC)** (employer network and job training; Greenville, SC). Their words: "Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training." Proof: https://www.soteriacdc.org/programs . Last checked 2026-12-19.
+- **Soteria at Work (Soteria CDC)** (employer network and job training; Greenville, SC). Their words: "Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training." Proof: https://www.soteriacdc.org/programs . Last checked 2026-12-20.
 - **Turn90** (employer; North Charleston, SC). Their words: "We intentionally hire people with the longest criminal records, violent charges, no work history" Proof: https://turnninety.com/wp-content/uploads/2025/02/Issued-Audited-Financial-Statements-Turn-90-for-the-year-ended-December-31-2023.pdf . Last checked 2026-12-19.
-- **JUMPSTART Landscaping (JUMPSTART SC)** (landscaping; Spartanburg, SC). Their words: "One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed" Proof: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc . Last checked 2026-12-19.
+- **JUMPSTART Landscaping (JUMPSTART SC)** (landscaping; Spartanburg, SC). Their words: "One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed" Proof: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc . Last checked 2026-12-20.
 
 ## First week home
 

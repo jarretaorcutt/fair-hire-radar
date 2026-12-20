@@ -1,16 +1,16 @@
 # Fair chance jobs in Rhode Island
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 5 Rhode Island employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Feast & Fettle** (catering company; East Providence, RI). Their words: "At Feast & Fettle, we proudly hire justice-involved individuals as we partner with a non-profit organization, OpenDoors of Rhode Island." Proof: https://www.linkedin.com/posts/feast-fettle_at-feast-fettle-we-proudly-hire-justice-involved-activity-7006009453279891457-h5Vn . Last checked 2026-12-19.
-- **Down the Road Movers** (moving company; Providence, RI). Their words: "Down the Road Movers is a Black-owned moving company founded by and for formerly incarcerated people." Proof: https://downtheroadmovers.org/mission . Last checked 2026-12-19.
-- **Garden Time** (urban greening nonprofit; Providence, RI). Their words: "Canopy Crew—staffed by program graduates—cares for young street trees and urban orchards, improving city green spaces while building long-term careers." Proof: https://www.gardentime.us/ . Last checked 2026-12-19.
-- **Lifespan / Brown University Health (Pathway to Employment)** (health system; Providence, RI). Their words: "Pathway to Employment, a program for justice-involved individuals, accepted 11 students into its first class, of which Stephanie D. was one. Eight students graduated and all of them received job offers." Proof: https://pocfoundation.com/lifespan-workforce-development/ . Last checked 2026-12-19.
-- **OpenDoors (and OpenDoors Trucking LLC)** (transitional freight trucking; Providence, RI). Their words: "Receive referrals to OpenDoors Trucking, our transitional employment freight company" Proof: https://opendoorsri.org/employment-services . Last checked 2026-12-19.
+- **Feast & Fettle** (catering company; East Providence, RI). Their words: "At Feast & Fettle, we proudly hire justice-involved individuals as we partner with a non-profit organization, OpenDoors of Rhode Island." Proof: https://www.linkedin.com/posts/feast-fettle_at-feast-fettle-we-proudly-hire-justice-involved-activity-7006009453279891457-h5Vn . Last checked 2026-12-20.
+- **Down the Road Movers** (moving company; Providence, RI). Their words: "Down the Road Movers is a Black-owned moving company founded by and for formerly incarcerated people." Proof: https://downtheroadmovers.org/mission . Last checked 2026-12-20.
+- **Garden Time** (urban greening nonprofit; Providence, RI). Their words: "Canopy Crew—staffed by program graduates—cares for young street trees and urban orchards, improving city green spaces while building long-term careers." Proof: https://www.gardentime.us/ . Last checked 2026-12-20.
+- **Lifespan / Brown University Health (Pathway to Employment)** (health system; Providence, RI). Their words: "Pathway to Employment, a program for justice-involved individuals, accepted 11 students into its first class, of which Stephanie D. was one. Eight students graduated and all of them received job offers." Proof: https://pocfoundation.com/lifespan-workforce-development/ . Last checked 2026-12-20.
+- **OpenDoors (and OpenDoors Trucking LLC)** (transitional freight trucking; Providence, RI). Their words: "Receive referrals to OpenDoors Trucking, our transitional employment freight company" Proof: https://opendoorsri.org/employment-services . Last checked 2026-12-20.
 
 ## First week home
 

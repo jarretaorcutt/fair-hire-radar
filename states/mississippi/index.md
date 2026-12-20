@@ -1,14 +1,14 @@
 # Fair chance jobs in Mississippi
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Mississippi employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Bracken Construction Company / Bracken Equipment Company** (construction and equipment rental; Columbus, MS). Their words: "Kevin Goza, vice president of Bracken Construction and Bracken Equipment Company, has seen what it looks like to employ inmates in a work-release program and those who have recently been released." Proof: https://www.wlbt.com/2026/04/18/mississippi-employers-embrace-second-chance-hiring-workers-with-criminal-records/ . Last checked 2026-12-19.
-- **Crews, Ferrell & Associates (Shipyard Labor)** (shipyard labor contractor; Gulf Coast, MS). Their words: "To help reduce recidivism along the Gulf Coast, we focus many of our resources on hiring and training formerly incarcerated individuals." Proof: https://msapprenticeship.works/map-supports-crews-and-ferrell-in-launching-their-first-ra-program/ . Last checked 2026-12-19.
-- **Goodwill Industries Of Mississippi** (nonprofit thrift stores and job training; Ridgeland, MS). Their words: "Walker started working for Goodwill when he completed his sentence eight years ago." Proof: https://www.wapt.com/article/new-program-aims-to-help-convicts-reenter-workforce-after-release/36321394 . Last checked 2026-12-19.
+- **Bracken Construction Company / Bracken Equipment Company** (construction and equipment rental; Columbus, MS). Their words: "Kevin Goza, vice president of Bracken Construction and Bracken Equipment Company, has seen what it looks like to employ inmates in a work-release program and those who have recently been released." Proof: https://www.wlbt.com/2026/04/18/mississippi-employers-embrace-second-chance-hiring-workers-with-criminal-records/ . Last checked 2026-12-20.
+- **Crews, Ferrell & Associates (Shipyard Labor)** (shipyard labor contractor; Gulf Coast, MS). Their words: "To help reduce recidivism along the Gulf Coast, we focus many of our resources on hiring and training formerly incarcerated individuals." Proof: https://msapprenticeship.works/map-supports-crews-and-ferrell-in-launching-their-first-ra-program/ . Last checked 2026-12-20.
+- **Goodwill Industries Of Mississippi** (nonprofit thrift stores and job training; Ridgeland, MS). Their words: "Walker started working for Goodwill when he completed his sentence eight years ago." Proof: https://www.wapt.com/article/new-program-aims-to-help-convicts-reenter-workforce-after-release/36321394 . Last checked 2026-12-20.
 
 ## First week home
 

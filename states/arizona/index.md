@@ -6,11 +6,11 @@ Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 
 ## Employers
 
-- **Awake Window & Door Co.** (window and door manufacturing; Gilbert, AZ). Their words: "More than half of our workforce is made up of people who were formerly incarcerated" Proof: https://www.linkedin.com/posts/awake-window-door-co_what-hiring-someone-who-served-20-years-in-activity-7419421571305402369-EE96 . Last checked 2026-12-19.
+- **Awake Window & Door Co.** (window and door manufacturing; Gilbert, AZ). Their words: "More than half of our workforce is made up of people who were formerly incarcerated" Proof: https://www.linkedin.com/posts/awake-window-door-co_what-hiring-someone-who-served-20-years-in-activity-7419421571305402369-EE96 . Last checked 2026-12-20.
 - **Cuttin' Up Barbershop** (barbershop; Phoenix, AZ). Their words: "he hires people transitioning out of the prison system to work in his shop." Proof: https://www.abc15.com/news/uplifting-arizona/valley-barbershop-provides-fresh-cuts-for-customers-fresh-starts-for-barbers . Last checked 2026-12-20.
 - **JPMorgan Chase** (national bank; Phoenix, AZ). Their words: "JPMorgan Chase announced today it has launched a community-based hiring model in Phoenix to help remove barriers for qualified people with criminal backgrounds to secure employment at JPMorgan Chase." Proof: https://www.jpmorganchase.com/newsroom/press-releases/2022/jpmc-expands-second-chance-hiring-efforts-to-phoenix . Last checked 2026-12-20.
 - **Televerde** (sales and customer care company; Phoenix, AZ). Their words: "We welcome talent from every background—including those ready to turn a second chance into a lifelong career." Proof: https://televerde.com/about/careers/ . Last checked 2026-12-20.
-- **Hickman's Family Farms** (egg farming and processing; Tonopah, AZ). Their words: "celebrating 26 years of Reintegration Employment Success for formerly incarcerated citizens" Proof: https://hickmanseggs.com/careers/ . Last checked 2026-12-19.
+- **Hickman's Family Farms** (egg farming and processing; Tonopah, AZ). Their words: "celebrating 26 years of Reintegration Employment Success for formerly incarcerated citizens" Proof: https://hickmanseggs.com/careers/ . Last checked 2026-12-20.
 
 ## First week home
 

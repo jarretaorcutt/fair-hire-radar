@@ -7,7 +7,7 @@ Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 ## Employers
 
 - **Diesel Dogs Contracting (Diesel Dogs Trucking LLC)** (heavy equipment contracting company; Fargo, ND). Their words: "People with a criminal record are encouraged to apply." Proof: https://dieseldogs.hireclick.com/jb/heavy-equipment-operator/view/234378 . Last checked 2026-12-20.
-- **Double J Manufacturing and Repair** (metal manufacturing and repair; Gackle, ND). Their words: "Double J has often been referred to as the job for second chances." Proof: https://www.doublejmfg.com/copy-of-about . Last checked 2026-12-19.
+- **Double J Manufacturing and Repair** (metal manufacturing and repair; Gackle, ND). Their words: "Double J has often been referred to as the job for second chances." Proof: https://www.doublejmfg.com/copy-of-about . Last checked 2026-12-20.
 - **Northwest Contracting, Inc.** (heavy construction contracting; ND). Their words: "“I mean, they’re coming out,” said Northwest Contracting HR Director Keith Schmaltz, “and they’re looking for, you know, to get a second chance and find a job and hopefully make a career out of it. And we’re willing to offer that to them.”" Proof: https://www.kxnet.com/news/state-news/fair-chance-job-fair-looks-to-remedy-americas-rising-unemployment-rates/ . Last checked 2026-12-19.
 - **Pizza Hut (Veterans Mall location)** (franchise pizza restaurant; West Fargo, ND). Their words: "“She was desperate and would give felons a second chance,” Otto said." Proof: https://www.inforum.com/news/west-fargo/how-the-workforce-shortage-pushed-a-west-fargo-business-to-look-for-ex-cons-to-help . Last checked 2026-12-20.
 

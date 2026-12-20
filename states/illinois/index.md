@@ -1,16 +1,16 @@
 # Fair chance jobs in Illinois
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 5 Illinois employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
 - **Cara Collective (Cleanslate)** (social enterprise job training; Chicago, IL). Their words: "The program was created as a vehicle for individuals with significant obstacles to employment - particularly individuals with criminal backgrounds - to gain on-the-job work experience" Proof: https://caracollective.org/wp-content/uploads/2024/12/FS_2024-Final.pdf . Last checked 2026-12-19.
-- **Chicago Transit Authority (CTA)** (public transit agency; Chicago, IL). Their words: "provides jobs to returning residents, victims of abuse and others who face barriers to employment" Proof: https://www.transitchicago.com/secondchance/ . Last checked 2026-12-19.
+- **Chicago Transit Authority (CTA)** (public transit agency; Chicago, IL). Their words: "provides jobs to returning residents, victims of abuse and others who face barriers to employment" Proof: https://www.transitchicago.com/secondchance/ . Last checked 2026-12-20.
 - **Growing Home Inc.** (food production social enterprise; Chicago, IL). Their words: "Growing Home considers applications from individuals who meet all of the above qualifications, as well as those who may have been previously incarcerated, have misdemeanor or felony convictions" Proof: https://www.growinghomeinc.org/wp-content/uploads/2026/02/General-Growing-Home-Production-Assistant-Job-Description-Last-Updated-2_2_26.pdf . Last checked 2026-12-19.
 - **Mercy Housing Management Group** (affordable housing management; Chicago, IL). Their words: "Mercy Housing is a fair chance employer; while we conduct background checks for all positions, we will consider qualified applicants with arrest and conviction records." Proof: https://recruiting2.ultipro.com/MER1030MCYH/JobBoard/9dfd3499-936d-466b-bf72-845d91876d92/OpportunityDetail?opportunityId=e3cafb5e-71a6-4170-b493-69df2f2c899e . Last checked 2026-12-19.
-- **Sweet Beginnings, LLC (beelove)** (honey and body care manufacturing; Chicago, IL). Their words: "Since 2008, Sweet Beginnings has hired more than 750 people with criminal records." Proof: https://www.jpmorganchase.com/newsroom/stories/sweet-beginnings . Last checked 2026-12-19.
+- **Sweet Beginnings, LLC (beelove)** (honey and body care manufacturing; Chicago, IL). Their words: "Since 2008, Sweet Beginnings has hired more than 750 people with criminal records." Proof: https://www.jpmorganchase.com/newsroom/stories/sweet-beginnings . Last checked 2026-12-20.
 
 ## First week home
 

@@ -1,13 +1,13 @@
 # Fair chance jobs in Kentucky
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Kentucky employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **DV8 Kitchen (DV8 Vocational & Training Foundation)** (commercial kitchen and meal service; Lexington, KY). Their words: "DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work." Proof: https://www.dv8kitchen.com/ . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit; Louisville, KY). Their words: "CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years" Proof: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last checked 2026-12-19.
+- **DV8 Kitchen (DV8 Vocational & Training Foundation)** (commercial kitchen and meal service; Lexington, KY). Their words: "DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work." Proof: https://www.dv8kitchen.com/ . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit; Louisville, KY). Their words: "CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years" Proof: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last checked 2026-12-20.
 - **More Than A Bakery** (bakery; Versailles, KY). Their words: "More Than A Bakery currently employs 22 active second chance hires, representing approximately 14 percent of its workforce" Proof: https://secondchance.ky.gov/Minutes/2026-06-04%20Gov%20Council%20of%20Second%20Chance%20Employers%20Minutes.pdf . Last checked 2026-12-19.
 
 ## First week home

@@ -1,14 +1,14 @@
 # Fair chance jobs in Florida
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Florida employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
 - **The Jack Brewer Foundation** (health and reentry nonprofit; Plantation, FL). Their words: "Most staff are former justice-involved fathers trained through the program, ensuring tailored case management and mentorship." Proof: https://thejackbrewerfoundation.org/postrelease/ . Last checked 2026-12-19.
-- **Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program)** (thrift store; South Miami, FL). Their words: "Dragonfly provides a first job post-prison through our employment training program." Proof: https://dragonflythrift.org/pages/about-us-1 . Last checked 2026-12-19.
-- **Abe Brown Ministries** (faith-based workforce nonprofit; Tampa, FL). Their words: "inspHire has connected more than 1100 individuals with lived incarceration experience to meaningful employment through partnerships with 500+ businesses across Tampa Bay" Proof: https://abebrown.org/insphire-become-a-business-partner/ . Last checked 2026-12-19.
+- **Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program)** (thrift store; South Miami, FL). Their words: "Dragonfly provides a first job post-prison through our employment training program." Proof: https://dragonflythrift.org/pages/about-us-1 . Last checked 2026-12-20.
+- **Abe Brown Ministries** (faith-based workforce nonprofit; Tampa, FL). Their words: "inspHire has connected more than 1100 individuals with lived incarceration experience to meaningful employment through partnerships with 500+ businesses across Tampa Bay" Proof: https://abebrown.org/insphire-become-a-business-partner/ . Last checked 2026-12-20.
 
 ## First week home
 

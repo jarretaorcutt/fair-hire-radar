@@ -1,6 +1,6 @@
 # Fair chance jobs in Nevada
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 4 Nevada employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
@@ -8,8 +8,8 @@ Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 
 - **LadyLux Cleaning Company** (residential and commercial cleaning; Boulder City, NV). Their words: "Certified women-owned business with second-chance hiring practices supporting our community." Proof: https://www.ladyluxcleaningco.com/ . Last checked 2026-12-19.
 - **Impact Sand & Gravel (Impact Companies)** (sand and gravel; Las Vegas, NV). Their words: "We hire felons. Background history is not an automatic disqualifier at ISG." Proof: https://www.impactsandandgravel.com/careers/second-chance/ . Last checked 2026-12-19.
-- **ProMax Personnel (Las Vegas)** (staffing agency; Las Vegas, NV). Their words: "we don't think that opportunity should be taken away from anybody just because of something that might have happened in their past." Proof: https://www.fox5vegas.com/2026/09/10/recovery-friendly-job-fair-csn-connects-second-chance-seekers-with-employers/ . Last checked 2026-12-19.
-- **Marathon Truck Body** (truck body manufacturing; Reno/Sparks, NV). Their words: "Balz was telling us how successful he was in finding reliable employees through this work release program" Proof: https://www.nnbw.com/news/2024/jan/23/ncet-biz-tips-creative-solution-to-finding-employees-leads-to-inmates-turning-lives-around/ . Last checked 2026-12-19.
+- **ProMax Personnel (Las Vegas)** (staffing agency; Las Vegas, NV). Their words: "we don't think that opportunity should be taken away from anybody just because of something that might have happened in their past." Proof: https://www.fox5vegas.com/2026/09/10/recovery-friendly-job-fair-csn-connects-second-chance-seekers-with-employers/ . Last checked 2026-12-20.
+- **Marathon Truck Body** (truck body manufacturing; Reno/Sparks, NV). Their words: "Balz was telling us how successful he was in finding reliable employees through this work release program" Proof: https://www.nnbw.com/news/2024/jan/23/ncet-biz-tips-creative-solution-to-finding-employees-leads-to-inmates-turning-lives-around/ . Last checked 2026-12-20.
 
 ## First week home
 

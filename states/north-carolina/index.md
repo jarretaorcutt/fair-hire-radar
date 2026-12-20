@@ -1,17 +1,17 @@
 # Fair chance jobs in North Carolina
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 6 North Carolina employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Deep Time (Deep Time Coffee)** (coffee shop and cafe; Asheville, NC). Their words: "provides second-chance employment and support for people returning to society after incarceration" Proof: https://wlos.com/news/local/asheville-deep-time-coffee-shop-second-chance-prison-release-employment-formerly-incarcerated-sojourner-program . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) Charlotte** (reentry employment nonprofit; Charlotte, NC). Their words: "meets a community-identified need for second chance employment by providing reentry support to individuals returning home from prison" Proof: https://greenlightfund.org/organization/center-for-employment-opportunities/charlotte/ . Last checked 2026-12-19.
+- **Deep Time (Deep Time Coffee)** (coffee shop and cafe; Asheville, NC). Their words: "provides second-chance employment and support for people returning to society after incarceration" Proof: https://wlos.com/news/local/asheville-deep-time-coffee-shop-second-chance-prison-release-employment-formerly-incarcerated-sojourner-program . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) Charlotte** (reentry employment nonprofit; Charlotte, NC). Their words: "meets a community-identified need for second chance employment by providing reentry support to individuals returning home from prison" Proof: https://greenlightfund.org/organization/center-for-employment-opportunities/charlotte/ . Last checked 2026-12-20.
 - **City of Durham (Transitional Jobs Program)** (city government; Durham, NC). Their words: "offers specific programming for eligible people with criminal backgrounds/convictions" Proof: https://www.durhamnc.gov/571/Justice-Involved . Last checked 2026-12-19.
-- **D3 Delivery LLC** (moving company; Fayetteville, NC). Their words: "The first thing I say in my interviews is that having a criminal history here is not a big deal." Proof: https://abc11.com/post/second-chance-nc-business-d3-delivery-moving-company-helps-formerly-incarcerated-individuals-find-work-fayetteville/18900730/ . Last checked 2026-12-19.
-- **Benevolence Farm** (farm and reentry program; Graham, NC). Their words: "In their first jobs after prison, residents re-adjust to the workforce within a supportive community here at Benevolence Farm." Proof: https://www.benevolencefarm.org/programs . Last checked 2026-12-19.
-- **City of Winston-Salem (SOAR: Successful Outcomes After Release)** (city government; Winston-Salem, NC). Their words: "SOAR is a 6-month paid job training program for people who have been incarcerated or involved in the justice system." Proof: https://www.cityofws.org/3442/Reintegration-and-Youth-Development-Prog . Last checked 2026-12-19.
+- **D3 Delivery LLC** (moving company; Fayetteville, NC). Their words: "The first thing I say in my interviews is that having a criminal history here is not a big deal." Proof: https://abc11.com/post/second-chance-nc-business-d3-delivery-moving-company-helps-formerly-incarcerated-individuals-find-work-fayetteville/18900730/ . Last checked 2026-12-20.
+- **Benevolence Farm** (farm and reentry program; Graham, NC). Their words: "In their first jobs after prison, residents re-adjust to the workforce within a supportive community here at Benevolence Farm." Proof: https://www.benevolencefarm.org/programs . Last checked 2026-12-20.
+- **City of Winston-Salem (SOAR: Successful Outcomes After Release)** (city government; Winston-Salem, NC). Their words: "SOAR is a 6-month paid job training program for people who have been incarcerated or involved in the justice system." Proof: https://www.cityofws.org/3442/Reintegration-and-Youth-Development-Prog . Last checked 2026-12-20.
 
 ## First week home
 

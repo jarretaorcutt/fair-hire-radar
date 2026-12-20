@@ -1,16 +1,16 @@
 # Fair chance jobs in Minnesota
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 5 Minnesota employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **All Square** (restaurant; Minneapolis, MN). Their words: "The Minneapolis restaurant All Square exclusively hires formerly incarcerated people" Proof: https://www.theguardian.com/business/2025/jun/14/all-square-minneapolis-formerly-incarcerated-staff . Last checked 2026-12-19.
-- **Minuteman Press Uptown** (printing shop; Minneapolis, MN). Their words: "he incorporated that into his business hiring people with criminal records" Proof: https://spokesman-recorder.com/2026/12/17/frank-brown-minuteman-press-uptown-on-the-radar/ . Last checked 2026-12-19.
+- **All Square** (restaurant; Minneapolis, MN). Their words: "The Minneapolis restaurant All Square exclusively hires formerly incarcerated people" Proof: https://www.theguardian.com/business/2025/jun/14/all-square-minneapolis-formerly-incarcerated-staff . Last checked 2026-12-20.
+- **Minuteman Press Uptown** (printing shop; Minneapolis, MN). Their words: "he incorporated that into his business hiring people with criminal records" Proof: https://spokesman-recorder.com/2026/12/17/frank-brown-minuteman-press-uptown-on-the-radar/ . Last checked 2026-12-20.
 - **Heliene** (solar panel manufacturing; Mountain Iron, MN). Their words: "Proud Fair Chance Employer" Proof: https://heliene.com/careers/ . Last checked 2026-12-19.
-- **Heliene** (solar panel manufacturing; Rogers, MN). Their words: "Connect with over 25 fair-chance employers open to hiring justice-impacted individuals" Proof: https://www.goodwilleasterseals.org/about/blog/fair-chance-reentry-job-fair-march-10-2026 . Last checked 2026-12-19.
-- **Repowered** (electronics recycling and refurbishing; Saint Paul, MN). Their words: "participants gain real-world experience while working in electronics recycling and refurbishing operations" Proof: https://getrepowered.org/overcoming-barriers-employment-after-incarceration-made-possible/ . Last checked 2026-12-19.
+- **Heliene** (solar panel manufacturing; Rogers, MN). Their words: "Connect with over 25 fair-chance employers open to hiring justice-impacted individuals" Proof: https://www.goodwilleasterseals.org/about/blog/fair-chance-reentry-job-fair-march-10-2026 . Last checked 2026-12-20.
+- **Repowered** (electronics recycling and refurbishing; Saint Paul, MN). Their words: "participants gain real-world experience while working in electronics recycling and refurbishing operations" Proof: https://getrepowered.org/overcoming-barriers-employment-after-incarceration-made-possible/ . Last checked 2026-12-20.
 
 ## First week home
 

@@ -1,14 +1,14 @@
 # Fair chance jobs in Washington
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Washington employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Pioneer Human Services** (nonprofit social enterprise manufacturing; Seattle, WA). Their words: "In 2025, 63% of Pioneer's enterprise workforce had a conviction history and/or was in recovery." Proof: https://pioneerhumanservices.org/about/news/what-is-a-nonprofit-social-enterprise/ . Last checked 2026-12-19.
+- **Pioneer Human Services** (nonprofit social enterprise manufacturing; Seattle, WA). Their words: "In 2025, 63% of Pioneer's enterprise workforce had a conviction history and/or was in recovery." Proof: https://pioneerhumanservices.org/about/news/what-is-a-nonprofit-social-enterprise/ . Last checked 2026-12-20.
 - **Spir Candle Co.** (candle manufacturing; Seattle, WA). Their words: "employing people who typically might have a tough time finding work. That is, young men with criminal convictions." Proof: https://www.seattletimes.com/opinion/seattle-candle-company-offers-youth-far-more-than-job-skills/ . Last checked 2026-12-19.
-- **Weld Seattle (WELD Works)** (peer-led social enterprise; Seattle, WA). Their words: "Our new Employee Social Enterprise model hires participants to become WELD employees to work on peer led crews." Proof: https://weldtogether.org/2025-annual-report-page . Last checked 2026-12-19.
+- **Weld Seattle (WELD Works)** (peer-led social enterprise; Seattle, WA). Their words: "Our new Employee Social Enterprise model hires participants to become WELD employees to work on peer led crews." Proof: https://weldtogether.org/2025-annual-report-page . Last checked 2026-12-20.
 
 ## Needs a fresh check
 

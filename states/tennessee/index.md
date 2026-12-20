@@ -1,14 +1,14 @@
 # Fair chance jobs in Tennessee
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Tennessee employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Project Return (PRO Employment)** (staffing and reentry nonprofit; Chattanooga, TN). Their words: "Project Return's participants are men and women who have returned to the community after incarceration and want to work." Proof: https://projectreturninc.org/for-employers/ . Last checked 2026-12-19.
-- **Shelby County Government (Work To Break The Cycle)** (county government; Memphis, TN). Their words: "Regardless of your arrest or conviction history, Shelby County Government is looking for individuals who are ready to put their talents to work for our community." Proof: https://worktobreakthecycle.shelbycountytn.gov/ . Last checked 2026-12-19.
-- **Project Return (PRO Employment)** (reentry employment nonprofit; Nashville, TN). Their words: "participants are men and women who have returned to the community after incarceration and want to work" Proof: https://projectreturninc.org/for-employers/ . Last checked 2026-12-19.
+- **Project Return (PRO Employment)** (staffing and reentry nonprofit; Chattanooga, TN). Their words: "Project Return's participants are men and women who have returned to the community after incarceration and want to work." Proof: https://projectreturninc.org/for-employers/ . Last checked 2026-12-20.
+- **Shelby County Government (Work To Break The Cycle)** (county government; Memphis, TN). Their words: "Regardless of your arrest or conviction history, Shelby County Government is looking for individuals who are ready to put their talents to work for our community." Proof: https://worktobreakthecycle.shelbycountytn.gov/ . Last checked 2026-12-20.
+- **Project Return (PRO Employment)** (reentry employment nonprofit; Nashville, TN). Their words: "participants are men and women who have returned to the community after incarceration and want to work" Proof: https://projectreturninc.org/for-employers/ . Last checked 2026-12-20.
 
 ## Needs a fresh check
 

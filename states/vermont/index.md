@@ -6,7 +6,7 @@ Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 
 ## Employers
 
-- **Rhino Foods** (ice cream and food manufacturing; Burlington, VT). Their words: "Yes. Rhino Foods hires people with criminal records." Proof: https://secondchanceemployers.org/employer/rhino-foods . Last checked 2026-12-19.
+- **Rhino Foods** (ice cream and food manufacturing; Burlington, VT). Their words: "Yes. Rhino Foods hires people with criminal records." Proof: https://secondchanceemployers.org/employer/rhino-foods . Last checked 2026-12-20.
 - **Glavel** (foam glass gravel manufacturer; Essex, VT). Their words: "Glavel has also found ways to promote social justice by working with the organization Working Fields, which connects Glavel with job candidates who have been previously incarcerated." Proof: https://passivehouseaccelerator.com/articles/exploring-glavel-s-new-saxon-hill-facility-with-founder-rob-conboy . Last checked 2026-12-20.
 - **Middlebury College** (private liberal arts college; Middlebury, VT). Their words: "Middlebury College hires them as regular employees of Dining Services." Proof: https://www.middlebury.edu/stories/news/2023/04/middleburys-inclusive-hiring-pilot-provides-opportunity-formerly-incarcerated-women . Last checked 2026-12-20.
 

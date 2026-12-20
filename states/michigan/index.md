@@ -1,17 +1,17 @@
 # Fair chance jobs in Michigan
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 6 Michigan employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
 - **Spectrum E-Coat** (industrial coating services; Belding, MI). Their words: "Being a second chance employer has given us the opportunity to employ some really driven individuals seeking to re-enter the workforce." Proof: https://specind.com/ . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) Detroit** (reentry employment nonprofit; Detroit, MI). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration" Proof: https://www.ceoworks.org/locations/detroit . Last checked 2026-12-19.
-- **Goodwill Industries of Greater Detroit (Green Works)** (electronics recycling; Detroit, MI). Their words: "GGW provides a second chance for employees and trainees to redirect their own lives" Proof: https://goodwillsgreenworks.com/jobs-volunteers . Last checked 2026-12-19.
-- **Cascade Engineering** (manufacturing and engineering; Grand Rapids, MI). Their words: "We believe in second chances. That's why Cascade Engineering actively hires returning citizens" Proof: https://www.cascadeng.com/about/people/ . Last checked 2026-12-19.
-- **Eastside Fish Fry & Grill** (restaurant and grill; Lansing, MI). Their words: "he now employs and trains non-violent felons to pay it forward" Proof: https://eastsidefishfry.com/ . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) Pontiac** (reentry employment nonprofit; Pontiac, MI). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration" Proof: https://www.ceoworks.org/locations/pontiac . Last checked 2026-12-19.
+- **Center for Employment Opportunities (CEO) Detroit** (reentry employment nonprofit; Detroit, MI). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration" Proof: https://www.ceoworks.org/locations/detroit . Last checked 2026-12-20.
+- **Goodwill Industries of Greater Detroit (Green Works)** (electronics recycling; Detroit, MI). Their words: "GGW provides a second chance for employees and trainees to redirect their own lives" Proof: https://goodwillsgreenworks.com/jobs-volunteers . Last checked 2026-12-20.
+- **Cascade Engineering** (manufacturing and engineering; Grand Rapids, MI). Their words: "We believe in second chances. That's why Cascade Engineering actively hires returning citizens" Proof: https://www.cascadeng.com/about/people/ . Last checked 2026-12-20.
+- **Eastside Fish Fry & Grill** (restaurant and grill; Lansing, MI). Their words: "he now employs and trains non-violent felons to pay it forward" Proof: https://eastsidefishfry.com/ . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) Pontiac** (reentry employment nonprofit; Pontiac, MI). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration" Proof: https://www.ceoworks.org/locations/pontiac . Last checked 2026-12-20.
 
 ## First week home
 

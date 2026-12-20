@@ -7,7 +7,7 @@ Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 ## Employers
 
 - **North Branch Construction** (general contractor; Concord, NH). Their words: "People with a criminal record are encouraged to apply." Proof: https://www.northbranch.net/employment . Last checked 2026-12-20.
-- **MaineWorks (Manchester, NH branch)** (staffing agency; Manchester, NH). Their words: "they've been overlooked by traditional employers because of things like incarceration" Proof: https://maineworks.com/the-power-of-a-second-chance-why-maineworks-hires-differently/ . Last checked 2026-12-19.
+- **MaineWorks (Manchester, NH branch)** (staffing agency; Manchester, NH). Their words: "they've been overlooked by traditional employers because of things like incarceration" Proof: https://maineworks.com/the-power-of-a-second-chance-why-maineworks-hires-differently/ . Last checked 2026-12-20.
 - **Fold'd Community Diner (SOS Recovery Community Organization)** (community diner restaurant; Somersworth, NH). Their words: "Seventy-five percent or higher of our employees are either in recovery or identify as in recovery, or they’re people who have come out of incarceration as well," Proof: https://www.nhbr.com/foldd-offers-a-second-chance/ . Last checked 2026-12-20.
 - **4 Aces Diner** (classic diner restaurant; West Lebanon, NH). Their words: "Another 4 Aces tradition Doug and Stephanie uphold is their belief in giving people coming out of incarceration a fresh start." Proof: https://www.dismasofvt.org/about-us/how-it-all-started.html/article/2026/04/02/compassionate-employers . Last checked 2026-12-20.
 

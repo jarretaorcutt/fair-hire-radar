@@ -1,14 +1,14 @@
 # Fair chance jobs in Wisconsin
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Wisconsin employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Just Bakery (JustDane)** (bakery and job training; Madison, WI). Their words: "works with individuals who are experiencing significant barriers to employment (homelessness, justice involved, lack of education" Proof: https://justdane.org/just-bakery/ . Last checked 2026-12-19.
-- **Milwaukee Bucks** (professional basketball team; Milwaukee, WI). Their words: "We believe in second chances and involving ourselves into the community that gives so much to us" Proof: https://www.fox6now.com/news/milwaukee-reintegration-center-bucks-program-graduate . Last checked 2026-12-19.
-- **The Community Warehouse (Partners In Hope)** (nonprofit thrift stores and job training; Milwaukee, WI). Their words: "they are given the opportunity to receive job training by working in transitional jobs at our stores" Proof: https://thecommunitywarehouse.org/pih/ . Last checked 2026-12-19.
+- **Just Bakery (JustDane)** (bakery and job training; Madison, WI). Their words: "works with individuals who are experiencing significant barriers to employment (homelessness, justice involved, lack of education" Proof: https://justdane.org/just-bakery/ . Last checked 2026-12-20.
+- **Milwaukee Bucks** (professional basketball team; Milwaukee, WI). Their words: "We believe in second chances and involving ourselves into the community that gives so much to us" Proof: https://www.fox6now.com/news/milwaukee-reintegration-center-bucks-program-graduate . Last checked 2026-12-20.
+- **The Community Warehouse (Partners In Hope)** (nonprofit thrift stores and job training; Milwaukee, WI). Their words: "they are given the opportunity to receive job training by working in transitional jobs at our stores" Proof: https://thecommunitywarehouse.org/pih/ . Last checked 2026-12-20.
 
 ## First week home
 

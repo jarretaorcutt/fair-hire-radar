@@ -7,8 +7,8 @@ Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 ## Employers
 
 - **CM+E Construction LLC** (construction company; Billings, MT). Their words: "while they give their employees a second chance, the company still holds them accountable and hopes to help change their lives around." Proof: https://www.kulr8.com/community/local-construction-company-keeps-doors-open-for-incarcerated-workforce/article_3c8f8c9a-0786-11ec-b751-07759f0dd601.html . Last checked 2026-12-20.
-- **Flathead County** (county government; Kalispell, MT). Their words: "A criminal conviction does not automatically disqualify an applicant from employment." Proof: https://flatheadcounty.gov/department-directory/human-resources/apply . Last checked 2026-12-19.
-- **Missoula Interfaith Collaborative** (poverty relief and workforce nonprofit; Missoula, MT). Their words: "laser-focused on addressing poverty among those with barriers to employment - such as previous incarceration, experiencing homelessness, or physical limitations" Proof: https://www.missoulaworks.com/ . Last checked 2026-12-19.
+- **Flathead County** (county government; Kalispell, MT). Their words: "A criminal conviction does not automatically disqualify an applicant from employment." Proof: https://flatheadcounty.gov/department-directory/human-resources/apply . Last checked 2026-12-20.
+- **Missoula Interfaith Collaborative** (poverty relief and workforce nonprofit; Missoula, MT). Their words: "laser-focused on addressing poverty among those with barriers to employment - such as previous incarceration, experiencing homelessness, or physical limitations" Proof: https://www.missoulaworks.com/ . Last checked 2026-12-20.
 
 ## Needs a fresh check
 

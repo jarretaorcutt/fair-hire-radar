@@ -1,17 +1,17 @@
 # Fair chance jobs in Pennsylvania
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 6 Pennsylvania employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Flagger Force** (traffic control and flagging services; , PA). Their words: "We also pride ourselves on being a fair chance (also known as second chance) employer." Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) - Harrisburg** (reentry employment nonprofit; Harrisburg, PA). Their words: "The Center for Employment Opportunities (CEO) Harrisburg provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/harrisburg . Last checked 2026-12-19.
-- **Flagger Force** (traffic control services; Hummelstown, PA). Their words: "We also pride ourselves on being a fair chance (also known as second chance) employer." Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) - Philadelphia** (reentry employment nonprofit; Philadelphia, PA). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://ceoworks.org/locations/philadelphia . Last checked 2026-12-19.
-- **Triple Bottom Brewing** (craft brewery; Philadelphia, PA). Their words: "we’ve operated as a fair chance employer — actively creating jobs and pathways for people who have been overlooked and underestimated, particularly those impacted by the justice system" Proof: https://www.phila.gov/2026-04-30-fair-chance-hiring-initiative-spotlight-triple-bottom-brewing/ . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) - Pittsburgh** (transitional jobs nonprofit; Pittsburgh, PA). Their words: "The nonprofit puts justice-impacted people on a transition work crew for daily pay on day one" Proof: https://www.ceoworks.org/blog/finding-stability-and-rebuilding-a-life-anthonys-reckoning . Last checked 2026-12-19.
+- **Flagger Force** (traffic control and flagging services; , PA). Their words: "We also pride ourselves on being a fair chance (also known as second chance) employer." Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) - Harrisburg** (reentry employment nonprofit; Harrisburg, PA). Their words: "The Center for Employment Opportunities (CEO) Harrisburg provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/harrisburg . Last checked 2026-12-20.
+- **Flagger Force** (traffic control services; Hummelstown, PA). Their words: "We also pride ourselves on being a fair chance (also known as second chance) employer." Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) - Philadelphia** (reentry employment nonprofit; Philadelphia, PA). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://ceoworks.org/locations/philadelphia . Last checked 2026-12-20.
+- **Triple Bottom Brewing** (craft brewery; Philadelphia, PA). Their words: "we’ve operated as a fair chance employer — actively creating jobs and pathways for people who have been overlooked and underestimated, particularly those impacted by the justice system" Proof: https://www.phila.gov/2026-04-30-fair-chance-hiring-initiative-spotlight-triple-bottom-brewing/ . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) - Pittsburgh** (transitional jobs nonprofit; Pittsburgh, PA). Their words: "The nonprofit puts justice-impacted people on a transition work crew for daily pay on day one" Proof: https://www.ceoworks.org/blog/finding-stability-and-rebuilding-a-life-anthonys-reckoning . Last checked 2026-12-20.
 
 ## First week home
 

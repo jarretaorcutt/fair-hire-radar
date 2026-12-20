@@ -1,14 +1,14 @@
 # Fair chance jobs in Maine
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Maine employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **The Nonantum Resort** (resort hotel; Kennebunkport, ME). Their words: "We are incredibly proud to be an inclusive, second-chance employer." Proof: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last checked 2026-12-19.
+- **The Nonantum Resort** (resort hotel; Kennebunkport, ME). Their words: "We are incredibly proud to be an inclusive, second-chance employer." Proof: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last checked 2026-12-20.
 - **MaineWorks** (recovery and reentry employment nonprofit; Portland, ME). Their words: "provide meaningful employment opportunities for people in recovery from substance use disorder and reentry from jail and prison" Proof: https://legislature.maine.gov/testimony/resources/JUD20260108Walsh134106435403541207.pdf . Last checked 2026-12-19.
-- **Unlocked Labs** (software development; Portland, ME). Their words: "Unlocked Labs has employed both Cole and Preston as software engineers working remotely from Maine State Prison and Mountain View Correctional Center." Proof: https://www.maine.gov/corrections/node/323 . Last checked 2026-12-19.
+- **Unlocked Labs** (software development; Portland, ME). Their words: "Unlocked Labs has employed both Cole and Preston as software engineers working remotely from Maine State Prison and Mountain View Correctional Center." Proof: https://www.maine.gov/corrections/node/323 . Last checked 2026-12-20.
 
 ## First week home
 

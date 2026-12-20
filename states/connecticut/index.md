@@ -1,15 +1,15 @@
 # Fair chance jobs in Connecticut
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 4 Connecticut employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Entry Point Staffing (Career Resources Inc.)** (temporary staffing agency; Bridgeport, CT). Their words: "temporary staffing program for system-impacted individuals across the state of Connecticut" Proof: https://entrypointstaffing.org/ . Last checked 2026-12-19.
-- **American Civil Liberties Union of Connecticut** (civil liberties nonprofit; Hartford, CT). Their words: "strongly encourages immigrants, people of color, indigenous people, LGBTQ+ people, people with disabilities, women, and formerly incarcerated and justice-impacted people to apply." Proof: https://www.idealist.org/en/nonprofit-job/fdcf38a34dd64361a102069e57c8fc87-administrative-coordinator-aclu-of-connecticut-hartford . Last checked 2026-12-19.
-- **EMERGE Connecticut** (reentry social enterprise; New Haven, CT). Their words: "As a social enterprise, EMERGE supports people returning home from incarceration by employing them" Proof: https://www.emergect.net/about . Last checked 2026-12-19.
-- **Hope & Hearth Bakery** (bakery; Norwalk, CT). Their words: "knew she wanted to hire reentering citizens when she launched her baked goods business" Proof: https://www.wshu.org/connecticut-news/2026-11-30/bridgeport-program-helps-returning-citizens-rebuild-their-lives . Last checked 2026-12-19.
+- **Entry Point Staffing (Career Resources Inc.)** (temporary staffing agency; Bridgeport, CT). Their words: "temporary staffing program for system-impacted individuals across the state of Connecticut" Proof: https://entrypointstaffing.org/ . Last checked 2026-12-20.
+- **American Civil Liberties Union of Connecticut** (civil liberties nonprofit; Hartford, CT). Their words: "strongly encourages immigrants, people of color, indigenous people, LGBTQ+ people, people with disabilities, women, and formerly incarcerated and justice-impacted people to apply." Proof: https://www.idealist.org/en/nonprofit-job/fdcf38a34dd64361a102069e57c8fc87-administrative-coordinator-aclu-of-connecticut-hartford . Last checked 2026-12-20.
+- **EMERGE Connecticut** (reentry social enterprise; New Haven, CT). Their words: "As a social enterprise, EMERGE supports people returning home from incarceration by employing them" Proof: https://www.emergect.net/about . Last checked 2026-12-20.
+- **Hope & Hearth Bakery** (bakery; Norwalk, CT). Their words: "knew she wanted to hire reentering citizens when she launched her baked goods business" Proof: https://www.wshu.org/connecticut-news/2026-11-30/bridgeport-program-helps-returning-citizens-rebuild-their-lives . Last checked 2026-12-20.
 
 ## First week home
 

@@ -1,14 +1,14 @@
 # Fair chance jobs in Missouri
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Missouri employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **SugarBot Creamery** (ice cream creamery; St. Charles, MO). Their words: "those looking for a second chance due to previous incarceration" Proof: https://smallbusinessmajority.org/blog/meet-missouri-entrepreneur-transforming-lives-through-inclusive-hiring-and-second-chances . Last checked 2026-12-19.
-- **City of St. Louis (Department of Personnel)** (city government; St. Louis, MO). Their words: "Richardson is one of the city’s “second chance” employees, someone the city recruited to join its workforce after he served time in prison." Proof: https://www.stlmag.com/news/st-louis-city-second-chance-prisons/ . Last checked 2026-12-19.
-- **Laughing Bear Bakery** (bakery; St. Louis, MO). Their words: "Employees at Laughing Bear Bakery must have a criminal record to be hired." Proof: https://www.csmonitor.com/Perspectives/Making-a-difference/2022/0511/Laughing-Bear-Bakery-has-a-recipe-for-a-fresh-start-out-of-prison . Last checked 2026-12-19.
+- **SugarBot Creamery** (ice cream creamery; St. Charles, MO). Their words: "those looking for a second chance due to previous incarceration" Proof: https://smallbusinessmajority.org/blog/meet-missouri-entrepreneur-transforming-lives-through-inclusive-hiring-and-second-chances . Last checked 2026-12-20.
+- **City of St. Louis (Department of Personnel)** (city government; St. Louis, MO). Their words: "Richardson is one of the city’s “second chance” employees, someone the city recruited to join its workforce after he served time in prison." Proof: https://www.stlmag.com/news/st-louis-city-second-chance-prisons/ . Last checked 2026-12-20.
+- **Laughing Bear Bakery** (bakery; St. Louis, MO). Their words: "Employees at Laughing Bear Bakery must have a criminal record to be hired." Proof: https://www.csmonitor.com/Perspectives/Making-a-difference/2022/0511/Laughing-Bear-Bakery-has-a-recipe-for-a-fresh-start-out-of-prison . Last checked 2026-12-20.
 
 ## First week home
 

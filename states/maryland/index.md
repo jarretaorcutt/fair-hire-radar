@@ -1,16 +1,16 @@
 # Fair chance jobs in Maryland
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 5 Maryland employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Flagger Force** (traffic control and flagging services; Baltimore, MD). Their words: "Flagger Force is committed to fair chance hiring and offers employment opportunities to qualified candidates with criminal records or justice-impacted backgrounds looking to build a better future." Proof: https://www.flaggerforce.com/careers/frequently-asked-questions/ . Last checked 2026-12-19.
+- **Flagger Force** (traffic control and flagging services; Baltimore, MD). Their words: "Flagger Force is committed to fair chance hiring and offers employment opportunities to qualified candidates with criminal records or justice-impacted backgrounds looking to build a better future." Proof: https://www.flaggerforce.com/careers/frequently-asked-questions/ . Last checked 2026-12-20.
 - **Johns Hopkins University** (university and health system; Baltimore, MD). Their words: "Broaden access to employment at Johns Hopkins University and Health System for citizens with criminal records" Proof: https://hopkinslocal.jhu.edu/hopkinslocal-goals/hire-goals/ . Last checked 2026-12-19.
-- **Roca, Inc. (Roca Baltimore)** (violence prevention nonprofit; Baltimore, MD). Their words: "Roca leaders said their best candidates come from communities like those they serve. They value lived experience as much as formal credentials and have hired formerly incarcerated individuals" Proof: https://www.thebanner.com/community/local-news/roca-baltimore-violence-prevention-program-PGSLEJE4ONHT5FYINMYZQVSLVI/ . Last checked 2026-12-19.
-- **Second Chance, Inc.** (architectural salvage; Baltimore, MD). Their words: "We are proud to provide background-friendly employment to those who need it most." Proof: https://secondchanceinc.org/news/renewing-the-past-the-second-chance-inc-guide-to-architectural-salvage/ . Last checked 2026-12-19.
-- **Howard EcoWorks** (environmental conservation crews; Columbia, MD). Their words: "Consistent with our workforce-development mission, we also do not discriminate on the basis of socioeconomic status or prior justice involvement." Proof: https://www.howardecoworks.org/senior-conservation-crew-leader . Last checked 2026-12-19.
+- **Roca, Inc. (Roca Baltimore)** (violence prevention nonprofit; Baltimore, MD). Their words: "Roca leaders said their best candidates come from communities like those they serve. They value lived experience as much as formal credentials and have hired formerly incarcerated individuals" Proof: https://www.thebanner.com/community/local-news/roca-baltimore-violence-prevention-program-PGSLEJE4ONHT5FYINMYZQVSLVI/ . Last checked 2026-12-20.
+- **Second Chance, Inc.** (architectural salvage; Baltimore, MD). Their words: "We are proud to provide background-friendly employment to those who need it most." Proof: https://secondchanceinc.org/news/renewing-the-past-the-second-chance-inc-guide-to-architectural-salvage/ . Last checked 2026-12-20.
+- **Howard EcoWorks** (environmental conservation crews; Columbia, MD). Their words: "Consistent with our workforce-development mission, we also do not discriminate on the basis of socioeconomic status or prior justice involvement." Proof: https://www.howardecoworks.org/senior-conservation-crew-leader . Last checked 2026-12-20.
 
 ## First week home
 

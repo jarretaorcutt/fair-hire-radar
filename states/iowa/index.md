@@ -1,14 +1,14 @@
 # Fair chance jobs in Iowa
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Iowa employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Nearing Construction** (residential construction; Des Moines area, IA). Their words: "Dilla recently hired a former inmate with whom he had talked several times at the job fairs." Proof: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last checked 2026-12-19.
-- **515 Mechanical** (mechanical contracting; Elkhart, IA). Their words: "Palmer has hired two men who participated in Homes for Iowa, a nonprofit launched in 2019 to provide minimum-security inmates with training in all aspects of residential construction" Proof: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last checked 2026-12-19.
-- **Frontier Co-op** (farm cooperative; Norway, IA). Their words: "A criminal history doesn’t disqualify someone from working for Frontier, so long as the candidate hasn’t been convicted of a violent crime or sex offense." Proof: https://www.hr-brew.com/stories/2026/03/27/second-chance-hiring-frontier-co-op . Last checked 2026-12-19.
+- **Nearing Construction** (residential construction; Des Moines area, IA). Their words: "Dilla recently hired a former inmate with whom he had talked several times at the job fairs." Proof: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last checked 2026-12-20.
+- **515 Mechanical** (mechanical contracting; Elkhart, IA). Their words: "Palmer has hired two men who participated in Homes for Iowa, a nonprofit launched in 2019 to provide minimum-security inmates with training in all aspects of residential construction" Proof: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last checked 2026-12-20.
+- **Frontier Co-op** (farm cooperative; Norway, IA). Their words: "A criminal history doesn’t disqualify someone from working for Frontier, so long as the candidate hasn’t been convicted of a violent crime or sex offense." Proof: https://www.hr-brew.com/stories/2026/03/27/second-chance-hiring-frontier-co-op . Last checked 2026-12-20.
 
 ## First week home
 

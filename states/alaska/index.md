@@ -1,15 +1,15 @@
 # Fair chance jobs in Alaska
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 4 Alaska employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Bean's Cafe - Streets to Success / Motley Crew Enterprises** (nonprofit meal program and cafe; Anchorage, AK). Their words: "They can also apply at Bean's Cafe to be a part of our workforce development as a Second Chance Employer." Proof: https://beanscafe.org/streets-to-success/ . Last checked 2026-12-19.
-- **Naniq Global Logistics (Saltchuk company)** (freight logistics; Anchorage, AK). Their words: "We pride ourselves on being a company of second chances, which makes it easier to hire candidates who have criminal histories, candidates in recovery for addiction" Proof: https://www.saltchuk.com/anchorage-hiring-event-aims-to-proactively-address-challenges-remove-barriers/ . Last checked 2026-12-19.
+- **Bean's Cafe - Streets to Success / Motley Crew Enterprises** (nonprofit meal program and cafe; Anchorage, AK). Their words: "They can also apply at Bean's Cafe to be a part of our workforce development as a Second Chance Employer." Proof: https://beanscafe.org/streets-to-success/ . Last checked 2026-12-20.
+- **Naniq Global Logistics (Saltchuk company)** (freight logistics; Anchorage, AK). Their words: "We pride ourselves on being a company of second chances, which makes it easier to hire candidates who have criminal histories, candidates in recovery for addiction" Proof: https://www.saltchuk.com/anchorage-hiring-event-aims-to-proactively-address-challenges-remove-barriers/ . Last checked 2026-12-20.
 - **State of Alaska (executive branch)** (state government agency; Juneau, AK). Their words: "A criminal conviction, whether misdemeanor or felony, will not automatically disqualify or exclude you from employment with the State of Alaska." Proof: http://doa.alaska.gov/dop/fileadmin/Human_Resource_Services/pdf/Pre-EmploymentCertification.pdf . Last checked 2026-12-19.
-- **Working Hands LLC** (employer; Wasilla, AK). Their words: "The vision of Working Hands LLC is to give former incarcerated men, who have paid their debt to society," Proof: https://workinghandsak.com/mission-and-vision/ . Last checked 2026-12-19.
+- **Working Hands LLC** (employer; Wasilla, AK). Their words: "The vision of Working Hands LLC is to give former incarcerated men, who have paid their debt to society," Proof: https://workinghandsak.com/mission-and-vision/ . Last checked 2026-12-20.
 
 ## First week home
 

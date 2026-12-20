@@ -1,15 +1,15 @@
 # Fair chance jobs in Oklahoma
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 4 Oklahoma employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Center for Employment Opportunities (CEO) Oklahoma City** (reentry employment nonprofit; Oklahoma City, OK). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/oklahoma-city . Last checked 2026-12-19.
-- **Center for Employment Opportunities (CEO) Tulsa** (transitional jobs nonprofit; Tulsa, OK). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/tulsa . Last checked 2026-12-19.
-- **City of Tulsa** (city government; Tulsa, OK). Their words: "Qualified applicants with arrest and conviction records now have a fairer opportunity for employment within the City." Proof: https://www.cityoftulsa.org/government/departments/resilience-and-equity/justice-and-human-rights/ban-the-box/ . Last checked 2026-12-19.
-- **Take 2: A Resonance Cafe (Resonance Center for Women)** (cafe run by women's reentry nonprofit; Tulsa, OK). Their words: "Take 2 is a café that is part of the Resonance Center for Women and employs women who are transitioning out of prison." Proof: https://www.newson6.com/story/679168c5e1a45d8a0e7b4e70/flavor-of-oklahoma--take-2-serves-up-comforting-dishes-and-second-chances . Last checked 2026-12-19.
+- **Center for Employment Opportunities (CEO) Oklahoma City** (reentry employment nonprofit; Oklahoma City, OK). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/oklahoma-city . Last checked 2026-12-20.
+- **Center for Employment Opportunities (CEO) Tulsa** (transitional jobs nonprofit; Tulsa, OK). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/tulsa . Last checked 2026-12-20.
+- **City of Tulsa** (city government; Tulsa, OK). Their words: "Qualified applicants with arrest and conviction records now have a fairer opportunity for employment within the City." Proof: https://www.cityoftulsa.org/government/departments/resilience-and-equity/justice-and-human-rights/ban-the-box/ . Last checked 2026-12-20.
+- **Take 2: A Resonance Cafe (Resonance Center for Women)** (cafe run by women's reentry nonprofit; Tulsa, OK). Their words: "Take 2 is a café that is part of the Resonance Center for Women and employs women who are transitioning out of prison." Proof: https://www.newson6.com/story/679168c5e1a45d8a0e7b4e70/flavor-of-oklahoma--take-2-serves-up-comforting-dishes-and-second-chances . Last checked 2026-12-20.
 
 ## First week home
 

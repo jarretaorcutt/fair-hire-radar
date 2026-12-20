@@ -1,6 +1,6 @@
 # Fair chance jobs in Georgia
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Georgia employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
@@ -8,7 +8,7 @@ Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 
 - **Center for Employment Opportunities (CEO) Atlanta** (reentry employment nonprofit; Atlanta, GA). Their words: "The program hires participants who were recently released from incarceration or are on probation" Proof: https://www.cbsnews.com/atlanta/news/an-atlanta-parks-program-is-helping-former-inmates-start-over/ . Last checked 2026-12-19.
 - **DNS Logistics, LLC** (logistics company; McDonough, GA). Their words: "We believe in second chances – SAP and felon-friendly" Proof: https://www.snagajob.com/jobs/1321588040 . Last checked 2026-12-19.
-- **Four Fourty Trucking Company, LLC** (trucking; Stone Mountain, GA). Their words: "Currently, 90% of the company's drivers were once incarcerated" Proof: https://cviog.uga.edu/news/072926-second-chance-hiring.html . Last checked 2026-12-19.
+- **Four Fourty Trucking Company, LLC** (trucking; Stone Mountain, GA). Their words: "Currently, 90% of the company's drivers were once incarcerated" Proof: https://cviog.uga.edu/news/072926-second-chance-hiring.html . Last checked 2026-12-20.
 
 ## First week home
 

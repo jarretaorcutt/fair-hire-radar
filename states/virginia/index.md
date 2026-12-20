@@ -1,14 +1,14 @@
 # Fair chance jobs in Virginia
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Virginia employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops; Richmond, VA). Their words: "I have people who have criminal records who work for me, and I embrace them the same as I would those who don't." Proof: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last checked 2026-12-19.
+- **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops; Richmond, VA). Their words: "I have people who have criminal records who work for me, and I embrace them the same as I would those who don't." Proof: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last checked 2026-12-20.
 - **Ball Construction Company** (construction company; Southwest Virginia, VA). Their words: "We recognize Ball Construction Company and Southwest Tool Rental as second-chance employers." Proof: https://vcwsouthwest.com/helping-employers-now-5/ . Last checked 2026-12-19.
-- **Camrett Logistics** (trucking and logistics; Wytheville, VA). Their words: "Camrett has had many success stories when it comes to second-chance employment." Proof: https://virginiahasjobs.com/FairChance . Last checked 2026-12-19.
+- **Camrett Logistics** (trucking and logistics; Wytheville, VA). Their words: "Camrett has had many success stories when it comes to second-chance employment." Proof: https://virginiahasjobs.com/FairChance . Last checked 2026-12-20.
 
 ## First week home
 

@@ -1,13 +1,13 @@
 # Fair chance jobs in Kansas
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 3 Kansas employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Maico** (employer; KS). Their words: "As far as reservations as far as hiring people with a felony background, there’s a lot of good guys that just simply made a bad choice at some point." Proof: https://www.doc.ks.gov/private-industry-partners . Last checked 2026-12-19.
-- **Koch Industries** (industrial conglomerate; Wichita, KS). Their words: "Since 2021, Koch has partnered with Honest Jobs, a company that assists U.S. job seekers who were previously incarcerated. In the first few years of the partnership, Koch hired more than 120 individuals." Proof: https://www.principlebasedmanagement.com/en/stories/finding-a-second-chance-and-success-at-koch . Last checked 2026-12-19.
+- **Maico** (employer; KS). Their words: "As far as reservations as far as hiring people with a felony background, there’s a lot of good guys that just simply made a bad choice at some point." Proof: https://www.doc.ks.gov/private-industry-partners . Last checked 2026-12-20.
+- **Koch Industries** (industrial conglomerate; Wichita, KS). Their words: "Since 2021, Koch has partnered with Honest Jobs, a company that assists U.S. job seekers who were previously incarcerated. In the first few years of the partnership, Koch hired more than 120 individuals." Proof: https://www.principlebasedmanagement.com/en/stories/finding-a-second-chance-and-success-at-koch . Last checked 2026-12-20.
 - **Metal Arts, LLC** (employer; Wichita, KS). Their words: "A conviction will NOT disqualify an applicant from employment. Metal Arts employs many ex-convicts and uses this information for HR purposes." Proof: https://www.metalartsllc.com/apply-now/ . Last checked 2026-12-19.
 
 ## First week home

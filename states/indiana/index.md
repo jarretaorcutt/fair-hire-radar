@@ -1,16 +1,16 @@
 # Fair chance jobs in Indiana
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 5 Indiana employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
 - **Goodwill of Central and Southern Indiana (New Beginnings)** (nonprofit thrift stores and job training; Indianapolis, IN). Their words: "Goodwill of Central & Southern Indiana is a proud second-chance employer, offering a career path and family-sustaining incomes to people with past experiences with the criminal justice system." Proof: https://www.goodwillindy.org/wp-content/uploads/2024/04/2024-Goodwill-New-Beginnings-Reentry-Celebration.pdf . Last checked 2026-12-19.
-- **RecycleForce** (recycling and electronics refurbishing; Indianapolis, IN). Their words: "RecycleForce will hire any person after they get out, regardless of the charges on their record, according to chief operating officer Tiana Johnson." Proof: https://mirrorindy.org/second-chance-employment-guide-prison-jail-reentry-indianapolis-jobs-2026/ . Last checked 2026-12-19.
-- **Volumod** (employer; Indianapolis, IN). Their words: "Volumod believes in second chances! We hire out of incarceration or addiction recovery and invest in our re-entry program" Proof: https://www.volumod.com/impact . Last checked 2026-12-19.
-- **Willoughby Industries** (employer; Indianapolis, IN). Their words: "You have a long practice of hiring ex-offenders, which I find very interesting—especially because the retention rate is so great for you." Proof: https://willoughby-ind.com/knowledge-hub/news/willoughby-featured-on-wfyi-indianapolis/ . Last checked 2026-12-19.
-- **Crossroads Solar** (solar manufacturing; South Bend, IN). Their words: "We hire formerly incarcerated men and women, paying living wages with benefits and equipping them with valuable manufacturing skills." Proof: https://crossroads-solar.com/ . Last checked 2026-12-19.
+- **RecycleForce** (recycling and electronics refurbishing; Indianapolis, IN). Their words: "RecycleForce will hire any person after they get out, regardless of the charges on their record, according to chief operating officer Tiana Johnson." Proof: https://mirrorindy.org/second-chance-employment-guide-prison-jail-reentry-indianapolis-jobs-2026/ . Last checked 2026-12-20.
+- **Volumod** (employer; Indianapolis, IN). Their words: "Volumod believes in second chances! We hire out of incarceration or addiction recovery and invest in our re-entry program" Proof: https://www.volumod.com/impact . Last checked 2026-12-20.
+- **Willoughby Industries** (employer; Indianapolis, IN). Their words: "You have a long practice of hiring ex-offenders, which I find very interesting—especially because the retention rate is so great for you." Proof: https://willoughby-ind.com/knowledge-hub/news/willoughby-featured-on-wfyi-indianapolis/ . Last checked 2026-12-20.
+- **Crossroads Solar** (solar manufacturing; South Bend, IN). Their words: "We hire formerly incarcerated men and women, paying living wages with benefits and equipping them with valuable manufacturing skills." Proof: https://crossroads-solar.com/ . Last checked 2026-12-20.
 
 ## First week home
 

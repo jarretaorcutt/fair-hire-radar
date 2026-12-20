@@ -1,15 +1,15 @@
 # Fair chance jobs in Wyoming
 
-Updated December 19, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 4 Wyoming employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
 
 ## Employers
 
-- **Goodwill Industries of Wyoming** (nonprofit thrift stores and job training; Cheyenne, WY). Their words: "Goodwill Wyoming also offers many community services to include foster youth, adoption efforts, senior worker employment opportunities, second chance efforts for returning citizens, partnership programs with other non-profits and so much more!" Proof: https://www.goodwillwy.org/about-us.html . Last checked 2026-12-19.
-- **HireQuest Direct Cheyenne** (staffing agency; Cheyenne, WY). Their words: "Second-chance employer that considers qualified applicants with certain felony backgrounds" Proof: https://hirequestdirect.com/jobs/cheyenne-production-2/ . Last checked 2026-12-19.
-- **Union Pacific Railroad** (railroad; Cheyenne, WY). Their words: "Union Pacific is a Proud Second Chance Employer" Proof: https://up.jobs/content/Why-Work-Here/?locale=en_US . Last checked 2026-12-19.
-- **Pirate Ship** (employer; Jackson, WY). Their words: "Pirate Ship is all about second chances! We proudly consider qualified applicants with prior arrest or conviction records." Proof: https://job-boards.greenhouse.io/pirateship/jobs/4637000007 . Last checked 2026-12-19.
+- **Goodwill Industries of Wyoming** (nonprofit thrift stores and job training; Cheyenne, WY). Their words: "Goodwill Wyoming also offers many community services to include foster youth, adoption efforts, senior worker employment opportunities, second chance efforts for returning citizens, partnership programs with other non-profits and so much more!" Proof: https://www.goodwillwy.org/about-us.html . Last checked 2026-12-20.
+- **HireQuest Direct Cheyenne** (staffing agency; Cheyenne, WY). Their words: "Second-chance employer that considers qualified applicants with certain felony backgrounds" Proof: https://hirequestdirect.com/jobs/cheyenne-production-2/ . Last checked 2026-12-20.
+- **Union Pacific Railroad** (railroad; Cheyenne, WY). Their words: "Union Pacific is a Proud Second Chance Employer" Proof: https://up.jobs/content/Why-Work-Here/?locale=en_US . Last checked 2026-12-20.
+- **Pirate Ship** (employer; Jackson, WY). Their words: "Pirate Ship is all about second chances! We proudly consider qualified applicants with prior arrest or conviction records." Proof: https://job-boards.greenhouse.io/pirateship/jobs/4637000007 . Last checked 2026-12-20.
 
 ## Needs a fresh check
 

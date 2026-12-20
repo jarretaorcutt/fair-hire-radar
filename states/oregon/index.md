@@ -9,7 +9,7 @@ Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.ap
 - **St. Vincent de Paul of Lane County** (thrift stores and social services; Eugene, OR). Their words: "as a second-chance employer, SVdP helps to break that cycle by offering employment and upward mobility to anyone like Bill" Proof: https://www.svdp.us/wp-content/uploads/2026/06/St.-Vinnies-Voice-Fall-2025_Updated1016.pdf . Last checked 2026-12-19.
 - **Dave's Killer Bread** (bakery; Milwaukie, OR). Their words: "has actively hired people with criminal backgrounds" Proof: https://www.daveskillerbread.com/secondchances . Last checked 2026-12-20.
 - **ALSCO Uniforms** (industrial laundry company; Portland, OR). Their words: "To date, this ALSCO Uniforms site alone has hired six individuals, and three are still working for them today." Proof: https://www.oce.oregon.gov/2023/08/01/blogpost/empowering-second-chances-oce-programs-and-alsco-uniforms-success-stories/ . Last checked 2026-12-20.
-- **Central City Concern** (homeless services and housing nonprofit; Portland, OR). Their words: "Serving as a second-chance employer for people with criminal backgrounds." Proof: https://centralcityconcern.org/careers/ . Last checked 2026-12-19.
+- **Central City Concern** (homeless services and housing nonprofit; Portland, OR). Their words: "Serving as a second-chance employer for people with criminal backgrounds." Proof: https://centralcityconcern.org/careers/ . Last checked 2026-12-20.
 - **Pacific Artisan Labs** (ophthalmic lab manufacturing; Portland, OR). Their words: "About 30% of the company’s employees are second chance hires." Proof: https://jailstojobs.org/resources/second-chance-employers-network/pacific-artisan-labs/ . Last checked 2026-12-20.
 
 ## Needs a fresh check
