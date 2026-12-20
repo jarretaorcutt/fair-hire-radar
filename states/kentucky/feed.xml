@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Kentucky</title>
+  <link href="https://fair-hire-radar.netlify.app/states/kentucky/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/kentucky/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/kentucky/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Center for Employment Opportunities (CEO) Louisville (Louisville, KY) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/kentucky/#fce-0062"/>
+    <id>https://fair-hire-radar.netlify.app/states/kentucky/#fce-0062</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry employment nonprofit. In their words: “CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years” Proof: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/</summary>
+  </entry>
+  <entry>
+    <title>DV8 Kitchen (DV8 Vocational &amp; Training Foundation) (Lexington, KY) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/kentucky/#fce-0063"/>
+    <id>https://fair-hire-radar.netlify.app/states/kentucky/#fce-0063</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>commercial kitchen and meal service. In their words: “DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work.” Proof: https://www.dv8kitchen.com/</summary>
+  </entry>
+  <entry>
+    <title>More Than A Bakery (Versailles, KY) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/kentucky/#fce-0064"/>
+    <id>https://fair-hire-radar.netlify.app/states/kentucky/#fce-0064</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>bakery. In their words: “More Than A Bakery currently employs 22 active second chance hires, representing approximately 14 percent of its workforce” Proof: https://secondchance.ky.gov/Minutes/2026-06-04%20Gov%20Council%20of%20Second%20Chance%20Employers%20Minutes.pdf</summary>
+  </entry>
+</feed>

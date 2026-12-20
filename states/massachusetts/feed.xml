@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Massachusetts</title>
+  <link href="https://fair-hire-radar.netlify.app/states/massachusetts/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/massachusetts/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/massachusetts/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Hampden County Sheriff&#x27;s Workforce Initiative (Springfield, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0075"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0075</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>county sheriff workforce program. In their words: “prioritizes formerly incarcerated, homeless, or chronically unemployed job seekers in Springfield” Proof: https://www.mass.gov/info-details/community-empowerment-and-reinvestment-grant-awards</summary>
+  </entry>
+  <entry>
+    <title>Jobs for the Future (JFF) (Boston, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0076"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0076</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>workforce nonprofit. In their words: “We do not conduct background checks as a standard practice, and we encourage applications from people with records.” Proof: https://www.jff.org/about/jff-careers/hiring-process/</summary>
+  </entry>
+  <entry>
+    <title>New England Board of Higher Education (NEBHE) (Boston, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0077"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0077</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>higher education policy nonprofit. In their words: “We are also committed to fair chance hiring and will consider qualified applicants with criminal histories” Proof: https://www.nebhe.org/careers</summary>
+  </entry>
+  <entry>
+    <title>Project Place (Boston, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0078"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0078</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry nonprofit. In their words: “Finally, we offer transitional employment opportunities so clients can learn hands-on in a supportive environment.” Proof: https://projectplace.org/who-we-help/incarcerated/</summary>
+  </entry>
+  <entry>
+    <title>Roca, Inc. (Chelsea, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0079"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0079</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>youth and adult intervention nonprofit. In their words: “In TEP, participants work on Roca-supervised work crews and earn real wages for real work, while learning critical work skills.” Proof: https://rocainc.org/who-we-are/our-story/</summary>
+  </entry>
+  <entry>
+    <title>The Doggy Port (East Boston, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0080"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0080</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>pet grooming. In their words: “Successful program graduates will be placed roles as entry-level professional pet groomers, mobile pet groomers, and grooming business/customer service associates at The Doggy Port and Happy Tails.” Proof: https://commcorp.org/press-releases/healey-driscoll-administration-awards-2.25-million-to-connect-returning-citizens-with-jobs-and-career-training</summary>
+  </entry>
+  <entry>
+    <title>UTEC (Lowell, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0081"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0081</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>youth development nonprofit. In their words: “UTEC&#x27;s target population is young people ages 17-25 in Lowell, Lawrence, and Haverhill, MA, who are out of school and have histories of gang involvement or incarceration.” Proof: https://utecinc.org/our-young-adults/</summary>
+  </entry>
+  <entry>
+    <title>Wash Cycle Laundry (Lynn, MA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0082"/>
+    <id>https://fair-hire-radar.netlify.app/states/massachusetts/#fce-0082</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>commercial laundry. In their words: “We hire people overcoming incarceration, homelessness, and other barriers to work.” Proof: https://washcyclelaundry.com/careers/</summary>
+  </entry>
+</feed>

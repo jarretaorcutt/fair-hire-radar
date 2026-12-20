@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: North Dakota</title>
+  <link href="https://fair-hire-radar.netlify.app/states/north-dakota/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/north-dakota/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/north-dakota/feed.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Pizza Hut (Veterans Mall location) (West Fargo, ND) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0280"/>
+    <id>https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0280</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>franchise pizza restaurant. In their words: ““She was desperate and would give felons a second chance,” Otto said.” Proof: https://www.inforum.com/news/west-fargo/how-the-workforce-shortage-pushed-a-west-fargo-business-to-look-for-ex-cons-to-help</summary>
+  </entry>
+  <entry>
+    <title>Diesel Dogs Contracting (Diesel Dogs Trucking LLC) (Fargo, ND) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0281"/>
+    <id>https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0281</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>heavy equipment contracting company. In their words: “People with a criminal record are encouraged to apply.” Proof: https://dieseldogs.hireclick.com/jb/heavy-equipment-operator/view/234378</summary>
+  </entry>
+  <entry>
+    <title>Double J Manufacturing and Repair (Gackle, ND) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0202"/>
+    <id>https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0202</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>metal manufacturing and repair. In their words: “Double J has often been referred to as the job for second chances.” Proof: https://www.doublejmfg.com/copy-of-about</summary>
+  </entry>
+  <entry>
+    <title>Northwest Contracting, Inc. (ND) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0227"/>
+    <id>https://fair-hire-radar.netlify.app/states/north-dakota/#fce-0227</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>heavy construction contracting. In their words: ““I mean, they’re coming out,” said Northwest Contracting HR Director Keith Schmaltz, “and they’re looking for, you know, to get a second chance and find a job and hopefully make a career out of it. And we’re willing to offer that to them.”” Proof: https://www.kxnet.com/news/state-news/fair-chance-job-fair-looks-to-remedy-americas-rising-unemployment-rates/</summary>
+  </entry>
+</feed>

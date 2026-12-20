@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Tennessee</title>
+  <link href="https://fair-hire-radar.netlify.app/states/tennessee/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/tennessee/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/tennessee/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Project Return (PRO Employment) (Chattanooga, TN) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/tennessee/#fce-0169"/>
+    <id>https://fair-hire-radar.netlify.app/states/tennessee/#fce-0169</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>staffing and reentry nonprofit. In their words: “Project Return&#x27;s participants are men and women who have returned to the community after incarceration and want to work.” Proof: https://projectreturninc.org/for-employers/</summary>
+  </entry>
+  <entry>
+    <title>Project Return (PRO Employment) (Nashville, TN) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/tennessee/#fce-0170"/>
+    <id>https://fair-hire-radar.netlify.app/states/tennessee/#fce-0170</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry employment nonprofit. In their words: “participants are men and women who have returned to the community after incarceration and want to work” Proof: https://projectreturninc.org/for-employers/</summary>
+  </entry>
+  <entry>
+    <title>Shelby County Government (Work To Break The Cycle) (Memphis, TN) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/tennessee/#fce-0171"/>
+    <id>https://fair-hire-radar.netlify.app/states/tennessee/#fce-0171</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>county government. In their words: “Regardless of your arrest or conviction history, Shelby County Government is looking for individuals who are ready to put their talents to work for our community.” Proof: https://worktobreakthecycle.shelbycountytn.gov/</summary>
+  </entry>
+</feed>

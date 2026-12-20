@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Illinois</title>
+  <link href="https://fair-hire-radar.netlify.app/states/illinois/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/illinois/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/illinois/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Cara Collective (Cleanslate) (Chicago, IL) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/illinois/#fce-0054"/>
+    <id>https://fair-hire-radar.netlify.app/states/illinois/#fce-0054</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>social enterprise job training. In their words: “The program was created as a vehicle for individuals with significant obstacles to employment - particularly individuals with criminal backgrounds - to gain on-the-job work experience” Proof: https://caracollective.org/wp-content/uploads/2024/12/FS_2024-Final.pdf</summary>
+  </entry>
+  <entry>
+    <title>Chicago Transit Authority (CTA) (Chicago, IL) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/illinois/#fce-0055"/>
+    <id>https://fair-hire-radar.netlify.app/states/illinois/#fce-0055</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>public transit agency. In their words: “provides jobs to returning residents, victims of abuse and others who face barriers to employment” Proof: https://www.transitchicago.com/secondchance/</summary>
+  </entry>
+  <entry>
+    <title>Growing Home Inc. (Chicago, IL) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/illinois/#fce-0056"/>
+    <id>https://fair-hire-radar.netlify.app/states/illinois/#fce-0056</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>food production social enterprise. In their words: “Growing Home considers applications from individuals who meet all of the above qualifications, as well as those who may have been previously incarcerated, have misdemeanor or felony convictions” Proof: https://www.growinghomeinc.org/wp-content/uploads/2026/02/General-Growing-Home-Production-Assistant-Job-Description-Last-Updated-2_2_26.pdf</summary>
+  </entry>
+  <entry>
+    <title>Mercy Housing Management Group (Chicago, IL) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/illinois/#fce-0057"/>
+    <id>https://fair-hire-radar.netlify.app/states/illinois/#fce-0057</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>affordable housing management. In their words: “Mercy Housing is a fair chance employer; while we conduct background checks for all positions, we will consider qualified applicants with arrest and conviction records.” Proof: https://recruiting2.ultipro.com/MER1030MCYH/JobBoard/9dfd3499-936d-466b-bf72-845d91876d92/OpportunityDetail?opportunityId=e3cafb5e-71a6-4170-b493-69df2f2c899e</summary>
+  </entry>
+  <entry>
+    <title>Sweet Beginnings, LLC (beelove) (Chicago, IL) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/illinois/#fce-0058"/>
+    <id>https://fair-hire-radar.netlify.app/states/illinois/#fce-0058</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>honey and body care manufacturing. In their words: “Since 2008, Sweet Beginnings has hired more than 750 people with criminal records.” Proof: https://www.jpmorganchase.com/newsroom/stories/sweet-beginnings</summary>
+  </entry>
+</feed>

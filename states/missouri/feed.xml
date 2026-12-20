@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Missouri</title>
+  <link href="https://fair-hire-radar.netlify.app/states/missouri/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/missouri/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/missouri/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>City of St. Louis (Department of Personnel) (St. Louis, MO) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/missouri/#fce-0096"/>
+    <id>https://fair-hire-radar.netlify.app/states/missouri/#fce-0096</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>city government. In their words: “Richardson is one of the city’s “second chance” employees, someone the city recruited to join its workforce after he served time in prison.” Proof: https://www.stlmag.com/news/st-louis-city-second-chance-prisons/</summary>
+  </entry>
+  <entry>
+    <title>Laughing Bear Bakery (St. Louis, MO) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/missouri/#fce-0097"/>
+    <id>https://fair-hire-radar.netlify.app/states/missouri/#fce-0097</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>bakery. In their words: “Employees at Laughing Bear Bakery must have a criminal record to be hired.” Proof: https://www.csmonitor.com/Perspectives/Making-a-difference/2022/0511/Laughing-Bear-Bakery-has-a-recipe-for-a-fresh-start-out-of-prison</summary>
+  </entry>
+  <entry>
+    <title>SugarBot Creamery (St. Charles, MO) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/missouri/#fce-0098"/>
+    <id>https://fair-hire-radar.netlify.app/states/missouri/#fce-0098</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>ice cream creamery. In their words: “those looking for a second chance due to previous incarceration” Proof: https://smallbusinessmajority.org/blog/meet-missouri-entrepreneur-transforming-lives-through-inclusive-hiring-and-second-chances</summary>
+  </entry>
+</feed>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Maryland</title>
+  <link href="https://fair-hire-radar.netlify.app/states/maryland/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/maryland/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/maryland/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Flagger Force (Baltimore, MD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/maryland/#fce-0070"/>
+    <id>https://fair-hire-radar.netlify.app/states/maryland/#fce-0070</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>traffic control and flagging services. In their words: “Flagger Force is committed to fair chance hiring and offers employment opportunities to qualified candidates with criminal records or justice-impacted backgrounds looking to build a better future.” Proof: https://www.flaggerforce.com/careers/frequently-asked-questions/</summary>
+  </entry>
+  <entry>
+    <title>Howard EcoWorks (Columbia, MD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/maryland/#fce-0071"/>
+    <id>https://fair-hire-radar.netlify.app/states/maryland/#fce-0071</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>environmental conservation crews. In their words: “Consistent with our workforce-development mission, we also do not discriminate on the basis of socioeconomic status or prior justice involvement.” Proof: https://www.howardecoworks.org/senior-conservation-crew-leader</summary>
+  </entry>
+  <entry>
+    <title>Johns Hopkins University (Baltimore, MD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/maryland/#fce-0072"/>
+    <id>https://fair-hire-radar.netlify.app/states/maryland/#fce-0072</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>university and health system. In their words: “Broaden access to employment at Johns Hopkins University and Health System for citizens with criminal records” Proof: https://hopkinslocal.jhu.edu/hopkinslocal-goals/hire-goals/</summary>
+  </entry>
+  <entry>
+    <title>Roca, Inc. (Roca Baltimore) (Baltimore, MD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/maryland/#fce-0073"/>
+    <id>https://fair-hire-radar.netlify.app/states/maryland/#fce-0073</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>violence prevention nonprofit. In their words: “Roca leaders said their best candidates come from communities like those they serve. They value lived experience as much as formal credentials and have hired formerly incarcerated individuals” Proof: https://www.thebanner.com/community/local-news/roca-baltimore-violence-prevention-program-PGSLEJE4ONHT5FYINMYZQVSLVI/</summary>
+  </entry>
+  <entry>
+    <title>Second Chance, Inc. (Baltimore, MD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/maryland/#fce-0074"/>
+    <id>https://fair-hire-radar.netlify.app/states/maryland/#fce-0074</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>architectural salvage. In their words: “We are proud to provide background-friendly employment to those who need it most.” Proof: https://secondchanceinc.org/news/renewing-the-past-the-second-chance-inc-guide-to-architectural-salvage/</summary>
+  </entry>
+</feed>

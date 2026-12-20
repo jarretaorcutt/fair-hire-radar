@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Texas</title>
+  <link href="https://fair-hire-radar.netlify.app/states/texas/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/texas/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/texas/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Cafe Momentum (Dallas, TX) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/texas/#fce-0172"/>
+    <id>https://fair-hire-radar.netlify.app/states/texas/#fce-0172</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>youth job training nonprofit. In their words: “a paid internship for young people ages 15–19 with lived experience in the juvenile justice system within the last 12 months” Proof: https://cafemomentum.org/cafe-momentum-internship/</summary>
+  </entry>
+  <entry>
+    <title>City of Dallas (Dallas, TX) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/texas/#fce-0173"/>
+    <id>https://fair-hire-radar.netlify.app/states/texas/#fce-0173</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>city government. In their words: “The Fresh Start Employment Program helps unemployed or underemployed individuals with criminal backgrounds secure full-time jobs with the City of Dallas” Proof: https://dallascityhall.com/departments/humanresources/Pages/Workforce-Initiative.aspx</summary>
+  </entry>
+  <entry>
+    <title>Goodwill Industries of Houston (Houston, TX) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/texas/#fce-0174"/>
+    <id>https://fair-hire-radar.netlify.app/states/texas/#fce-0174</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>nonprofit thrift stores and job training. In their words: “At Goodwill Houston, it is our mission to create and provide jobs for disabled in Houston TX as well as those with criminal histories” Proof: https://www.goodwillhouston.org/houston-second-chance-employment/</summary>
+  </entry>
+  <entry>
+    <title>Miles of Freedom (Dallas, TX) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/texas/#fce-0175"/>
+    <id>https://fair-hire-radar.netlify.app/states/texas/#fce-0175</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>lawn service and reentry nonprofit. In their words: “We do this through wraparound reentry services that include job readiness, case management, and transitional employment opportunities through our Lawn Service Social Enterprise.” Proof: http://milesoffreedom.org/career-internships/</summary>
+  </entry>
+  <entry>
+    <title>Ruthie&#x27;s For Good (Dallas, TX) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/texas/#fce-0176"/>
+    <id>https://fair-hire-radar.netlify.app/states/texas/#fce-0176</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>restaurant. In their words: “serves as a fresh start employer, hiring individuals who have served their time in prison and need a fresh start” Proof: https://www.dallasexaminer.com/local-news/ruthies-cafe-healthy-meals-281715</summary>
+  </entry>
+</feed>

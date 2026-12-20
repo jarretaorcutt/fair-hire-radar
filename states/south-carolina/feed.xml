@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: South Carolina</title>
+  <link href="https://fair-hire-radar.netlify.app/states/south-carolina/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/south-carolina/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/south-carolina/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>JUMPSTART Landscaping (JUMPSTART SC) (Spartanburg, SC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-carolina/#fce-0165"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-carolina/#fce-0165</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>landscaping. In their words: “One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed” Proof: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc</summary>
+  </entry>
+  <entry>
+    <title>Soteria at Work (Soteria CDC) (Greenville, SC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-carolina/#fce-0166"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-carolina/#fce-0166</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>employer network and job training. In their words: “Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training.” Proof: https://www.soteriacdc.org/programs</summary>
+  </entry>
+  <entry>
+    <title>Turn90 (North Charleston, SC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-carolina/#fce-0167"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-carolina/#fce-0167</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>employer. In their words: “We intentionally hire people with the longest criminal records, violent charges, no work history” Proof: https://turnninety.com/wp-content/uploads/2025/02/Issued-Audited-Financial-Statements-Turn-90-for-the-year-ended-December-31-2023.pdf</summary>
+  </entry>
+</feed>

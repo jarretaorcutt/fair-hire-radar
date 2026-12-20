@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Vermont</title>
+  <link href="https://fair-hire-radar.netlify.app/states/vermont/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/vermont/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/vermont/feed.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Middlebury College (Middlebury, VT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/vermont/#fce-0262"/>
+    <id>https://fair-hire-radar.netlify.app/states/vermont/#fce-0262</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>private liberal arts college. In their words: “Middlebury College hires them as regular employees of Dining Services.” Proof: https://www.middlebury.edu/stories/news/2023/04/middleburys-inclusive-hiring-pilot-provides-opportunity-formerly-incarcerated-women</summary>
+  </entry>
+  <entry>
+    <title>Glavel (Essex, VT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/vermont/#fce-0263"/>
+    <id>https://fair-hire-radar.netlify.app/states/vermont/#fce-0263</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>foam glass gravel manufacturer. In their words: “Glavel has also found ways to promote social justice by working with the organization Working Fields, which connects Glavel with job candidates who have been previously incarcerated.” Proof: https://passivehouseaccelerator.com/articles/exploring-glavel-s-new-saxon-hill-facility-with-founder-rob-conboy</summary>
+  </entry>
+  <entry>
+    <title>Rhino Foods (Burlington, VT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/vermont/#fce-0178"/>
+    <id>https://fair-hire-radar.netlify.app/states/vermont/#fce-0178</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>ice cream and food manufacturing. In their words: “Yes. Rhino Foods hires people with criminal records.” Proof: https://secondchanceemployers.org/employer/rhino-foods</summary>
+  </entry>
+</feed>

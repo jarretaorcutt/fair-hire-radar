@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: South Dakota</title>
+  <link href="https://fair-hire-radar.netlify.app/states/south-dakota/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/south-dakota/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/south-dakota/feed.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Sands Wall Systems (Tea, SD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0283"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0283</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>drywall and framing contractor. In their words: “guys would get a second or third chance, as long as they weren’t at risk of hurting themselves or a co-worker, or losing us a customer.” Proof: https://www.dakotanewsnow.com/2025/01/30/greg-sands-overcame-addiction-prison-find-success-now-hes-seeking-final-chapter/</summary>
+  </entry>
+  <entry>
+    <title>Convicted Designs (Hill City, SD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0284"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0284</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>tattoo parlor. In their words: “Convicted Designs employs former prisoners who want to get their lives back on track” Proof: https://www.kotatv.com/2024/03/11/tattoo-parlor-opens-new-location-hopes-give-convicted-felons-second-chance/</summary>
+  </entry>
+  <entry>
+    <title>Knife River South Dakota (Sioux Falls, SD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0285"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0285</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>construction materials producer. In their words: “we were able to take a chance on him, and it worked out great.” Proof: https://siouxfalls.business/from-day-laborer-to-plant-operator-hard-work-and-trust-lead-to-incredible-turnaround-story/</summary>
+  </entry>
+  <entry>
+    <title>Horizontal Machining &amp; Manufacturing Inc. (HMMI) (Huron, SD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0205"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0205</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>machining and manufacturing. In their words: “HMMI is proud to work closely with the area&#x27;s Drug Court and state prison system to help paroled felons and those recovering from addictions achieve a second chance” Proof: https://www.hmmi-huron.com/hmm-our-team</summary>
+  </entry>
+  <entry>
+    <title>Metal Craft Industries (Baltic, SD) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0206"/>
+    <id>https://fair-hire-radar.netlify.app/states/south-dakota/#fce-0206</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>metal manufacturing. In their words: “Van Zanten regularly hires inmates, including those who worked for him while the business was still located in the penitentiary.” Proof: https://southdakotasearchlight.com/2026/06/18/sioux-falls-man-on-parole-for-manslaughter-is-charged-with-providing-drugs-that-killed-his-niece/</summary>
+  </entry>
+</feed>

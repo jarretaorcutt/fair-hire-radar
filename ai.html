@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Fair Hire Radar With Your AI: Weekly Alerts, MCP Server, Open Data | Fair Hire Radar</title>
+<meta name="description" content="Point ChatGPT, Claude or any AI at Fair Hire Radar and get new fair chance employers near you every week. Free MCP server, open data, and code you can copy for your own job search.">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta name="author" content="Jarret Orcutt">
+<link rel="canonical" href="https://fair-hire-radar.netlify.app/ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fair Hire Radar">
+<meta property="og:title" content="Use Fair Hire Radar With Your AI: Weekly Alerts, MCP Server, Open Data | Fair Hire Radar">
+<meta property="og:description" content="Point ChatGPT, Claude or any AI at Fair Hire Radar and get new fair chance employers near you every week. Free MCP server, open data, and code you can copy for your own job search.">
+<meta property="og:url" content="https://fair-hire-radar.netlify.app/ai.html">
+<meta property="og:image" content="https://fair-hire-radar.netlify.app/assets/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Use Fair Hire Radar With Your AI: Weekly Alerts, MCP Server, Open Data | Fair Hire Radar">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="author" href="https://jarretaorcutt.github.io/">
+<link rel="alternate" type="application/atom+xml" title="Fair Hire Radar: new listings" href="feed.xml">
+<link rel="stylesheet" href="assets/retro.css">
+<link rel="stylesheet" href="assets/states.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Use Fair Hire Radar with your AI", "url": "https://fair-hire-radar.netlify.app/ai.html", "author": {"@type": "Person", "name": "Jarret Orcutt", "url": "https://jarretaorcutt.github.io/", "sameAs": ["https://www.linkedin.com/in/jarret-orcutt/"]}, "dateModified": "2026-12-20", "description": "Point ChatGPT, Claude or any AI at Fair Hire Radar and get new fair chance employers near you every week. Free MCP server, open data, and code you can copy for your own job search."}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<div class="washi page">
+<header>
+  <div class="wrap" style="padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;color:#111;text-decoration:none">
+      <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><path d="M30.5 8.5 A15 15 0 1 0 34.5 21" fill="none" stroke="#111" stroke-width="3.6" stroke-linecap="round"/><path d="M29 10 A13 13 0 0 0 9 14" fill="none" stroke="#111" stroke-width="1.4" stroke-linecap="round" opacity=".5"/></svg>
+      <span class="mincho" style="font-weight:700;font-size:22px">Fair Hire Radar</span>
+    </a>
+    <nav class="nav" aria-label="Main" style="display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px">
+      <a href="index.html#map">Search the map</a>
+      <a href="states/">All states</a>
+      <a href="seekers.html">Looking for work</a>
+      <a href="employers.html">For employers</a>
+      <a href="ai.html">Use it with AI</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" data-title="Use it with AI · Fair Hire Radar" style="padding-bottom:56px">
+  <section class="sec" style="gap:16px">
+    <p class="kicker">Point your AI at it</p>
+    <h1 class="h1">Use Fair Hire Radar with your AI</h1>
+    <p class="lede">261 fair chance employers, each with proof, in a form any AI can read. Ask it once, or let it check for you every week.</p>
+  </section>
+  <section class="sec" id="ask" aria-labelledby="a-h">
+    <h2 id="a-h" class="h2">1. Ask your AI to watch your state</h2>
+    <p style="margin:0">Paste this into ChatGPT, Claude, Gemini or any assistant that can open web pages. Change the state and town. If your assistant can run scheduled tasks, set it to weekly.</p>
+    <pre class="prompt">Once a week, open https://fair-hire-radar.netlify.app/states/nevada/ and tell me about any fair chance employers near [your town] that are new since last week. For each one, show the employer&#x27;s own words and the proof link.</pre>
+  </section>
+  <section class="sec" id="mcp" aria-labelledby="m-h">
+    <h2 id="m-h" class="h2">2. Connect the MCP server</h2>
+    <p style="margin:0">For Claude Desktop, Claude Code and other apps that support the Model Context Protocol. The server is one Python file with no packages to install. It gives your AI four tools: find employers by state and town, see what is new this week, get first-week reentry help for a state, and list every state. Download the code, then add this to your app's MCP settings:</p>
+    <pre class="code">{
+  &quot;mcpServers&quot;: {
+    &quot;fair-hire-radar&quot;: {
+      &quot;command&quot;: &quot;python&quot;,
+      &quot;args&quot;: [
+        &quot;/path/to/fair-hire-radar/mcp/server.py&quot;
+      ]
+    }
+  }
+}</pre>
+    <p style="margin:0">Then ask: “What fair chance employers are new in Ohio this week?” The setup guide is in <code>mcp/README.md</code> in the code.</p>
+  </section>
+  <section class="sec" id="feeds" aria-labelledby="f-h">
+    <h2 id="f-h" class="h2">3. Follow the feeds</h2>
+    <p style="margin:0">Every state page has an Atom feed of new listings, and there is one for the whole country: <a href="feed.xml">feed.xml</a>. Any feed reader can follow it.</p>
+  </section>
+  <section class="sec" id="data" aria-labelledby="d-h">
+    <h2 id="d-h" class="h2">4. Use the data</h2>
+    <ul style="margin:0">
+      <li><a href="data/feed.json">data/feed.json</a>: every listing and every state's first-week resources, as JSON</li>
+      <li><a href="data/employers.csv">data/employers.csv</a>: the list as a spreadsheet</li>
+      <li><a href="llms.txt">llms.txt</a> and <a href="llms-full.txt">llms-full.txt</a>: the whole site as plain text for AI</li>
+      <li>Every state page has a plain-text copy at <code>states/&lt;state&gt;/index.md</code></li>
+    </ul>
+  </section>
+  <section class="sec" id="build" aria-labelledby="b-h">
+    <h2 id="b-h" class="h2">5. Build your own</h2>
+    <p style="margin:0">Fair Hire Radar is a worked example of an automated job search on one topic. The same code can track any kind of employer: veteran hiring, apprenticeships, a trade, a city. Copy it, change <code>config.json</code> and the two data files, run <code>python scripts/build.py</code>, and turn on the weekly check. The <code>README.md</code> and <code>AGENTS.md</code> files walk you, or your AI, through it. The code is free to use under the MIT license.</p>
+  </section>
+  <section class="sec" id="fresh" aria-labelledby="k-h">
+    <h2 id="k-h" class="h2">How it stays fresh</h2>
+    <p style="margin:0">Every week, an automated check re-opens every proof link and confirms the employer's words are still on the page. Problems are flagged for a fresh check. New employers are found and verified with AI, and each one goes on the list only after its own words are matched on its page.</p>
+  </section>
+  <div class="by" style="margin-top:56px"><div><p>Built by <a href="https://jarretaorcutt.github.io/" rel="author">Jarret Orcutt</a> to show how one person can automate a job search, prove every result, and keep it current.</p></div><div class="actions"><a class="btn" href="https://jarretaorcutt.github.io/talks/">Invite Jarret to speak</a></div></div>
+</main>
+<footer class="site-foot">
+  <div class="in">
+    <p class="by-line">Built by <a href="https://jarretaorcutt.github.io/" rel="author">Jarret Orcutt</a>. He speaks to sentencing commissions, workforce boards and universities about fair chance hiring. <a href="https://jarretaorcutt.github.io/talks/">Invite him to speak to your organization</a> · <a href="https://www.linkedin.com/in/jarret-orcutt/">LinkedIn</a></p>
+    <p>Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.</p>
+    <p class="links">See something wrong, or know an employer we missed? <a href="https://github.com/jarretaorcutt/fair-hire-radar/issues/new?title=Problem%3A%20the%20AI%20page&amp;body=">Report a problem</a>. Updated every week. <a href="how.html">How we check</a> · <a href="https://github.com/jarretaorcutt/fair-hire-radar">The code (free, MIT)</a>. Data: <a href="data/feed.json">feed.json</a> · <a href="data/employers.csv">employers.csv</a> · <a href="llms.txt">llms.txt</a> · <a href="feed.xml">new listings (Atom)</a></p>
+  </div>
+</footer>
+</div>
+</body>
+</html>

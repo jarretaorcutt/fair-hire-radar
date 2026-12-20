@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Utah</title>
+  <link href="https://fair-hire-radar.netlify.app/states/utah/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/utah/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/utah/feed.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>LiveSwitch (Salt Lake City, UT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/utah/#fce-0270"/>
+    <id>https://fair-hire-radar.netlify.app/states/utah/#fce-0270</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>real-time video software company. In their words: “LiveSwitch believes in second chances.” Proof: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/</summary>
+  </entry>
+  <entry>
+    <title>Advantage Services, Inc. (Salt Lake City, UT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/utah/#fce-0271"/>
+    <id>https://fair-hire-radar.netlify.app/states/utah/#fce-0271</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>nonprofit social enterprise (landscaping, custodial, moving). In their words: “Over the years we have adapted into a Social Enterprise model to provide supportive and permanent employment to anyone with any disability or those who are disadvantaged (homeless, coming out of Jail or prison, living below the poverty level. etc.).” Proof: https://asofutah.com/wp-content/uploads/2023/02/2022-Final-Employment-Report.pdf</summary>
+  </entry>
+  <entry>
+    <title>The Other Side Thrift Boutique (Murray, UT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/utah/#fce-0272"/>
+    <id>https://fair-hire-radar.netlify.app/states/utah/#fce-0272</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>thrift store social enterprise. In their words: “As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves.” Proof: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/</summary>
+  </entry>
+  <entry>
+    <title>Rize Sweet Rollz (South Salt Lake, UT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/utah/#fce-0177"/>
+    <id>https://fair-hire-radar.netlify.app/states/utah/#fce-0177</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>cinnamon roll bakery. In their words: “hires other former inmates who are also having a hard time finding work” Proof: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/</summary>
+  </entry>
+</feed>

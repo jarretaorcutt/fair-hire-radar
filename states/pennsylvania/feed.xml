@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Pennsylvania</title>
+  <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/pennsylvania/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/pennsylvania/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Center for Employment Opportunities (CEO) - Harrisburg (Harrisburg, PA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0156"/>
+    <id>https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0156</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry employment nonprofit. In their words: “The Center for Employment Opportunities (CEO) Harrisburg provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration.” Proof: https://www.ceoworks.org/locations/harrisburg</summary>
+  </entry>
+  <entry>
+    <title>Center for Employment Opportunities (CEO) - Philadelphia (Philadelphia, PA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0157"/>
+    <id>https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0157</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry employment nonprofit. In their words: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration.” Proof: https://ceoworks.org/locations/philadelphia</summary>
+  </entry>
+  <entry>
+    <title>Center for Employment Opportunities (CEO) - Pittsburgh (Pittsburgh, PA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0158"/>
+    <id>https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0158</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>transitional jobs nonprofit. In their words: “The nonprofit puts justice-impacted people on a transition work crew for daily pay on day one” Proof: https://www.ceoworks.org/blog/finding-stability-and-rebuilding-a-life-anthonys-reckoning</summary>
+  </entry>
+  <entry>
+    <title>Flagger Force (Hummelstown, PA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0159"/>
+    <id>https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0159</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>traffic control services. In their words: “We also pride ourselves on being a fair chance (also known as second chance) employer.” Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/</summary>
+  </entry>
+  <entry>
+    <title>Flagger Force (, PA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0160"/>
+    <id>https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0160</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>traffic control and flagging services. In their words: “We also pride ourselves on being a fair chance (also known as second chance) employer.” Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/</summary>
+  </entry>
+  <entry>
+    <title>Triple Bottom Brewing (Philadelphia, PA) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0162"/>
+    <id>https://fair-hire-radar.netlify.app/states/pennsylvania/#fce-0162</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>craft brewery. In their words: “we’ve operated as a fair chance employer — actively creating jobs and pathways for people who have been overlooked and underestimated, particularly those impacted by the justice system” Proof: https://www.phila.gov/2026-04-30-fair-chance-hiring-initiative-spotlight-triple-bottom-brewing/</summary>
+  </entry>
+</feed>

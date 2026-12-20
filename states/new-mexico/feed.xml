@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: New Mexico</title>
+  <link href="https://fair-hire-radar.netlify.app/states/new-mexico/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/new-mexico/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/new-mexico/feed.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>PESCO (Farmington, NM) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0273"/>
+    <id>https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0273</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>pipefitting and industrial fabrication company. In their words: “It was only four days after his release from prison that Pedro began his career at PESCO.” Proof: https://www.pescoinc.biz/employee-spotlight-pedro-stevens</summary>
+  </entry>
+  <entry>
+    <title>New Mexico Reentry Center (social enterprise print shop) (Albuquerque, NM) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0274"/>
+    <id>https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0274</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>reentry nonprofit social enterprise. In their words: “Justice-impacted applicants encouraged; training provided” Proof: https://nmreentrycenter.org/app3</summary>
+  </entry>
+  <entry>
+    <title>Escondido (Santa Fe, NM) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0275"/>
+    <id>https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0275</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>restaurant. In their words: “I want my employees to have criminal backgrounds,” Proof: https://www.santafenewmexican.com/news/business/fernando-ruizs-escondido-restaurant-now-serving-classic-dishes-and-second-chances/article_00636d86-58cd-11ef-8289-f758ecdf0bef.html</summary>
+  </entry>
+  <entry>
+    <title>Edifice (Structures with Character) (Las Cruces, NM) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0276"/>
+    <id>https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0276</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>portable building and shed manufacturer. In their words: “We’ve had a few of these guys and, so far, they have been very good experiences.” Proof: https://shedbusinessjournal.com/building-up-in-the-southwest/</summary>
+  </entry>
+  <entry>
+    <title>Fathers Building Futures (Albuquerque, NM) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0110"/>
+    <id>https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0110</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry job training nonprofit. In their words: “It&#x27;s paid on-the-job training, it&#x27;s part-time temporary employment, 25 hours a week, $15 an hour.” Proof: https://www.abqjournal.com/good-news/fathers-building-futures-help-ex-cons-rebuild-their-lives/565855</summary>
+  </entry>
+  <entry>
+    <title>Urban Alchemy (Santa Fe, Agape House) (Santa Fe, NM) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0111"/>
+    <id>https://fair-hire-radar.netlify.app/states/new-mexico/#fce-0111</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>nonprofit social enterprise. In their words: “The nonprofit, which primarily hires people who have been incarcerated” Proof: https://www.santafenewmexican.com/news/local_news/for-employees-urban-alchemy-presence-in-santa-fe-a-boon/article_25b4edcb-7335-4a0f-9d67-dc54c27ccdac.html</summary>
+  </entry>
+</feed>

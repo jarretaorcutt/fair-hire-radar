@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Connecticut</title>
+  <link href="https://fair-hire-radar.netlify.app/states/connecticut/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/connecticut/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/connecticut/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>American Civil Liberties Union of Connecticut (Hartford, CT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/connecticut/#fce-0038"/>
+    <id>https://fair-hire-radar.netlify.app/states/connecticut/#fce-0038</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>civil liberties nonprofit. In their words: “strongly encourages immigrants, people of color, indigenous people, LGBTQ+ people, people with disabilities, women, and formerly incarcerated and justice-impacted people to apply.” Proof: https://www.idealist.org/en/nonprofit-job/fdcf38a34dd64361a102069e57c8fc87-administrative-coordinator-aclu-of-connecticut-hartford</summary>
+  </entry>
+  <entry>
+    <title>EMERGE Connecticut (New Haven, CT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/connecticut/#fce-0039"/>
+    <id>https://fair-hire-radar.netlify.app/states/connecticut/#fce-0039</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>reentry social enterprise. In their words: “As a social enterprise, EMERGE supports people returning home from incarceration by employing them” Proof: https://www.emergect.net/about</summary>
+  </entry>
+  <entry>
+    <title>Entry Point Staffing (Career Resources Inc.) (Bridgeport, CT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/connecticut/#fce-0040"/>
+    <id>https://fair-hire-radar.netlify.app/states/connecticut/#fce-0040</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>temporary staffing agency. In their words: “temporary staffing program for system-impacted individuals across the state of Connecticut” Proof: https://entrypointstaffing.org/</summary>
+  </entry>
+  <entry>
+    <title>Hope &amp; Hearth Bakery (Norwalk, CT) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/connecticut/#fce-0041"/>
+    <id>https://fair-hire-radar.netlify.app/states/connecticut/#fce-0041</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>bakery. In their words: “knew she wanted to hire reentering citizens when she launched her baked goods business” Proof: https://www.wshu.org/connecticut-news/2026-11-30/bridgeport-program-helps-returning-citizens-rebuild-their-lives</summary>
+  </entry>
+</feed>

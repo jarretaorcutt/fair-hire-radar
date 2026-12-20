@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Nevada</title>
+  <link href="https://fair-hire-radar.netlify.app/states/nevada/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/nevada/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/nevada/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Impact Sand &amp; Gravel (Impact Companies) (Las Vegas, NV) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/nevada/#fce-0105"/>
+    <id>https://fair-hire-radar.netlify.app/states/nevada/#fce-0105</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>sand and gravel. In their words: “We hire felons. Background history is not an automatic disqualifier at ISG.” Proof: https://www.impactsandandgravel.com/careers/second-chance/</summary>
+  </entry>
+  <entry>
+    <title>ProMax Personnel (Las Vegas) (Las Vegas, NV) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/nevada/#fce-0106"/>
+    <id>https://fair-hire-radar.netlify.app/states/nevada/#fce-0106</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>staffing agency. In their words: “we don&#x27;t think that opportunity should be taken away from anybody just because of something that might have happened in their past.” Proof: https://www.fox5vegas.com/2026/09/10/recovery-friendly-job-fair-csn-connects-second-chance-seekers-with-employers/</summary>
+  </entry>
+  <entry>
+    <title>LadyLux Cleaning Company (Boulder City, NV) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/nevada/#fce-0195"/>
+    <id>https://fair-hire-radar.netlify.app/states/nevada/#fce-0195</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>residential and commercial cleaning. In their words: “Certified women-owned business with second-chance hiring practices supporting our community.” Proof: https://www.ladyluxcleaningco.com/</summary>
+  </entry>
+  <entry>
+    <title>Marathon Truck Body (Reno/Sparks, NV) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/nevada/#fce-0196"/>
+    <id>https://fair-hire-radar.netlify.app/states/nevada/#fce-0196</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>truck body manufacturing. In their words: “Balz was telling us how successful he was in finding reliable employees through this work release program” Proof: https://www.nnbw.com/news/2024/jan/23/ncet-biz-tips-creative-solution-to-finding-employees-leads-to-inmates-turning-lives-around/</summary>
+  </entry>
+</feed>

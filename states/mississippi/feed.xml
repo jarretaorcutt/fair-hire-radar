@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: Mississippi</title>
+  <link href="https://fair-hire-radar.netlify.app/states/mississippi/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/mississippi/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/mississippi/feed.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Goodwill Industries Of Mississippi (Ridgeland, MS) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/mississippi/#fce-0094"/>
+    <id>https://fair-hire-radar.netlify.app/states/mississippi/#fce-0094</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>nonprofit thrift stores and job training. In their words: “Walker started working for Goodwill when he completed his sentence eight years ago.” Proof: https://www.wapt.com/article/new-program-aims-to-help-convicts-reenter-workforce-after-release/36321394</summary>
+  </entry>
+  <entry>
+    <title>Bracken Construction Company / Bracken Equipment Company (Columbus, MS) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/mississippi/#fce-0216"/>
+    <id>https://fair-hire-radar.netlify.app/states/mississippi/#fce-0216</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>construction and equipment rental. In their words: “Kevin Goza, vice president of Bracken Construction and Bracken Equipment Company, has seen what it looks like to employ inmates in a work-release program and those who have recently been released.” Proof: https://www.wlbt.com/2026/04/18/mississippi-employers-embrace-second-chance-hiring-workers-with-criminal-records/</summary>
+  </entry>
+  <entry>
+    <title>Crews, Ferrell &amp; Associates (Shipyard Labor) (Gulf Coast, MS) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/mississippi/#fce-0217"/>
+    <id>https://fair-hire-radar.netlify.app/states/mississippi/#fce-0217</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>shipyard labor contractor. In their words: “To help reduce recidivism along the Gulf Coast, we focus many of our resources on hiring and training formerly incarcerated individuals.” Proof: https://msapprenticeship.works/map-supports-crews-and-ferrell-in-launching-their-first-ra-program/</summary>
+  </entry>
+</feed>

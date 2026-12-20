@@ -1,0 +1,12 @@
+{
+  "site_name": "Fair Hire Radar",
+  "base_url": "https://fair-hire-radar.netlify.app",
+  "index": true,
+  "repo_url": "https://github.com/jarretaorcutt/fair-hire-radar",
+  "author": {
+    "name": "Jarret Orcutt",
+    "url": "https://jarretaorcutt.github.io/",
+    "talks_url": "https://jarretaorcutt.github.io/talks/",
+    "linkedin": "https://www.linkedin.com/in/jarret-orcutt/"
+  }
+}

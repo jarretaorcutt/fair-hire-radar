@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fair Hire Radar: District of Columbia</title>
+  <link href="https://fair-hire-radar.netlify.app/states/district-of-columbia/"/>
+  <link rel="self" href="https://fair-hire-radar.netlify.app/states/district-of-columbia/feed.xml"/>
+  <id>https://fair-hire-radar.netlify.app/states/district-of-columbia/feed.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>Jarret Orcutt</name><uri>https://jarretaorcutt.github.io/</uri></author>
+  <entry>
+    <title>Kitchen Savages (Washington, DC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0252"/>
+    <id>https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0252</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>soul food restaurant. In their words: “At Kitchen Savages, 18 of the 23 employees reside in Ward 8 and many of them are on their second or third chance at a fresh start.” Proof: https://www.fox5dc.com/news/kitchen-savages-chef-serves-up-second-chances-for-southeast-community</summary>
+  </entry>
+  <entry>
+    <title>The Village Cafe (Washington, DC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0253"/>
+    <id>https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0253</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>coffee shop and café. In their words: “The Village Cafe, which opened in 2019, exclusively hires employees from DC Career Connect (for 17 to 24 year olds) and Project Empowerment (for 24 to 54 year olds); both non-profits offer employment placement for those with felony convictions or who are experiencing homelessness.” Proof: https://www.insidehook.com/culture/three-dc-20-somethings-changing-lives-village-cafe</summary>
+  </entry>
+  <entry>
+    <title>Saving Our Next Generation (Clean Streets Team) (Washington, DC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0254"/>
+    <id>https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0254</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>city-contracted cleaning crew. In their words: “after being awarded contracts from the city, he began a Clean Streets Team that, using city funding, not only employs citizens entering the community” Proof: https://wtop.com/dc/2022/04/clean-streets-team-provides-1st-jobs-for-people-just-released-from-prison/</summary>
+  </entry>
+  <entry>
+    <title>DC Central Kitchen (Washington, DC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0044"/>
+    <id>https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0044</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>food service job training nonprofit. In their words: “We exist to serve students who: have been involved with the justice system (including incarceration); are in recovery from drug or alcohol addiction” Proof: https://dccentralkitchen.org/enroll/</summary>
+  </entry>
+  <entry>
+    <title>Ready, Willing &amp; Working (Washington, DC) hires people with records</title>
+    <link href="https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0045"/>
+    <id>https://fair-hire-radar.netlify.app/states/district-of-columbia/#fce-0045</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>neighborhood cleaning and transitional jobs. In their words: “a second chance through paid work, on a Clean Team keeping DC&#x27;s neighborhoods clean” Proof: https://www.rwwdc.org/</summary>
+  </entry>
+</feed>
