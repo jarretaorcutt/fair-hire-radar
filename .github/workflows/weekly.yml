@@ -33,4 +33,6 @@ jobs:
         if: hashFiles('data/weekly_problems.md') != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Weekly check $(date -u +%F): needs a look" --body-file data/weekly_problems.md --label "weekly check" || gh issue create --title "Weekly check $(date -u +%F): needs a look" --body-file data/weekly_problems.md
+        run: |
+          gh issue create --title "Weekly check $(date -u +%F): needs a look" --body-file data/weekly_problems.md --label "weekly check" \
+            || gh issue create --title "Weekly check $(date -u +%F): needs a look" --body-file data/weekly_problems.md
