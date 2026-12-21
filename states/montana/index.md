@@ -17,7 +17,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Past evidence
 
-These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+Each of these employers said in public, at some point, that it hires or welcomes people with records. That posting or page has since come down or changed. That doesn’t close the door: an employer that has opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires for, what it looks for and what it takes to get there.
 
 - No listings.
 
@@ -56,7 +56,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 

@@ -165,7 +165,8 @@ PROMPTS = [{"name": "weekly_check", "title": "Weekly fair chance check",
                           {"name": "town", "description": "Your town (optional)", "required": False}]}]
 INSTRUCTIONS = ("Automated search and weekly updates. No human has checked these listings. "
                 "Quote and link the source with attribution. Never assume an opening or hiring policy. "
-                "Tell people to contact the business directly. Keep past evidence separate. "
+                "Tell people to contact the business directly. Keep past evidence separate: it is still a fair chance lead "
+                "(the employer opened its door before), never an open job. "
                 "For weekly results call whats_new and follow pagination. General information only.")
 
 

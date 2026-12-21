@@ -63,8 +63,11 @@ NOTICE = ("Automated search and weekly updates. No human has checked these listi
           "to ask about current openings and its policy for the role and location.")
 DISCLAIMER = (f"{SITE} is independent. {NOTICE} Sources can change or be wrong. "
               "For legal questions, confirm the rules with the agency or a lawyer. This is general information only.")
-PAST = ("These sources previously mentioned fair-chance hiring. The posting or wording is no longer available "
-        "or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.")
+PAST = ("Each of these employers said in public, at some point, that it hires or welcomes people with records. "
+        "That posting or page has since come down or changed. That doesn’t close the door: an employer that has "
+        "opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it "
+        "doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires "
+        "for, what it looks for and what it takes to get there.")
 REPORT = "Public GitHub report. Share only the business name and public link. Leave out personal and case details."
 
 
@@ -290,7 +293,8 @@ def faq_items(code, name, ok, res, law=None):
          "Only the employer can explain its current policy."),
         ("How often are listings checked?",
          "Each week software tries to match the recorded words. A missing source moves a previously supported lead "
-         "to past evidence. A blocked or unreadable page goes under needs a check."),
+         "to past evidence, where it stays listed: an employer that opened its door before is still worth asking. "
+         "A blocked or unreadable page goes under needs a check."),
         ("Does this cost anything?", f"No. {SITE} is free, with no sign-up and no ads."),
     ]
     if rec or legal:
@@ -557,7 +561,7 @@ def how_page(emps, today):
   </section>
   <section class="sec" aria-labelledby="w-h">
     <h2 id="w-h" class="h2">How it stays current</h2>
-    <p style="margin:0">Each week software tries to match the full quote, ignoring formatting. A blocked page, unreadable PDF or uncertain lead goes under “Needs a check.” A missing page or changed quote moves a previously supported lead to past evidence. We keep its source and date. A link check alone cannot establish current hiring.</p>
+    <p style="margin:0">Each week software tries to match the full quote, ignoring formatting. A blocked page, unreadable PDF or uncertain lead goes under “Needs a check.” A missing page or changed quote moves a previously supported lead to past evidence. We keep its source and date, and it stays a lead. A link check alone cannot establish current hiring.</p>
   </section>
   <section class="sec" aria-labelledby="n-h">
     <h2 id="n-h" class="h2">What we do not measure</h2>

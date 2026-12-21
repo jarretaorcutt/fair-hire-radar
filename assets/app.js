@@ -23,7 +23,7 @@
   const MARK = {
     verified: ["AUTOMATED LEAD", "t-ver", "No human review. Call the business about openings and hiring rules."],
     needs_check: ["NEEDS A CHECK", "t-weak", "The evidence is uncertain or unreadable. Contact the business directly."],
-    historical: ["PAST EVIDENCE", "t-weak", "Earlier posting or wording no longer available. Ask the business about its policy today."]
+    historical: ["PAST EVIDENCE", "t-weak", "The posting came down, but this employer opened its door to people with records before. Still a lead: ask the business what applies today."]
   };
   let ALL = [], ver = {};
   const S = { st: "NV", scope: "verified", q: "" };
