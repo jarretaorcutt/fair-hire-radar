@@ -1,13 +1,13 @@
 # Fair chance jobs in Kentucky
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **DV8 Kitchen (DV8 Vocational & Training Foundation)** (commercial kitchen and meal service, Lexington, KY). Employer page: “DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work.” Source: https://www.dv8kitchen.com/ . Last recorded 2026-12-20.
-- **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit, Louisville, KY). News report: “CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years” Source: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last recorded 2026-12-20.
+- **DV8 Kitchen (DV8 Vocational & Training Foundation)** (commercial kitchen and meal service, Lexington, KY). Employer page: “DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work.” Source: https://www.dv8kitchen.com/ . Last recorded 2026-12-21.
+- **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit, Louisville, KY). News report: “CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years” Source: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

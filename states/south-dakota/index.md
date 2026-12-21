@@ -1,16 +1,16 @@
 # Fair chance jobs in South Dakota
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Metal Craft Industries** (metal manufacturing, Baltic, SD). News report: “Van Zanten regularly hires inmates, including those who worked for him while the business was still located in the penitentiary.” Source: https://southdakotasearchlight.com/2026/06/18/sioux-falls-man-on-parole-for-manslaughter-is-charged-with-providing-drugs-that-killed-his-niece/ . Last recorded 2026-12-20.
-- **Convicted Designs** (tattoo parlor, Hill City, SD). News report: “Convicted Designs employs former prisoners who want to get their lives back on track” Source: https://www.kotatv.com/2024/03/11/tattoo-parlor-opens-new-location-hopes-give-convicted-felons-second-chance/ . Last recorded 2026-12-20.
-- **Horizontal Machining & Manufacturing Inc. (HMMI)** (machining and manufacturing, Huron, SD). Employer page: “HMMI is proud to work closely with the area's Drug Court and state prison system to help paroled felons and those recovering from addictions achieve a second chance” Source: https://www.hmmi-huron.com/hmm-our-team . Last recorded 2026-12-20.
-- **Knife River South Dakota** (construction materials producer, Sioux Falls, SD). Employer policy or program: “we were able to take a chance on him, and it worked out great.” Source: https://siouxfalls.business/from-day-laborer-to-plant-operator-hard-work-and-trust-lead-to-incredible-turnaround-story/ . Last recorded 2026-12-20.
-- **Sands Wall Systems** (drywall and framing contractor, Tea, SD). News report: “guys would get a second or third chance, as long as they weren’t at risk of hurting themselves or a co-worker, or losing us a customer.” Source: https://www.dakotanewsnow.com/2025/01/30/greg-sands-overcame-addiction-prison-find-success-now-hes-seeking-final-chapter/ . Last recorded 2026-12-20.
+- **Metal Craft Industries** (metal manufacturing, Baltic, SD). News report: “Van Zanten regularly hires inmates, including those who worked for him while the business was still located in the penitentiary.” Source: https://southdakotasearchlight.com/2026/06/18/sioux-falls-man-on-parole-for-manslaughter-is-charged-with-providing-drugs-that-killed-his-niece/ . Last recorded 2026-12-21.
+- **Convicted Designs** (tattoo parlor, Hill City, SD). News report: “Convicted Designs employs former prisoners who want to get their lives back on track” Source: https://www.kotatv.com/2024/03/11/tattoo-parlor-opens-new-location-hopes-give-convicted-felons-second-chance/ . Last recorded 2026-12-21.
+- **Horizontal Machining & Manufacturing Inc. (HMMI)** (machining and manufacturing, Huron, SD). Employer page: “HMMI is proud to work closely with the area's Drug Court and state prison system to help paroled felons and those recovering from addictions achieve a second chance” Source: https://www.hmmi-huron.com/hmm-our-team . Last recorded 2026-12-21.
+- **Knife River South Dakota** (construction materials producer, Sioux Falls, SD). Employer policy or program: “we were able to take a chance on him, and it worked out great.” Source: https://siouxfalls.business/from-day-laborer-to-plant-operator-hard-work-and-trust-lead-to-incredible-turnaround-story/ . Last recorded 2026-12-21.
+- **Sands Wall Systems** (drywall and framing contractor, Tea, SD). News report: “guys would get a second or third chance, as long as they weren’t at risk of hurting themselves or a co-worker, or losing us a customer.” Source: https://www.dakotanewsnow.com/2025/01/30/greg-sands-overcame-addiction-prison-find-success-now-hes-seeking-final-chapter/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

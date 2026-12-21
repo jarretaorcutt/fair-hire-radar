@@ -1,13 +1,13 @@
 # Fair chance jobs in Virginia
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops, Richmond, VA). Government or program list: “I have people who have criminal records who work for me, and I embrace them the same as I would those who don't.” Source: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last recorded 2026-12-20.
-- **Camrett Logistics** (trucking and logistics, Wytheville, VA). Government or program list: “Camrett has had many success stories when it comes to second-chance employment.” Source: https://virginiahasjobs.com/FairChance . Last recorded 2026-12-20.
+- **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops, Richmond, VA). Government or program list: “I have people who have criminal records who work for me, and I embrace them the same as I would those who don't.” Source: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last recorded 2026-12-21.
+- **Camrett Logistics** (trucking and logistics, Wytheville, VA). Government or program list: “Camrett has had many success stories when it comes to second-chance employment.” Source: https://virginiahasjobs.com/FairChance . Last recorded 2026-12-21.
 
 ## Needs a check
 

@@ -1,13 +1,13 @@
 # Fair chance jobs in Kansas
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Maico** (employer, KS). Government or program list: “As far as reservations as far as hiring people with a felony background, there’s a lot of good guys that just simply made a bad choice at some point.” Source: https://www.doc.ks.gov/private-industry-partners . Last recorded 2026-12-20.
-- **Koch Industries** (industrial conglomerate, Wichita, KS). Employer page: “Since 2021, Koch has partnered with Honest Jobs, a company that assists U.S. job seekers who were previously incarcerated. In the first few years of the partnership, Koch hired more than 120 individuals.” Source: https://www.principlebasedmanagement.com/en/stories/finding-a-second-chance-and-success-at-koch . Last recorded 2026-12-20.
+- **Maico** (employer, KS). Government or program list: “As far as reservations as far as hiring people with a felony background, there’s a lot of good guys that just simply made a bad choice at some point.” Source: https://www.doc.ks.gov/private-industry-partners . Last recorded 2026-12-21.
+- **Koch Industries** (industrial conglomerate, Wichita, KS). Employer page: “Since 2021, Koch has partnered with Honest Jobs, a company that assists U.S. job seekers who were previously incarcerated. In the first few years of the partnership, Koch hired more than 120 individuals.” Source: https://www.principlebasedmanagement.com/en/stories/finding-a-second-chance-and-success-at-koch . Last recorded 2026-12-21.
 
 ## Needs a check
 

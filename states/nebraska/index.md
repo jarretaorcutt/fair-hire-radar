@@ -1,14 +1,14 @@
 # Fair chance jobs in Nebraska
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Ybor - A Second Chance Kitchen** (restaurant, Lincoln, NE). News report: “All of its employees are formerly incarcerated, or on a work release program while still in prison.” Source: https://nebraskapublicmedia.org/en/news/news-articles/unconditional-love-nebraska-restaurant-programs-offer-second-chances-for-formerly-incarcerated/ . Last recorded 2026-12-20.
-- **Metropolitan Community College** (community college, Omaha, NE). Employer page: “Jergensen, studying to become a chemical dependency counselor, now works full-time as a data specialist with 180 RAP.” Source: https://www.mccneb.edu/about-mcc/news-center/media-news/features/180-rap-the-right-thing-to-do . Last recorded 2026-12-20.
-- **Ooh De Lally** (restaurant with culinary training, Omaha, NE). News report: “They employ formerly incarcerated individuals, providing them with culinary training.” Source: https://nebraskapublicmedia.org/en/news/news-articles/unconditional-love-nebraska-restaurant-programs-offer-second-chances-for-formerly-incarcerated/ . Last recorded 2026-12-20.
+- **Ybor - A Second Chance Kitchen** (restaurant, Lincoln, NE). News report: “All of its employees are formerly incarcerated, or on a work release program while still in prison.” Source: https://nebraskapublicmedia.org/en/news/news-articles/unconditional-love-nebraska-restaurant-programs-offer-second-chances-for-formerly-incarcerated/ . Last recorded 2026-12-21.
+- **Metropolitan Community College** (community college, Omaha, NE). Employer page: “Jergensen, studying to become a chemical dependency counselor, now works full-time as a data specialist with 180 RAP.” Source: https://www.mccneb.edu/about-mcc/news-center/media-news/features/180-rap-the-right-thing-to-do . Last recorded 2026-12-21.
+- **Ooh De Lally** (restaurant with culinary training, Omaha, NE). News report: “They employ formerly incarcerated individuals, providing them with culinary training.” Source: https://nebraskapublicmedia.org/en/news/news-articles/unconditional-love-nebraska-restaurant-programs-offer-second-chances-for-formerly-incarcerated/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

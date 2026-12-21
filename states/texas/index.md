@@ -1,15 +1,15 @@
 # Fair chance jobs in Texas
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Cafe Momentum** (youth job training nonprofit, Dallas, TX). Employer page: “a paid internship for young people ages 15–19 with lived experience in the juvenile justice system within the last 12 months” Source: https://cafemomentum.org/cafe-momentum-internship/ . Last recorded 2026-12-20.
-- **City of Dallas** (city government, Dallas, TX). Employer policy or program: “The Fresh Start Employment Program helps unemployed or underemployed individuals with criminal backgrounds secure full-time jobs with the City of Dallas” Source: https://dallascityhall.com/departments/humanresources/Pages/Workforce-Initiative.aspx . Last recorded 2026-12-20.
-- **Miles of Freedom** (lawn service and reentry nonprofit, Dallas, TX). Employer page: “We do this through wraparound reentry services that include job readiness, case management, and transitional employment opportunities through our Lawn Service Social Enterprise.” Source: http://milesoffreedom.org/career-internships/ . Last recorded 2026-12-20.
-- **Goodwill Industries of Houston** (nonprofit thrift stores and job training, Houston, TX). Employer page: “At Goodwill Houston, it is our mission to create and provide jobs for disabled in Houston TX as well as those with criminal histories” Source: https://www.goodwillhouston.org/houston-second-chance-employment/ . Last recorded 2026-12-20.
+- **Cafe Momentum** (youth job training nonprofit, Dallas, TX). Employer page: “a paid internship for young people ages 15–19 with lived experience in the juvenile justice system within the last 12 months” Source: https://cafemomentum.org/cafe-momentum-internship/ . Last recorded 2026-12-21.
+- **City of Dallas** (city government, Dallas, TX). Employer policy or program: “The Fresh Start Employment Program helps unemployed or underemployed individuals with criminal backgrounds secure full-time jobs with the City of Dallas” Source: https://dallascityhall.com/departments/humanresources/Pages/Workforce-Initiative.aspx . Last recorded 2026-12-21.
+- **Miles of Freedom** (lawn service and reentry nonprofit, Dallas, TX). Employer page: “We do this through wraparound reentry services that include job readiness, case management, and transitional employment opportunities through our Lawn Service Social Enterprise.” Source: http://milesoffreedom.org/career-internships/ . Last recorded 2026-12-21.
+- **Goodwill Industries of Houston** (nonprofit thrift stores and job training, Houston, TX). Employer page: “At Goodwill Houston, it is our mission to create and provide jobs for disabled in Houston TX as well as those with criminal histories” Source: https://www.goodwillhouston.org/houston-second-chance-employment/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

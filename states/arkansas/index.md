@@ -1,16 +1,16 @@
 # Fair chance jobs in Arkansas
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Goodwill Industries of Arkansas (Transitional Employment Opportunity, TEO)** (nonprofit thrift stores and job training, Little Rock, AR). Employer page: “a 16-week, paid program for people with military service and felony backgrounds” Source: https://www.goodwillar.org/careers-at-goodwill/ . Last recorded 2026-12-20.
-- **LR Chicken and Pancakes** (restaurant, Little Rock, AR). News report: “The restaurant has received assistance from the City of Little Rock's Re-entry Program, to find potential employees that have a criminal background.” Source: https://katv.com/news/local/little-rocks-new-eatery-flips-the-script-on-hiring-offering-a-taste-of-redemption . Last recorded 2026-12-20.
-- **Greenbrier Companies (Greenbrier Marmaduke plant)** (manufacturing plant, Marmaduke, AR). Employer page: “Greenbrier Marmaduke in Arkansas partners with staffing agencies and rehabilitation centers to help people get back on their feet once they are released.” Source: https://www.gbrx.com/press-room/perspectives-updates/second-chance-hiring/ . Last recorded 2026-12-20.
-- **Tru-Fab Co. Metal Products (TFC Inc.)** (sheet metal job shop, North Little Rock, AR). News report: “We partner with reentry organizations and bring in offenders; no background checks.” Source: https://501lifemag.com/maumelle-business-gives-workers-with-felonies-a-second-chance/ . Last recorded 2026-12-20.
-- **Allen Engineering Corporation** (concrete equipment manufacturer, Paragould, AR). News report: “The chaplain requested that the company give an employment opportunity to a recovering addict and former felon who was making a concerted effort to turn his life around.” Source: https://www.aem.org/news/secondchance-employer-allen-engineering-uplifts-local-community-while-addressing-the-labor-shortage . Last recorded 2026-12-20.
+- **Goodwill Industries of Arkansas (Transitional Employment Opportunity, TEO)** (nonprofit thrift stores and job training, Little Rock, AR). Employer page: “a 16-week, paid program for people with military service and felony backgrounds” Source: https://www.goodwillar.org/careers-at-goodwill/ . Last recorded 2026-12-21.
+- **LR Chicken and Pancakes** (restaurant, Little Rock, AR). News report: “The restaurant has received assistance from the City of Little Rock's Re-entry Program, to find potential employees that have a criminal background.” Source: https://katv.com/news/local/little-rocks-new-eatery-flips-the-script-on-hiring-offering-a-taste-of-redemption . Last recorded 2026-12-21.
+- **Greenbrier Companies (Greenbrier Marmaduke plant)** (manufacturing plant, Marmaduke, AR). Employer page: “Greenbrier Marmaduke in Arkansas partners with staffing agencies and rehabilitation centers to help people get back on their feet once they are released.” Source: https://www.gbrx.com/press-room/perspectives-updates/second-chance-hiring/ . Last recorded 2026-12-21.
+- **Tru-Fab Co. Metal Products (TFC Inc.)** (sheet metal job shop, North Little Rock, AR). News report: “We partner with reentry organizations and bring in offenders; no background checks.” Source: https://501lifemag.com/maumelle-business-gives-workers-with-felonies-a-second-chance/ . Last recorded 2026-12-21.
+- **Allen Engineering Corporation** (concrete equipment manufacturer, Paragould, AR). News report: “The chaplain requested that the company give an employment opportunity to a recovering addict and former felon who was making a concerted effort to turn his life around.” Source: https://www.aem.org/news/secondchance-employer-allen-engineering-uplifts-local-community-while-addressing-the-labor-shortage . Last recorded 2026-12-21.
 
 ## Needs a check
 

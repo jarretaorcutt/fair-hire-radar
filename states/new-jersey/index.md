@@ -1,15 +1,15 @@
 # Fair chance jobs in New Jersey
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Hope Chocolates** (chocolate manufacturer, Camden, NJ). News report: “Walton wanted to develop a company that would hire people out of prison and provide them with not just jobs, but careers.” Source: https://nj1015.com/hope-chocolates-camden-prisoners-jobs/ . Last recorded 2026-12-20.
-- **New Jersey Tree Foundation (Green Streets)** (tree planting and urban forestry, Jersey City, NJ). Employer page: “partners with the New Jersey Parole Board to hire men for a tree planting crew, creating transitional jobs for individuals under parole supervision.” Source: https://njtrees.org/services-for-hire/ . Last recorded 2026-12-20.
-- **Port Authority of New York and New Jersey** (regional transit agency, Newark, NJ). News report: “The initiative creates a direct employment pipeline for qualified individuals who are returning to their communities after incarceration” Source: https://njreentry.org/njrc-partners-with-port-authority-to-expand-second-chance-hiring-at-newark-airport/ . Last recorded 2026-12-20.
-- **Returning Citizens Support Group** (reentry support nonprofit, Newark, NJ). Employer page: “We hire people who have been justice-involved, because we know what they bring to this work.” Source: https://www.returningcitizensnj.org/general-5 . Last recorded 2026-12-20.
+- **Hope Chocolates** (chocolate manufacturer, Camden, NJ). News report: “Walton wanted to develop a company that would hire people out of prison and provide them with not just jobs, but careers.” Source: https://nj1015.com/hope-chocolates-camden-prisoners-jobs/ . Last recorded 2026-12-21.
+- **New Jersey Tree Foundation (Green Streets)** (tree planting and urban forestry, Jersey City, NJ). Employer page: “partners with the New Jersey Parole Board to hire men for a tree planting crew, creating transitional jobs for individuals under parole supervision.” Source: https://njtrees.org/services-for-hire/ . Last recorded 2026-12-21.
+- **Port Authority of New York and New Jersey** (regional transit agency, Newark, NJ). News report: “The initiative creates a direct employment pipeline for qualified individuals who are returning to their communities after incarceration” Source: https://njreentry.org/njrc-partners-with-port-authority-to-expand-second-chance-hiring-at-newark-airport/ . Last recorded 2026-12-21.
+- **Returning Citizens Support Group** (reentry support nonprofit, Newark, NJ). Employer page: “We hire people who have been justice-involved, because we know what they bring to this work.” Source: https://www.returningcitizensnj.org/general-5 . Last recorded 2026-12-21.
 
 ## Needs a check
 

@@ -1,13 +1,13 @@
 # Fair chance jobs in Nevada
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **ProMax Personnel (Las Vegas)** (staffing agency, Las Vegas, NV). News report: “we don't think that opportunity should be taken away from anybody just because of something that might have happened in their past.” Source: https://www.fox5vegas.com/2026/09/10/recovery-friendly-job-fair-csn-connects-second-chance-seekers-with-employers/ . Last recorded 2026-12-20.
-- **Marathon Truck Body** (truck body manufacturing, Reno/Sparks, NV). News report: “Balz was telling us how successful he was in finding reliable employees through this work release program” Source: https://www.nnbw.com/news/2024/jan/23/ncet-biz-tips-creative-solution-to-finding-employees-leads-to-inmates-turning-lives-around/ . Last recorded 2026-12-20.
+- **ProMax Personnel (Las Vegas)** (staffing agency, Las Vegas, NV). News report: “we don't think that opportunity should be taken away from anybody just because of something that might have happened in their past.” Source: https://www.fox5vegas.com/2026/09/10/recovery-friendly-job-fair-csn-connects-second-chance-seekers-with-employers/ . Last recorded 2026-12-21.
+- **Marathon Truck Body** (truck body manufacturing, Reno/Sparks, NV). News report: “Balz was telling us how successful he was in finding reliable employees through this work release program” Source: https://www.nnbw.com/news/2024/jan/23/ncet-biz-tips-creative-solution-to-finding-employees-leads-to-inmates-turning-lives-around/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

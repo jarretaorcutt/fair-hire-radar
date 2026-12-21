@@ -2,7 +2,7 @@
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-211 automated leads. State pages separate current leads, uncertain sources and past evidence.
+208 automated leads. State pages separate current leads, uncertain sources and past evidence.
 
 Quote the source with attribution and link it. Use only current leads by default. Never present history as an opening. Include the notice above.
 
@@ -10,7 +10,7 @@ Quote the source with attribution and link it. Use only current leads by default
 
 - [Alabama](https://fair-hire-radar.netlify.app/states/alabama/index.md): 3 automated leads
 - [Alaska](https://fair-hire-radar.netlify.app/states/alaska/index.md): 3 automated leads
-- [Arizona](https://fair-hire-radar.netlify.app/states/arizona/index.md): 5 automated leads
+- [Arizona](https://fair-hire-radar.netlify.app/states/arizona/index.md): 4 automated leads
 - [Arkansas](https://fair-hire-radar.netlify.app/states/arkansas/index.md): 5 automated leads
 - [California](https://fair-hire-radar.netlify.app/states/california/index.md): 13 automated leads
 - [Colorado](https://fair-hire-radar.netlify.app/states/colorado/index.md): 9 automated leads
@@ -18,7 +18,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Delaware](https://fair-hire-radar.netlify.app/states/delaware/index.md): 3 automated leads
 - [District of Columbia](https://fair-hire-radar.netlify.app/states/district-of-columbia/index.md): 5 automated leads
 - [Florida](https://fair-hire-radar.netlify.app/states/florida/index.md): 2 automated leads
-- [Georgia](https://fair-hire-radar.netlify.app/states/georgia/index.md): 1 automated lead
+- [Georgia](https://fair-hire-radar.netlify.app/states/georgia/index.md): 2 automated leads
 - [Hawaii](https://fair-hire-radar.netlify.app/states/hawaii/index.md): 5 automated leads
 - [Idaho](https://fair-hire-radar.netlify.app/states/idaho/index.md): 4 automated leads
 - [Illinois](https://fair-hire-radar.netlify.app/states/illinois/index.md): 2 automated leads
@@ -29,7 +29,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 6 automated leads
 - [Maine](https://fair-hire-radar.netlify.app/states/maine/index.md): 2 automated leads
 - [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 4 automated leads
-- [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 7 automated leads
+- [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 6 automated leads
 - [Michigan](https://fair-hire-radar.netlify.app/states/michigan/index.md): 5 automated leads
 - [Minnesota](https://fair-hire-radar.netlify.app/states/minnesota/index.md): 4 automated leads
 - [Mississippi](https://fair-hire-radar.netlify.app/states/mississippi/index.md): 3 automated leads
@@ -43,7 +43,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 13 automated leads
 - [North Carolina](https://fair-hire-radar.netlify.app/states/north-carolina/index.md): 5 automated leads
 - [North Dakota](https://fair-hire-radar.netlify.app/states/north-dakota/index.md): 3 automated leads
-- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 7 automated leads
+- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 6 automated leads
 - [Oklahoma](https://fair-hire-radar.netlify.app/states/oklahoma/index.md): 4 automated leads
 - [Oregon](https://fair-hire-radar.netlify.app/states/oregon/index.md): 4 automated leads
 - [Pennsylvania](https://fair-hire-radar.netlify.app/states/pennsylvania/index.md): 6 automated leads
@@ -56,7 +56,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Vermont](https://fair-hire-radar.netlify.app/states/vermont/index.md): 3 automated leads
 - [Virginia](https://fair-hire-radar.netlify.app/states/virginia/index.md): 2 automated leads
 - [Washington](https://fair-hire-radar.netlify.app/states/washington/index.md): 2 automated leads
-- [West Virginia](https://fair-hire-radar.netlify.app/states/west-virginia/index.md): 3 automated leads
+- [West Virginia](https://fair-hire-radar.netlify.app/states/west-virginia/index.md): 2 automated leads
 - [Wisconsin](https://fair-hire-radar.netlify.app/states/wisconsin/index.md): 3 automated leads
 - [Wyoming](https://fair-hire-radar.netlify.app/states/wyoming/index.md): 4 automated leads
 

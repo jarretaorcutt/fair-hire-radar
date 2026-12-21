@@ -1,13 +1,13 @@
 # Fair chance jobs in Illinois
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Chicago Transit Authority (CTA)** (public transit agency, Chicago, IL). Employer page: “provides jobs to returning residents, victims of abuse and others who face barriers to employment” Source: https://www.transitchicago.com/secondchance/ . Last recorded 2026-12-20.
-- **Sweet Beginnings, LLC (beelove)** (honey and body care manufacturing, Chicago, IL). News report: “Since 2008, Sweet Beginnings has hired more than 750 people with criminal records.” Source: https://www.jpmorganchase.com/newsroom/stories/sweet-beginnings . Last recorded 2026-12-20.
+- **Chicago Transit Authority (CTA)** (public transit agency, Chicago, IL). Employer page: “provides jobs to returning residents, victims of abuse and others who face barriers to employment” Source: https://www.transitchicago.com/secondchance/ . Last recorded 2026-12-21.
+- **Sweet Beginnings, LLC (beelove)** (honey and body care manufacturing, Chicago, IL). News report: “Since 2008, Sweet Beginnings has hired more than 750 people with criminal records.” Source: https://www.jpmorganchase.com/newsroom/stories/sweet-beginnings . Last recorded 2026-12-21.
 
 ## Needs a check
 

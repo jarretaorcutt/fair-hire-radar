@@ -1,14 +1,14 @@
 # Fair chance jobs in Alaska
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Bean's Cafe - Streets to Success / Motley Crew Enterprises** (nonprofit meal program and cafe, Anchorage, AK). Employer page: “They can also apply at Bean's Cafe to be a part of our workforce development as a Second Chance Employer.” Source: https://beanscafe.org/streets-to-success/ . Last recorded 2026-12-20.
-- **Naniq Global Logistics (Saltchuk company)** (freight logistics, Anchorage, AK). News report: “We pride ourselves on being a company of second chances, which makes it easier to hire candidates who have criminal histories, candidates in recovery for addiction” Source: https://www.saltchuk.com/anchorage-hiring-event-aims-to-proactively-address-challenges-remove-barriers/ . Last recorded 2026-12-20.
-- **Working Hands LLC** (employer, Wasilla, AK). Employer page: “The vision of Working Hands LLC is to give former incarcerated men, who have paid their debt to society,” Source: https://workinghandsak.com/mission-and-vision/ . Last recorded 2026-12-20.
+- **Bean's Cafe - Streets to Success / Motley Crew Enterprises** (nonprofit meal program and cafe, Anchorage, AK). Employer page: “They can also apply at Bean's Cafe to be a part of our workforce development as a Second Chance Employer.” Source: https://beanscafe.org/streets-to-success/ . Last recorded 2026-12-21.
+- **Naniq Global Logistics (Saltchuk company)** (freight logistics, Anchorage, AK). News report: “We pride ourselves on being a company of second chances, which makes it easier to hire candidates who have criminal histories, candidates in recovery for addiction” Source: https://www.saltchuk.com/anchorage-hiring-event-aims-to-proactively-address-challenges-remove-barriers/ . Last recorded 2026-12-21.
+- **Working Hands LLC** (employer, Wasilla, AK). Employer page: “The vision of Working Hands LLC is to give former incarcerated men, who have paid their debt to society,” Source: https://workinghandsak.com/mission-and-vision/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

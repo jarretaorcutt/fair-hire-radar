@@ -1,0 +1,1448 @@
+{
+ "https://211arizona.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211ca.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211eok.org/211-oklahoma/": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://211illinois.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211kansas.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211maine.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211md.org/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://211nh.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211texas.org/": {
+  "attempt": "2026-12-21",
+  "status": 502,
+  "failed_since": "2026-12-21"
+ },
+ "https://211unitedway.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211utah.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211virginia.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211warmline.dc.gov/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://211wisconsin.communityos.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://a.arlawhelp.org/employment/criminal-record-sealing": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://admin.ks.gov/media/cms/1812_3c21adca56cdd.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://ag.hawaii.gov/hcjdc/expungements/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://alaska211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://alaskalawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://app.leg.wa.gov/RCW/default.aspx?cite=49.94.010": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://arkansas211.org/how/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://arlawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://auw211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://azdot.gov/mvd/services/driver-license-ID/id-card": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://azgovernor.gov/sites/default/files/boxeo_0.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://bonds4jobs.com/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Fair-Chance-Act-FAQ_ENG.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://capitol.tn.gov/Bills/109/Bill/SB2440.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://careerforce.mn.gov/locations": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://cdle.colorado.gov/dlss/labor-laws-by-topic/job-postings-and-hiring": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://cdle.colorado.gov/jobs-training/find-a-job": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://cdoc.colorado.gov/parole-and-re-entry-services/community-based-services/community-re-entry-specialists": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://code.dccouncil.gov/us/dc/council/code/sections/32-1342": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://codes.ohio.gov/ohio-revised-code/section-9.73": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://cor.mt.gov/ProgramsandServices/TransitionalAssistanceandRentalVoucherInformation": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://corrections.az.gov/office-deputy-director/education-programs-and-community-reentry/community-reentry": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://corrections.ky.gov/Reentry/Pages/default.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://corrections.nebraska.gov/rehabilitation/reentry-services-pathway-successful-future": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://corrections.utah.gov/inmate-services/reentry-and-rehabilitation/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://corrections.wyo.gov/services-and-programs/reentry-and-offender-resources": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dcr.hawaii.gov/programs/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://dcr.wv.gov/services/offenderservices/Pages/default.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dds.georgia.gov/georgia-licenses-ids-and-permits/new-license-id-or-permit/how-do-i-id-card": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://delaware211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://delcode.delaware.gov/title19/c007/sc02/index.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://delegalhelplink.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://detr.nv.gov/Page/Workforce_Development": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://dld.utah.gov/id-card-services/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dlr.sd.gov/localoffices/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dlt.ri.gov/career-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.alaska.gov/credential-services/identification-card/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://dmv.colorado.gov/identification-cards": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://dmv.dc.gov/service/non-driver-identification-cards": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_idcard": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.nebraska.gov/dl/state-identification-card": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.nv.gov/idcards.htm": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.ny.gov/non-driver-id/get-a-non-driver-id": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://dmv.ri.gov/licenses-permits-ids/state-id": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.vermont.gov/licenses/types-of-licenses-ids/non-driver-identification": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dmv.wv.gov/driver-services/drivers/drivers-licenses-and-id-cards": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.alaska.gov/rehabilitation-reentry": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.arkansas.gov/correction/reentry/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.dc.gov/service/ready-center": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.delaware.gov/reentry/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.iowa.gov/contact-us": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.la.gov/imprisoned-person-programs-resources/transition-reentry/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.mo.gov/divisions/rehabilitative-services/office-reentry-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.nv.gov/Inmates/Re-Entry_Program/Home/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.ri.gov/programs-services/transitional-services-discharge-planning": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.vermont.gov/content/transitional-housing": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.wa.gov/corrections/community-reentry/reentry": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doc.wi.gov/Pages/AboutDOC/ReentryUnit/ReentryUnitPrograms.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://doccs.ny.gov/re-entry-services": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://docs.legis.wisconsin.gov/statutes/statutes/230/II/16": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://does.dc.gov/service/american-job-center": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dojmt.gov/dci-home/conviction-expungement-process/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dol.georgia.gov/locations/career-center": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dol.nebraska.gov/ReemploymentServices/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dol.ny.gov/career-centers": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dol.wa.gov/id-cards/get-id-card": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dor.mo.gov/driver-license/issuance/id-requirements.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dps.mn.gov/divisions/dvs/license-and-id/dl-and-id-card-information/id-id-card": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dpscs.maryland.gov/rehabservs/reentry/reentryunit.shtml": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://drc.ohio.gov/systems-and-services/2-reentry-services/reentry-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://drive.ky.gov/Drivers/Pages/ID-Cards.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dws.arkansas.gov/workforce-services/job-seekers/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://dws.wyo.gov/dws-division/workforce-centers-and-program-operations/job-seekers/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://edd.ca.gov/en/jobs_and_training/Job_Seeker_Information/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://esd.wa.gov/jobs-and-training/find-job/job-seekers-get-help-worksource": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://expresslane.la.gov/omv/drivers/id-cards/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://fl211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://gdc.georgia.gov/inmate-services-division-0/reentry-cognitive-programming-unit/reentry-cognitive-programming/reentry": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://georgia.gov/file-request-expunge-criminal-record": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://governor.nc.gov/documents/files/executive-order-no-158/open": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://healthandwelfare.idaho.gov/services-programs/211": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://hidot.hawaii.gov/hawaiistateid/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://iar.iga.in.gov/register/20170705-IR-GOV170308EOA": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://idaholegalaid.org/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://idoc.illinois.gov/communityresources.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3564&ChapterID=68&Print=True": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://indianalegalhelp.org/get-help/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://indianalegalhelp.org/legal-topic/expungement-criminal-and-non-conviction/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://iowadot.gov/mvd/driverslicense": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://isc.idaho.gov/clean-slate-act": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://itd.idaho.gov/dmv/drivers-licenses-id-cards/identification-cards/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://jobs.mo.gov/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://jobs.utah.gov/office-search/map": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://kcc.ky.gov/Pages/Locations.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://kentucky211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://labor.delaware.gov/divisions/employment-training/job-seeker-services/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://labor.hawaii.gov/wdd/job-seekers/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://labor.maryland.gov/labor/wages/esscrimscreen.shtml": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://labor.vermont.gov/workforce-development/job-centers": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://law.justia.com/codes/new-mexico/chapter-28/article-2/section-28-2-3-1/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://law.lis.virginia.gov/vacode/title2.2/chapter28/2.2-2812.1/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://le.utah.gov/xcode/Title34/Chapter52/34-52-S201.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legalaidofnebraska.org/call-for-help.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legalaidok.org/apply/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legalaidwv.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legalservicesalabama.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legis.la.gov/Legis/Law.aspx?d=1017837": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legislature.maine.gov/statutes/26/title26sec600-A.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://legislature.vermont.gov/statutes/section/21/005/00495j": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/29592/30605": {
+  "attempt": "2026-12-21",
+  "status": 500,
+  "failed_since": "2026-12-21"
+ },
+ "https://louisianalawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://louisianalawhelp.org/resource/expungement-or-sealing-of-a-criminal-record": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://lsnd.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151B/Section4": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://mdes.ms.gov/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://mi211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://michiganlegalhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://mn.gov/doc/community-supervision/061-reentry-services/011-getting-out/facility-transition-centers/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://mncourts.gov/help-topics/criminal-expungement": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://montana211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://montanaworks.gov/job-service-montana/": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://msatjc.org/criminal-record-expungement": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id/identification-id-card": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://mvdmt.gov/id-card/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://myfirstlink.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://ndlegis.gov/cencode/t12-1c33.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nebraskajudicial.gov/self-help/criminal-record-rehabilitation/adult-record-sealing": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nebraskalegislature.gov/laws/statutes.php?statute=48-202": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nevadalawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://newmexicolegalaid.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nj.gov/labor/career-services/special-services/ex-offenders/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nj.gov/mvc/license/nondriverid.htm": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nj211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://nmcourts.gov/court-administration/office-of-general-counsel/expungement/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://npp.nv.gov/Home/Resources/Sealing_of_Criminal_Records/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oer.ny.gov/system/files/documents/2026/11/eeo-handbook-november-2026.pdf": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://ohio211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://ohiomeansjobs.ohio.gov/job-seekers/find-a-job/local-help/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oklahoma.gov/doc/offender-info/re-entry.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oklahoma.gov/governor/newsroom/newsroom/2019/april/governor-kevin-stitt-renews-executive-orders.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oklahoma.gov/oesc/locations.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oklahoma.gov/osbi/services/information-services-division/disposition-services-unit/criminal-history-record-expungement.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oklahoma.gov/service/all-pages/new-state-id.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://oregonlawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://osad.illinois.gov/expungement/expungement-and-sealing-general-information.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://palegalaid.net/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://pardons.delaware.gov/how-apply-expungement/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://portal.ct.gov/cleanslate/petition-for-clean-slate-erasure": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://portal.ct.gov/dmv/licenses-permits-ids/get-non-driver-id": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://portal.ct.gov/doc/org/offender-re-entry-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://portal.ct.gov/dol/divisions/job-seeker-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://public.courts.alaska.gov/web/forms/docs/pub-41.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://reentry.idaho.gov/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://riag.ri.gov/i-want/expunge-my-criminal-record-under-rhode-island-law": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://rils.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://sclegal.org/": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://sdlawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://search.211helps.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://search.ne211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://self-help.kscourts.gov/RecordExpungement": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://selfhelp.courts.ca.gov/clean-your-record": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://slsct.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://texaslawhelp.org/directory": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://ujs.sd.gov/self-help/civil-law-help/expungement/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://unitedwayga.org/ga211/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://vadoc.virginia.gov/inmates-and-supervisees/reentry-resources": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://vermont211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://virginiaworks.gov/locations/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://webserver.rilegislature.gov/Statutes/TITLE28/28-5/28-5-7.htm": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/id-card.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://workforce.alabama.gov/job-seekers/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://workforce.iowa.gov/jobs/worker-programs/returning-citizen": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://workforcewv.org/job-seeker/specialized-services/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://wv211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211colorado.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211connectsalabama.org/get-help/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211ct.org": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211info.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211iowa.org": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211newyork.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.211ri.org": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.alabamalegalhelp.org/resource/expungements-in-alabama": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.alea.gov/dps/driver-license/license-and-id-cards": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.azcourts.gov/selfservicecenter/Criminal-Law/Set-Aside-FAQs": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.azjobconnection.gov/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.azlawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.bmv.ohio.gov/dl-id-card.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0378/HRS_0378-0002_0005.htm": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.cd.nm.gov/divisions/reentry-division/services/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.cdcr.ca.gov/rehabilitation/post-release-programs/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.cga.ct.gov/current/pub/chap_557.htm": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.cleanslateinitiative.org/states": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.coloradojudicial.gov/self-help/seal-my-case": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.coloradolegalservices.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.commerce.nc.gov/jobs-training/resources-job-seekers/ncworks-career-centers": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.corrections.nh.gov/inmate-relations/community-reentry": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.courts.maine.gov/help/criminal/sealing.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.courts.mo.gov/page.jsp?id=191585": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.courts.nh.gov/our-courts/circuit-court/district-division/annulment": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.courts.oregon.gov/forms/pages/crimarrestsetaside.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.courts.state.va.us/static/forms/circuit/cc1473inst.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.courts.wa.gov/forms/?fa=forms.contribute&formID=102": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.courtswv.gov/node/595": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dac.nc.gov/reentry-toolkit-building-blocks-successful-transition": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dccourts.gov/superior-court/superior-court-divisions/criminal-division/sealing-criminal-records": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dfa.arkansas.gov/office/driver-services/licenses-ids-permits/identification-only/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/identification-id-cards/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dmv.nh.gov/drivers-licensenon-driver-ids/apply-your-first-drivers-licensenon-driver-id": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.dmv.sc.gov/driver-services/identification-cards": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dmv.virginia.gov/licenses-ids/id-cards/get-id": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.doas.ga.gov/sites/default/files/assets/Human%20Resources%20Administration/State%20Personnel%20Board%20Rules/478-1-.06%20Recruiting%20Screening%20and%20Hiring%20-%20for%20adoption.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.doc.alabama.gov/rehabilitation-reentry/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.doc.ks.gov/reentry": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.doc.sc.gov/programs": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.doc.sd.gov/safer-sd-reentry-initiative": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.docr.nd.gov/transitional-facilities/centre-inc": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dot.nd.gov/driver/id-card-requirements": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dot.state.wy.us/home/driver_license_records/id_cards.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dps.texas.gov/section/crime-records/criminal-records-service": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dps.texas.gov/section/driver-license/how-apply-texas-identification-card": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.driverservicebureau.dps.ms.gov/Drivers/Identification_Cards": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.dws.nm.gov/Office-Locations": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.employflorida.com/vosnet/default.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.fdc.myflorida.com/programs/bureau-of-re-entry-and-transition": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.fdle.state.fl.us/records-services/seal-expunge-records": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.flhsmv.gov/driver-licenses-id-cards/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.floridalawhelp.org/florida-legal-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.gc.nh.gov/rsa/html/XXIII/275/275-37-c.htm": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.glsp.org/need-help/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.helplinecenter.org/services/211-helpline/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.illinoislegalaid.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.illinoisworknet.com/locations": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.ilsos.gov/departments/drivers/drivers-license/drlicid.html": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.in.gov/bmv/licenses-permits-ids/learners-permits-and-drivers-licenses-overview/identification-cards": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.in.gov/dwd/workone/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.in.gov/fssa/indiana-211/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.in.gov/idoc/previously-incarcerated/?a=116259": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.iowacourts.gov/browse/files/categories/b564f20a927f4c758d8439cd2167363a": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.iowalegalaid.org/": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.jobs.state.ak.us/offices/index.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.jobsnd.com/job-seeker/begin-your-job-search": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.kansaslegalservices.org/page/63/get-help": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.kansasworks.com/job_seeker": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.ksrevenue.gov/dovdlinfo.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.kycourts.gov/AOC/Information-and-Technology/Pages/Expungement.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.kyjustice.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.labor.idaho.gov/wp-content/uploads/2026/01/Guide_Reentry-services_2026.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.labor.maryland.gov/employment/jobseekers.shtml": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lawhelp.org/dc/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lawhelpca.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lawhelpmn.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lawhelpny.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.laworks.net/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lawyoming.org/criminal-records-expungement": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.leg.state.nv.us/nrs/nrs-284.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.legalaidhawaii.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.legalaidnc.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.louisiana211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lsmo.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.lsnjlaw.org": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.maine.gov/corrections/programs/reentry": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/id": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.mass.gov/how-to/apply-for-a-massachusetts-identification-card-mass-id": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.mass.gov/how-to/find-a-masshire-career-center": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.mass.gov/info-details/reentry-planning": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.mass.gov/seal-your-criminal-record": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.mass211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.masslegalhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.mdcourts.gov/legalhelp/expungement": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.mdlab.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.mdoc.ms.gov/inmates/incoming-inmates/programming/reentry-documentation-and-resources": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.michigan.gov/ag/initiatives/expungement-assistance": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.michigan.gov/corrections/about/our-operations/osa/reentry-services": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.michigan.gov/mdcr/news/releases/2018/09/10/criminal-history-job-applications": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.michigan.gov/sos/license-id/license-and-id": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.mitalent.org/job-seeker": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.montanalawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.mslegalservices.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/id-cards/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.myunitedway.com/211": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.myworksourcemaine.gov/locations": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nc211.org": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nccourts.gov/help-topics/court-records/expunctions": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.ncdot.gov/dmv/license-id/Pages/default.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.ndcourts.gov/legal-self-help": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nelp.org/app/uploads/2017/02/Kentucky-Executive-Order.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nevada211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nhes.nh.gov/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.nhla.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nj.gov/corrections/pages/opss.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.njcourts.gov/self-help/expunge-record": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nyc.gov/site/cchr/media/fair-chance-act-campaign.page": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.nycourts.gov/help/criminal/sealed-criminal-records": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.ohiolegalhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.oregon.gov/boli/workers/pages/hiring-discrimination.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.oregon.gov/doc/divisions-and-units/pages/correctional-services.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.oregon.gov/employ/jobseekers/pages/default.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.oregon.gov/odot/dmv/pages/driverid/idget.aspx": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.pa.gov/agencies/cor/inmates-and-reentrants": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.pa.gov/agencies/employment/how-to-apply/faqs": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.pa.gov/services/dmv/get-a-photo-id": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.pa.gov/services/psp/apply-for-criminal-record-expungement": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.pa211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.pacareerlink.pa.gov/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.phila.gov/media/20261023154512/fair-chance-hiring-law-for-website.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.ptla.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.revisor.mn.gov/statutes/cite/364.021": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.sc211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.sccourts.org/resources/general-public/expungement-application-process/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.scworks.org/centers": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.sd.gov/cs?id=kb_article_view&sys_kb_id=5481105d471c4b54da219464336d43dd": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.sos.mo.gov/library/reference/orders/2016/eo4": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.supremecourt.ohio.gov/docs/Boards/Sentencing/resources/judPractitioner/adultRightsRestoration.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.tals.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.tdcj.texas.gov/divisions/rrd/reentry_program.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.tn.gov/safety/driver-services.html": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.tn.gov/tbi/divisions/cjis-division/diversions-expungements.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.tn.gov/workforce.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.tn.gov/workforce/reentrytn.html": {
+  "attempt": "2026-12-21",
+  "status": 0,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.twc.texas.gov/find-locations": {
+  "attempt": "2026-12-21",
+  "status": 202,
+  "failed_since": "2026-12-21"
+ },
+ "https://www.unitedwayenm.org/NM211": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.utahlegalservices.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.utcourts.gov/en/self-help/case-categories/criminal-justice/expunge.html": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.uwtn.org/tn-211": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.virginialawhelp.org/en/get-legal-help": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.vtcourts.gov/criminal/expungement": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.vtlawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.wa211.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.washingtonlawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.wisconsinjobcenter.org/directory/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.wisdoj.gov/Law%20Enforcement%20Services/Remove_Arrest_Information_7-jan-19.pdf": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.wislawhelp.org/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://www.wyocourts.gov/legal-help-by-topic/expungements/": {
+  "attempt": "2026-12-21",
+  "status": 200
+ },
+ "https://wyoming211.org/": {
+  "attempt": "2026-12-21",
+  "status": 403,
+  "failed_since": "2026-12-21"
+ }
+}

@@ -1,16 +1,16 @@
 # Fair chance jobs in District of Columbia
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **DC Central Kitchen** (food service job training nonprofit, Washington, DC). Employer page: “We exist to serve students who: have been involved with the justice system (including incarceration); are in recovery from drug or alcohol addiction” Source: https://dccentralkitchen.org/enroll/ . Last recorded 2026-12-20.
-- **Kitchen Savages** (soul food restaurant, Washington, DC). News report: “At Kitchen Savages, 18 of the 23 employees reside in Ward 8 and many of them are on their second or third chance at a fresh start.” Source: https://www.fox5dc.com/news/kitchen-savages-chef-serves-up-second-chances-for-southeast-community . Last recorded 2026-12-20.
-- **Ready, Willing & Working** (neighborhood cleaning and transitional jobs, Washington, DC). Employer page: “a second chance through paid work, on a Clean Team keeping DC's neighborhoods clean” Source: https://www.rwwdc.org/ . Last recorded 2026-12-20.
-- **Saving Our Next Generation (Clean Streets Team)** (city-contracted cleaning crew, Washington, DC). News report: “after being awarded contracts from the city, he began a Clean Streets Team that, using city funding, not only employs citizens entering the community” Source: https://wtop.com/dc/2022/04/clean-streets-team-provides-1st-jobs-for-people-just-released-from-prison/ . Last recorded 2026-12-20.
-- **The Village Cafe** (coffee shop and café, Washington, DC). News report: “The Village Cafe, which opened in 2019, exclusively hires employees from DC Career Connect (for 17 to 24 year olds) and Project Empowerment (for 24 to 54 year olds); both non-profits offer employment placement for those with felony convictions or who are experiencing homelessness.” Source: https://www.insidehook.com/culture/three-dc-20-somethings-changing-lives-village-cafe . Last recorded 2026-12-20.
+- **DC Central Kitchen** (food service job training nonprofit, Washington, DC). Employer page: “We exist to serve students who: have been involved with the justice system (including incarceration); are in recovery from drug or alcohol addiction” Source: https://dccentralkitchen.org/enroll/ . Last recorded 2026-12-21.
+- **Kitchen Savages** (soul food restaurant, Washington, DC). News report: “At Kitchen Savages, 18 of the 23 employees reside in Ward 8 and many of them are on their second or third chance at a fresh start.” Source: https://www.fox5dc.com/news/kitchen-savages-chef-serves-up-second-chances-for-southeast-community . Last recorded 2026-12-21.
+- **Ready, Willing & Working** (neighborhood cleaning and transitional jobs, Washington, DC). Employer page: “a second chance through paid work, on a Clean Team keeping DC's neighborhoods clean” Source: https://www.rwwdc.org/ . Last recorded 2026-12-21.
+- **Saving Our Next Generation (Clean Streets Team)** (city-contracted cleaning crew, Washington, DC). News report: “after being awarded contracts from the city, he began a Clean Streets Team that, using city funding, not only employs citizens entering the community” Source: https://wtop.com/dc/2022/04/clean-streets-team-provides-1st-jobs-for-people-just-released-from-prison/ . Last recorded 2026-12-21.
+- **The Village Cafe** (coffee shop and café, Washington, DC). News report: “The Village Cafe, which opened in 2019, exclusively hires employees from DC Career Connect (for 17 to 24 year olds) and Project Empowerment (for 24 to 54 year olds); both non-profits offer employment placement for those with felony convictions or who are experiencing homelessness.” Source: https://www.insidehook.com/culture/three-dc-20-somethings-changing-lives-village-cafe . Last recorded 2026-12-21.
 
 ## Needs a check
 

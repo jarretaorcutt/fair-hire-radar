@@ -1,14 +1,14 @@
 # Fair chance jobs in Utah
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **The Other Side Thrift Boutique** (thrift store social enterprise, Murray, UT). News report: “As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves.” Source: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/ . Last recorded 2026-12-20.
-- **LiveSwitch** (real-time video software company, Salt Lake City, UT). News report: “LiveSwitch believes in second chances.” Source: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/ . Last recorded 2026-12-20.
-- **Rize Sweet Rollz** (cinnamon roll bakery, South Salt Lake, UT). News report: “hires other former inmates who are also having a hard time finding work” Source: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/ . Last recorded 2026-12-20.
+- **The Other Side Thrift Boutique** (thrift store social enterprise, Murray, UT). News report: “As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves.” Source: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/ . Last recorded 2026-12-21.
+- **LiveSwitch** (real-time video software company, Salt Lake City, UT). News report: “LiveSwitch believes in second chances.” Source: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/ . Last recorded 2026-12-21.
+- **Rize Sweet Rollz** (cinnamon roll bakery, South Salt Lake, UT). News report: “hires other former inmates who are also having a hard time finding work” Source: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

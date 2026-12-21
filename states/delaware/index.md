@@ -1,14 +1,14 @@
 # Fair chance jobs in Delaware
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **The Way Home (WORCS Career Pathways)** (residential reentry program, Georgetown, DE). Employer policy or program: “The WORCS Program is a person-centered program that assists returning citizens to discover a career-pathway.” Source: https://www.twhprogram.org/residential-care . Last recorded 2026-12-20.
-- **M. Davis & Sons** (electrical and mechanical contractor, Newark, DE). Employer page: “M. Davis & Sons has provided career opportunities for four graduates who were formerly incarcerated, helping them rebuild their lives and create a sustainable future.” Source: https://www.mdavisinc.com/second-chances-workforce-development/ . Last recorded 2026-12-20.
-- **Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay)** (nonprofit retail and workforce agency, Wilmington, DE). Employer page: “This is a 6-8 program that offers full-time employment, as well as job readiness training to justice-involved individuals.” Source: https://www.goodwillde.org/work-a-day-earn-a-pay/ . Last recorded 2026-12-20.
+- **The Way Home (WORCS Career Pathways)** (residential reentry program, Georgetown, DE). Employer policy or program: “The WORCS Program is a person-centered program that assists returning citizens to discover a career-pathway.” Source: https://www.twhprogram.org/residential-care . Last recorded 2026-12-21.
+- **M. Davis & Sons** (electrical and mechanical contractor, Newark, DE). Employer page: “M. Davis & Sons has provided career opportunities for four graduates who were formerly incarcerated, helping them rebuild their lives and create a sustainable future.” Source: https://www.mdavisinc.com/second-chances-workforce-development/ . Last recorded 2026-12-21.
+- **Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay)** (nonprofit retail and workforce agency, Wilmington, DE). Employer page: “This is a 6-8 program that offers full-time employment, as well as job readiness training to justice-involved individuals.” Source: https://www.goodwillde.org/work-a-day-earn-a-pay/ . Last recorded 2026-12-21.
 
 ## Needs a check
 

@@ -1,13 +1,13 @@
 # Fair chance jobs in South Carolina
 
-Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Soteria at Work (Soteria CDC)** (employer network and job training, Greenville, SC). Employer policy or program: “Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training.” Source: https://www.soteriacdc.org/programs . Last recorded 2026-12-20.
-- **JUMPSTART Landscaping (JUMPSTART SC)** (landscaping, Spartanburg, SC). Employer page: “One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed” Source: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc . Last recorded 2026-12-20.
+- **Soteria at Work (Soteria CDC)** (employer network and job training, Greenville, SC). Employer policy or program: “Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training.” Source: https://www.soteriacdc.org/programs . Last recorded 2026-12-21.
+- **JUMPSTART Landscaping (JUMPSTART SC)** (landscaping, Spartanburg, SC). Employer page: “One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed” Source: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc . Last recorded 2026-12-21.
 
 ## Needs a check
 
