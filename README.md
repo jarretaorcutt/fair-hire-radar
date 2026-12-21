@@ -2,6 +2,8 @@
 
 [Search the map](https://fair-hire-radar.netlify.app/) · [Past evidence example](https://fair-hire-radar.netlify.app/states/new-hampshire/#history) · [Weekly maintenance prompt](prompts/weekly-update.md)
 
+**Use it with your AI:** add `https://fair-hire-radar.netlify.app/mcp` as a custom connector in Claude, ChatGPT developer mode or any app that takes a remote MCP server by web address. Read-only, no sign-in. [More ways](https://fair-hire-radar.netlify.app/ai.html)
+
 **Software searches public postings and checks sources weekly. No human has checked these listings.** A lead carries no promise of an opening, an interview or a job. Contact the business directly about its current policy and openings.
 
 ## How I built it
@@ -52,7 +54,8 @@ The same code can track any kind of employer: veteran hiring, apprenticeships, a
 | `scripts/make_images.py` | Makes the share pictures and the phone icon (run once; needs Chrome or Edge) |
 | `prompts/` | The research and checking prompts, ready to reuse |
 | `netlify.toml`, `404.html` | Netlify settings and the not-found page |
-| `mcp/server.py` | MCP server for AI assistants (one file, no packages) |
+| `mcp/server.py` | MCP server for AI assistants, run on your own computer (one file, no packages) |
+| `netlify/functions/mcp.mjs` | The same MCP server, hosted at `/mcp` for connectors (one file, no packages) |
 | `data/` | The list, the state resources, and the generated feed |
 
 ## Fine print

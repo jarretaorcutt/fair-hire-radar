@@ -2,6 +2,10 @@
 
 Lets an AI assistant look up fair chance employers and first-week reentry help. One Python file, standard library only (Python 3.10+).
 
+**No setup needed:** the same server is hosted at `https://fair-hire-radar.netlify.app/mcp`. Add that address as a custom connector in Claude (Settings, then Connectors, then Add custom connector), in ChatGPT developer mode, or in any app that takes a remote MCP server by web address. It is read-only, has no sign-in and stores nothing. Its code is `netlify/functions/mcp.mjs`; keep it in step with `server.py`.
+
+To run it on your own computer instead, follow the steps below.
+
 ## Set it up
 
 1. Download this repo (or just `mcp/server.py`).

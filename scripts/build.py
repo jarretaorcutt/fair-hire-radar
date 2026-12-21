@@ -508,7 +508,10 @@ def ai_page(today, total):
   </section>
   <section class="sec" id="mcp" aria-labelledby="m-h">
     <h2 id="m-h" class="h2">2. Connect the MCP server</h2>
-    <p style="margin:0">For Claude Desktop, Claude Code and other apps that support the Model Context Protocol. The server is one Python file with no packages to install. It gives your AI four tools: find employers by state and town, see what is new this week, get first-week reentry help for a state, and list every state. Download the code, then add this to your app's MCP settings:</p>
+    <p style="margin:0"><b>Easiest: add it as a connector.</b> In Claude (Settings, then Connectors, then Add custom connector), in ChatGPT developer mode, or in any app that takes a remote MCP server by web address, add this address. There is no sign-in, it only reads the public list, and it stores nothing.</p>
+    <pre class="code">{E(BASE + "/mcp")}</pre>
+    <p style="margin:0">It gives your AI four tools: find employers by state, town or keyword, see what is new this week, get first-week reentry help for a state, and list every state. It also has a weekly check-in prompt.</p>
+    <p style="margin:0"><b>Or run it on your own computer.</b> For Claude Desktop, Claude Code and other apps that run local MCP servers. The server is one Python file with no packages to install. Download the code, then add this to your app's MCP settings:</p>
     <pre class="code">{E(cfg_json)}</pre>
     <p style="margin:0">Then ask: “What fair chance employers are new in Ohio this week?” The setup guide is in <code>mcp/README.md</code> in the code.</p>
   </section>

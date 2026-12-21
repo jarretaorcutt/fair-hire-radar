@@ -5,6 +5,10 @@
   # Say so plainly, or Netlify guesses a framework from config.json and tries to run Hugo.
   command = "echo Static site, nothing to build"
 
+# The hosted MCP server (netlify/functions/mcp.mjs, served at /mcp). One file, no packages.
+[functions]
+  directory = "netlify/functions"
+
 # Let AI assistants and other sites read the data files.
 [[headers]]
   for = "/data/*"

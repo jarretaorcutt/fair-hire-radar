@@ -21,8 +21,8 @@ CFG_PATH = HERE.parent / "config.json"
 CFG = json.loads(CFG_PATH.read_text(encoding="utf-8")) if CFG_PATH.exists() else {}
 DEFAULT_FEED = CFG.get("base_url", "https://fair-hire-radar.netlify.app").rstrip("/") + "/data/feed.json"
 LOCAL_FEED = HERE.parent / "data" / "feed.json"
-VERSION = "1.0.0"
-PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"]
+VERSION = "1.1.0"
+PROTOCOLS = ["2025-06-18", "2025-11-25", "2025-03-26", "2024-11-05"]
 _cache = {"at": 0.0, "data": None}
 
 
@@ -142,22 +142,22 @@ TOOLS = [
      "inputSchema": {"type": "object", "properties": {"state": STATE,
                      "town": {"type": "string", "description": "Optional town or city to filter by."},
                      "keyword": {"type": "string", "description": "Optional word to match in the employer name or industry, like 'warehouse' or 'staffing'."},
-                     "history_only": {"type": "boolean", "description": "Only past evidence. Never treat as an active opening."},
+                     "history_only": {"type": "boolean", "description": "Only past evidence: still a fair chance lead, never an active opening."},
                       "offset": {"type": "integer", "minimum": 0},
                       "include_needs_check": {"type": "boolean", "description": "Also show older listings we could not re-confirm yet. Default false."},
                      "limit": {"type": "integer", "description": "Most results to return (1-100, default 25)."}},
-                     "required": ["state"]}, "annotations": {"readOnlyHint": True, "openWorldHint": True}, "_fn": t_find},
+                     "required": ["state"]}, "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True}, "_fn": t_find},
     {"name": "whats_new", "title": "What's new this week",
      "description": "Fair chance employers added in the last N days (default 7), for one state or the whole country. Use this for a weekly check-in.",
      "inputSchema": {"type": "object", "properties": {"state": {**STATE, "description": "Optional. Leave out for all states."},
                      "days": {"type": "integer", "description": "How many days back to look (default 7)."}}},
-     "annotations": {"readOnlyHint": True, "openWorldHint": True}, "_fn": t_new},
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True}, "_fn": t_new},
     {"name": "first_week_resources", "title": "First week home resources",
      "description": "Official first-week links for someone leaving prison in a state: reentry office, job centers, state ID, record clearing, free legal aid and 211.",
      "inputSchema": {"type": "object", "properties": {"state": STATE}, "required": ["state"]},
-     "annotations": {"readOnlyHint": True, "openWorldHint": True}, "_fn": t_resources},
-    {"name": "list_states", "title": "List states", "description": "Every state with its number of verified fair chance employers and its page.",
-     "inputSchema": {"type": "object", "properties": {}}, "annotations": {"readOnlyHint": True, "openWorldHint": True}, "_fn": t_states},
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True}, "_fn": t_resources},
+    {"name": "list_states", "title": "List states", "description": "Every state with its number of automated fair chance leads and its page.",
+     "inputSchema": {"type": "object", "properties": {}}, "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True}, "_fn": t_states},
 ]
 PROMPTS = [{"name": "weekly_check", "title": "Weekly fair chance check",
             "description": "Check for new fair chance employers near a town this week.",
@@ -168,6 +168,10 @@ INSTRUCTIONS = ("Automated search and weekly updates. No human has checked these
                 "Tell people to contact the business directly. Keep past evidence separate: it is still a fair chance lead "
                 "(the employer opened its door before), never an open job. "
                 "For weekly results call whats_new and follow pagination. General information only.")
+
+
+for _t in TOOLS:  # directories expect the title inside the annotations too
+    _t["annotations"]["title"] = _t["title"]
 
 
 def handle(msg):
