@@ -8,10 +8,11 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 - **DV8 Kitchen (DV8 Vocational & Training Foundation)** (commercial kitchen and meal service, Lexington, KY). Employer page: “DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work.” Source: https://www.dv8kitchen.com/ . Last recorded 2026-12-21.
 - **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit, Louisville, KY). News report: “CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years” Source: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last recorded 2026-12-21.
+- **More Than A Bakery** (bakery, Versailles, KY). Government or program list: “More Than A Bakery currently employs 22 active second chance hires, representing approximately 14 percent of its workforce” Source: https://secondchance.ky.gov/Minutes/2026-06-04%20Gov%20Council%20of%20Second%20Chance%20Employers%20Minutes.pdf . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **More Than A Bakery** (bakery, Versailles, KY). Government or program list: “More Than A Bakery currently employs 22 active second chance hires, representing approximately 14 percent of its workforce” Source: https://secondchance.ky.gov/Minutes/2026-06-04%20Gov%20Council%20of%20Second%20Chance%20Employers%20Minutes.pdf . Last recorded 2026-12-19.
+- No listings.
 
 ## Past evidence
 
@@ -41,7 +42,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Kentucky?
 
-Start with these automated leads: DV8 Kitchen (DV8 Vocational & Training Foundation), Center for Employment Opportunities (CEO) Louisville. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: DV8 Kitchen (DV8 Vocational & Training Foundation), Center for Employment Opportunities (CEO) Louisville, More Than A Bakery. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Kentucky?
 

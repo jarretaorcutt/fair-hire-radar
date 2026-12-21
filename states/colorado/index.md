@@ -15,18 +15,17 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **R&R Head Labs** (employer, Denver, CO). Employer page: “providing a platform for formerly incarcerated individuals and other returning community members to flourish” Source: https://www.rrheadlabs.com/about . Last recorded 2026-12-21.
 - **Street2Life (Open Door Ministries)** (print shop social enterprise, Denver, CO). Employer page: “a real print shop where people coming off the street, through homelessness, abuse, addiction, trafficking, and incarceration, earn paid work” Source: https://www.street2life.com/our-story . Last recorded 2026-12-21.
 - **Urban Alchemy** (nonprofit social enterprise, Denver, CO). Employer page: “Urban Alchemy actively recruits persons with justice-involved backgrounds” Source: https://urban-alchemy.us/careers/ . Last recorded 2026-12-21.
+- **Women's Bean Project** (food products and transitional employment, Denver, CO). News report: “a transitional employment program that helps women who struggle to find and keep jobs, often due to chronic addiction, imprisonment, and/or homelessness.” Source: https://standtogether.org/stories/the-economy/womens-bean-project-is-helping-with-transitional-employment . Last recorded 2026-12-21.
 
 ## Needs a check
 
 - **Alliance for Higher Education in Prison** (higher education nonprofit, Denver, CO). Employer page: “working to ensuring that our team, at every level, includes people directly impacted by incarceration.” Source: https://www.higheredinprison.org/careers . Last recorded 2026-12-21.
-- **Housed Working and Healthy** (employer, Denver, CO). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.simplyhired.com/job/8qW_ndS6tFUGWARRNSJdVoCaU9Rac04BKLkgjpYKfEl9niZamNoHKA . Last recorded 2026-12-19.
-- **Women's Bean Project** (food products and transitional employment, Denver, CO). News report: “a transitional employment program that helps women who struggle to find and keep jobs, often due to chronic addiction, imprisonment, and/or homelessness.” Source: https://standtogether.org/stories/the-economy/womens-bean-project-is-helping-with-transitional-employment . Last recorded 2026-12-19.
 
 ## Past evidence
 
 Each of these employers said in public, at some point, that it hires or welcomes people with records. That posting or page has since come down or changed. That doesn’t close the door: an employer that has opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires for, what it looks for and what it takes to get there.
 
-- No listings.
+- **Housed Working and Healthy** (employer, Denver, CO). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.simplyhired.com/job/8qW_ndS6tFUGWARRNSJdVoCaU9Rac04BKLkgjpYKfEl9niZamNoHKA . Last recorded 2026-12-19.
 
 ## First week home
 

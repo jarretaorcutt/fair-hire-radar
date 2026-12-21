@@ -7,6 +7,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 ## Automated leads
 
 - **Pioneer Human Services** (nonprofit social enterprise manufacturing, Seattle, WA). Employer page: “In 2025, 63% of Pioneer's enterprise workforce had a conviction history and/or was in recovery.” Source: https://pioneerhumanservices.org/about/news/what-is-a-nonprofit-social-enterprise/ . Last recorded 2026-12-21.
+- **Spir Candle Co.** (candle manufacturing, Seattle, WA). News report: “employing people who typically might have a tough time finding work. That is, young men with criminal convictions.” Source: https://www.seattletimes.com/opinion/seattle-candle-company-offers-youth-far-more-than-job-skills/ . Last recorded 2026-12-21.
 - **Weld Seattle (WELD Works)** (peer-led social enterprise, Seattle, WA). Employer page: “Our new Employee Social Enterprise model hires participants to become WELD employees to work on peer led crews.” Source: https://weldtogether.org/2025-annual-report-page . Last recorded 2026-12-21.
 
 ## Needs a check
@@ -14,7 +15,6 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Firsthand** (employer, Bellingham, WA). Third-party report: “The company hires people with felony records on a case-by-case basis” Source: https://builtin.com/company-culture/companies-that-hire-felons . Last recorded 2026-12-21.
 - **Firsthand** (employer, Everett, WA). Third-party report: “The company hires people with felony records on a case-by-case basis” Source: https://builtin.com/company-culture/companies-that-hire-felons . Last recorded 2026-12-21.
 - **Firsthand** (employer, Olympia, WA). Third-party report: “The company hires people with felony records on a case-by-case basis” Source: https://builtin.com/company-culture/companies-that-hire-felons . Last recorded 2026-12-21.
-- **Spir Candle Co.** (candle manufacturing, Seattle, WA). News report: “employing people who typically might have a tough time finding work. That is, young men with criminal convictions.” Source: https://www.seattletimes.com/opinion/seattle-candle-company-offers-youth-far-more-than-job-skills/ . Last recorded 2026-12-19.
 - **Firsthand** (employer, Spokane, WA). Third-party report: “The company hires people with felony records on a case-by-case basis” Source: https://builtin.com/company-culture/companies-that-hire-felons . Last recorded 2026-12-21.
 - **Firsthand** (employer, Tacoma, WA). Third-party report: “The company hires people with felony records on a case-by-case basis” Source: https://builtin.com/company-culture/companies-that-hire-felons . Last recorded 2026-12-21.
 - **Firsthand** (employer, Vancouver, WA). Third-party report: “The company hires people with felony records on a case-by-case basis” Source: https://builtin.com/company-culture/companies-that-hire-felons . Last recorded 2026-12-21.
@@ -47,7 +47,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Washington?
 
-Start with these automated leads: Pioneer Human Services, Weld Seattle (WELD Works). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Pioneer Human Services, Spir Candle Co., Weld Seattle (WELD Works). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Washington?
 

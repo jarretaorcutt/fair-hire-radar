@@ -12,7 +12,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Needs a check
 
-- **Center for Employment Opportunities (CEO) Memphis** (reentry employment nonprofit, Memphis, TN). Third-party report: “CEO Memphis has already reduced local staff and currently has no active transitional work crew partner” Source: https://assets.speakcdn.com/assets/2767/ceo_responsive_grant_site_visit_summary.pdf . Last recorded 2026-12-19.
+- **Center for Employment Opportunities (CEO) Memphis** (reentry employment nonprofit, Memphis, TN). Third-party report: “CEO Memphis has already reduced local staff and currently has no active transitional work crew partner” Source: https://assets.speakcdn.com/assets/2767/ceo_responsive_grant_site_visit_summary.pdf . Last recorded 2026-12-21.
 
 ## Past evidence
 

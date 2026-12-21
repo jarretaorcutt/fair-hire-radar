@@ -10,10 +10,11 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Cuttin' Up Barbershop** (barbershop, Phoenix, AZ). News report: “he hires people transitioning out of the prison system to work in his shop.” Source: https://www.abc15.com/news/uplifting-arizona/valley-barbershop-provides-fresh-cuts-for-customers-fresh-starts-for-barbers . Last recorded 2026-12-21.
 - **JPMorgan Chase** (national bank, Phoenix, AZ). Employer page: “JPMorgan Chase announced today it has launched a community-based hiring model in Phoenix to help remove barriers for qualified people with criminal backgrounds to secure employment at JPMorgan Chase.” Source: https://www.jpmorganchase.com/newsroom/press-releases/2022/jpmc-expands-second-chance-hiring-efforts-to-phoenix . Last recorded 2026-12-21.
 - **Televerde** (sales and customer care company, Phoenix, AZ). Employer page: “We welcome talent from every background—including those ready to turn a second chance into a lifelong career.” Source: https://televerde.com/about/careers/ . Last recorded 2026-12-21.
+- **Hickman's Family Farms** (egg farming and processing, Tonopah, AZ). Employer page: “celebrating 26 years of Reintegration Employment Success for formerly incarcerated citizens” Source: https://hickmanseggs.com/careers/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **Hickman's Family Farms** (egg farming and processing, Tonopah, AZ). Employer page: “celebrating 26 years of Reintegration Employment Success for formerly incarcerated citizens” Source: https://hickmanseggs.com/careers/ . Last recorded 2026-12-20.
+- No listings.
 
 ## Past evidence
 
@@ -43,7 +44,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Arizona?
 
-Start with these automated leads: Awake Window & Door Co., Cuttin' Up Barbershop, JPMorgan Chase, Televerde. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Awake Window & Door Co., Cuttin' Up Barbershop, JPMorgan Chase, Televerde, Hickman's Family Farms. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Arizona?
 

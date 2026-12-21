@@ -6,6 +6,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
+- **St. Vincent de Paul of Lane County** (thrift stores and social services, Eugene, OR). Employer page: “as a second-chance employer, SVdP helps to break that cycle by offering employment and upward mobility to anyone like Bill” Source: https://www.svdp.us/wp-content/uploads/2026/06/St.-Vinnies-Voice-Fall-2025_Updated1016.pdf . Last recorded 2026-12-21.
 - **Dave's Killer Bread** (bakery, Milwaukie, OR). Employer page: “has actively hired people with criminal backgrounds” Source: https://www.daveskillerbread.com/secondchances . Last recorded 2026-12-21.
 - **ALSCO Uniforms** (industrial laundry company, Portland, OR). Government or program list: “To date, this ALSCO Uniforms site alone has hired six individuals, and three are still working for them today.” Source: https://www.oce.oregon.gov/2023/08/01/blogpost/empowering-second-chances-oce-programs-and-alsco-uniforms-success-stories/ . Last recorded 2026-12-21.
 - **Central City Concern** (homeless services and housing nonprofit, Portland, OR). Employer page: “Serving as a second-chance employer for people with criminal backgrounds.” Source: https://centralcityconcern.org/careers/ . Last recorded 2026-12-21.
@@ -13,7 +14,6 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Needs a check
 
-- **St. Vincent de Paul of Lane County** (thrift stores and social services, Eugene, OR). Employer page: “as a second-chance employer, SVdP helps to break that cycle by offering employment and upward mobility to anyone like Bill” Source: https://www.svdp.us/wp-content/uploads/2026/06/St.-Vinnies-Voice-Fall-2025_Updated1016.pdf . Last recorded 2026-12-19.
 - **Stone Soup PDX** (employer, Portland, OR). Government or program list: “local employers who are open to hiring people facing barriers to employment, including recent incarceration” Source: https://flashalert.net/id/OreEmployment/186579 . Last recorded 2026-12-21.
 
 ## Past evidence
@@ -44,7 +44,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Oregon?
 
-Start with these automated leads: Dave's Killer Bread, ALSCO Uniforms, Central City Concern, Pacific Artisan Labs. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: St. Vincent de Paul of Lane County, Dave's Killer Bread, ALSCO Uniforms, Central City Concern, Pacific Artisan Labs. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Oregon?
 
