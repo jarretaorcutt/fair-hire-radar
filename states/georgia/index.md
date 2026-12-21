@@ -6,13 +6,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **Center for Employment Opportunities (CEO) Atlanta** (reentry employment nonprofit, Atlanta, GA). News report: “The program hires participants who were recently released from incarceration or are on probation” Source: https://www.cbsnews.com/atlanta/news/an-atlanta-parks-program-is-helping-former-inmates-start-over/ . Last recorded 2026-12-21.
-- **DNS Logistics, LLC** (logistics company, McDonough, GA). Job posting: “We believe in second chances – SAP and felon-friendly” Source: https://www.snagajob.com/jobs/1321588040 . Last recorded 2026-12-21.
 - **Four Fourty Trucking Company, LLC** (trucking, Stone Mountain, GA). Government or program list: “Currently, 90% of the company's drivers were once incarcerated” Source: https://cviog.uga.edu/news/072926-second-chance-hiring.html . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- No listings.
+- **Center for Employment Opportunities (CEO) Atlanta** (reentry employment nonprofit, Atlanta, GA). News report: “The program hires participants who were recently released from incarceration or are on probation” Source: https://www.cbsnews.com/atlanta/news/an-atlanta-parks-program-is-helping-former-inmates-start-over/ . Last recorded 2026-12-21.
+- **DNS Logistics, LLC** (logistics company, McDonough, GA). Job posting: “We believe in second chances – SAP and felon-friendly” Source: https://www.snagajob.com/jobs/1321588040 . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -42,7 +41,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Georgia?
 
-Start with these automated leads: Center for Employment Opportunities (CEO) Atlanta, DNS Logistics, LLC, Four Fourty Trucking Company, LLC. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Four Fourty Trucking Company, LLC. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Georgia?
 

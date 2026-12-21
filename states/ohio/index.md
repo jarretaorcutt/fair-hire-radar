@@ -11,13 +11,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Center for Employment Opportunities (CEO) Cincinnati** (reentry employment nonprofit, Cincinnati, OH). News report: “providing immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration” Source: https://www.3cdc.org/news-updates/center-for-employment-opportunities-ceo-to-celebrate-grand-opening-of-new-cincinnati-office/ . Last recorded 2026-12-21.
 - **Nehemiah Manufacturing Company** (manufacturing, Cincinnati, OH). Employer page: “They may show up with a spotty work history – or no work history – or a record blemished in some way. These hard-to-hire candidates are invisible to most companies. But not to us.” Source: https://www.nehemiahmfg.com/our-story/ . Last recorded 2026-12-21.
 - **Center for Employment Opportunities (CEO) Cleveland** (transitional jobs nonprofit, Cleveland, OH). News report: “provides daily paid transitional work, job coaching, advanced training, and holistic reentry services for people returning home from incarceration” Source: https://www.cleveland19.com/2025/08/19/cleveland-job-fair-hiring-people-with-criminal-records-attracts-200-potential-employers/ . Last recorded 2026-12-21.
-- **Center for Employment Opportunities (CEO) Columbus** (reentry employment nonprofit, Columbus, OH). News report: “providing immediate paid employment to those recently released from prison” Source: https://www.nbc4i.com/news/local-news/columbus/program-offers-former-convicts-a-job-and-a-chance/ . Last recorded 2026-12-21.
 - **CleanTurn Enterprises** (commercial cleaning, Columbus, OH). Employer page: “to create supportive jobs and change the community’s perception of those who have been incarcerated and those in recovery.” Source: https://www.cleanturn.com/ . Last recorded 2026-12-21.
 - **JBM Packaging** (packaging manufacturing, Lebanon, OH). News report: “Ten years ago, JBM Packaging started the Fair Chance program to help people re-enter the workforce after they have spent time in prison.” Source: https://www.wlwt.com/article/jbm-packaging-lebanon-fair-chance-program-opening/73584653 . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- No listings.
+- **Center for Employment Opportunities (CEO) Columbus** (reentry employment nonprofit, Columbus, OH). News report: “providing immediate paid employment to those recently released from prison” Source: https://www.nbc4i.com/news/local-news/columbus/program-offers-former-convicts-a-job-and-a-chance/ . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -47,7 +46,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Ohio?
 
-Start with these automated leads: JBM Packaging, Nehemiah Manufacturing Company, Center for Employment Opportunities (CEO) Cincinnati, Nehemiah Manufacturing Company, Center for Employment Opportunities (CEO) Cleveland, Center for Employment Opportunities (CEO) Columbus and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: JBM Packaging, Nehemiah Manufacturing Company, Center for Employment Opportunities (CEO) Cincinnati, Nehemiah Manufacturing Company, Center for Employment Opportunities (CEO) Cleveland, CleanTurn Enterprises and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Ohio?
 

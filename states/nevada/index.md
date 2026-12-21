@@ -6,14 +6,13 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **LadyLux Cleaning Company** (residential and commercial cleaning, Boulder City, NV). Employer page: “Certified women-owned business with second-chance hiring practices supporting our community.” Source: https://www.ladyluxcleaningco.com/ . Last recorded 2026-12-21.
-- **Impact Sand & Gravel (Impact Companies)** (sand and gravel, Las Vegas, NV). Employer page: “We hire felons. Background history is not an automatic disqualifier at ISG.” Source: https://www.impactsandandgravel.com/careers/second-chance/ . Last recorded 2026-12-21.
 - **ProMax Personnel (Las Vegas)** (staffing agency, Las Vegas, NV). News report: “we don't think that opportunity should be taken away from anybody just because of something that might have happened in their past.” Source: https://www.fox5vegas.com/2026/09/10/recovery-friendly-job-fair-csn-connects-second-chance-seekers-with-employers/ . Last recorded 2026-12-21.
 - **Marathon Truck Body** (truck body manufacturing, Reno/Sparks, NV). News report: “Balz was telling us how successful he was in finding reliable employees through this work release program” Source: https://www.nnbw.com/news/2024/jan/23/ncet-biz-tips-creative-solution-to-finding-employees-leads-to-inmates-turning-lives-around/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- No listings.
+- **LadyLux Cleaning Company** (residential and commercial cleaning, Boulder City, NV). Employer page: “Certified women-owned business with second-chance hiring practices supporting our community.” Source: https://www.ladyluxcleaningco.com/ . Last recorded 2026-12-21.
+- **Impact Sand & Gravel (Impact Companies)** (sand and gravel, Las Vegas, NV). Employer page: “We hire felons. Background history is not an automatic disqualifier at ISG.” Source: https://www.impactsandandgravel.com/careers/second-chance/ . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -43,7 +42,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Nevada?
 
-Start with these automated leads: LadyLux Cleaning Company, Impact Sand & Gravel (Impact Companies), ProMax Personnel (Las Vegas), Marathon Truck Body. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: ProMax Personnel (Las Vegas), Marathon Truck Body. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Nevada?
 

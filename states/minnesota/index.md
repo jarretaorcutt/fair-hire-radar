@@ -8,13 +8,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 - **All Square** (restaurant, Minneapolis, MN). News report: “The Minneapolis restaurant All Square exclusively hires formerly incarcerated people” Source: https://www.theguardian.com/business/2025/jun/14/all-square-minneapolis-formerly-incarcerated-staff . Last recorded 2026-12-21.
 - **Minuteman Press Uptown** (printing shop, Minneapolis, MN). News report: “he incorporated that into his business hiring people with criminal records” Source: https://spokesman-recorder.com/2026/12/17/frank-brown-minuteman-press-uptown-on-the-radar/ . Last recorded 2026-12-21.
-- **Heliene** (solar panel manufacturing, Mountain Iron, MN). Employer page: “Proud Fair Chance Employer” Source: https://heliene.com/careers/ . Last recorded 2026-12-21.
 - **Heliene** (solar panel manufacturing, Rogers, MN). Government or program list: “Connect with over 25 fair-chance employers open to hiring justice-impacted individuals” Source: https://www.goodwilleasterseals.org/about/blog/fair-chance-reentry-job-fair-march-10-2026 . Last recorded 2026-12-21.
 - **Repowered** (electronics recycling and refurbishing, Saint Paul, MN). Employer page: “participants gain real-world experience while working in electronics recycling and refurbishing operations” Source: https://getrepowered.org/overcoming-barriers-employment-after-incarceration-made-possible/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- No listings.
+- **Heliene** (solar panel manufacturing, Mountain Iron, MN). Employer page: “Proud Fair Chance Employer” Source: https://heliene.com/careers/ . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -44,7 +43,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Minnesota?
 
-Start with these automated leads: All Square, Minuteman Press Uptown, Heliene, Heliene, Repowered. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: All Square, Minuteman Press Uptown, Heliene, Repowered. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Minnesota?
 

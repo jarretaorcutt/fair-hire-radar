@@ -6,7 +6,6 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **Spectrum E-Coat** (industrial coating services, Belding, MI). Employer page: “Being a second chance employer has given us the opportunity to employ some really driven individuals seeking to re-enter the workforce.” Source: https://specind.com/ . Last recorded 2026-12-21.
 - **Center for Employment Opportunities (CEO) Detroit** (reentry employment nonprofit, Detroit, MI). Employer page: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration” Source: https://www.ceoworks.org/locations/detroit . Last recorded 2026-12-21.
 - **Goodwill Industries of Greater Detroit (Green Works)** (electronics recycling, Detroit, MI). Employer page: “GGW provides a second chance for employees and trainees to redirect their own lives” Source: https://goodwillsgreenworks.com/jobs-volunteers . Last recorded 2026-12-21.
 - **Cascade Engineering** (manufacturing and engineering, Grand Rapids, MI). Employer page: “We believe in second chances. That's why Cascade Engineering actively hires returning citizens” Source: https://www.cascadeng.com/about/people/ . Last recorded 2026-12-21.
@@ -15,7 +14,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Needs a check
 
-- No listings.
+- **Spectrum E-Coat** (industrial coating services, Belding, MI). Employer page: “Being a second chance employer has given us the opportunity to employ some really driven individuals seeking to re-enter the workforce.” Source: https://specind.com/ . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -45,7 +44,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Michigan?
 
-Start with these automated leads: Spectrum E-Coat, Center for Employment Opportunities (CEO) Detroit, Goodwill Industries of Greater Detroit (Green Works), Cascade Engineering, Eastside Fish Fry & Grill, Center for Employment Opportunities (CEO) Pontiac. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Center for Employment Opportunities (CEO) Detroit, Goodwill Industries of Greater Detroit (Green Works), Cascade Engineering, Eastside Fish Fry & Grill, Center for Employment Opportunities (CEO) Pontiac. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Michigan?
 

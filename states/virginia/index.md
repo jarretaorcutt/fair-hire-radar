@@ -7,12 +7,11 @@ Automated search and weekly updates. No human has checked these listings. A lead
 ## Automated leads
 
 - **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops, Richmond, VA). Government or program list: “I have people who have criminal records who work for me, and I embrace them the same as I would those who don't.” Source: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last recorded 2026-12-21.
-- **Ball Construction Company** (construction company, Southwest Virginia, VA). Government or program list: “We recognize Ball Construction Company and Southwest Tool Rental as second-chance employers.” Source: https://vcwsouthwest.com/helping-employers-now-5/ . Last recorded 2026-12-21.
 - **Camrett Logistics** (trucking and logistics, Wytheville, VA). Government or program list: “Camrett has had many success stories when it comes to second-chance employment.” Source: https://virginiahasjobs.com/FairChance . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- No listings.
+- **Ball Construction Company** (construction company, Southwest Virginia, VA). Government or program list: “We recognize Ball Construction Company and Southwest Tool Rental as second-chance employers.” Source: https://vcwsouthwest.com/helping-employers-now-5/ . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -42,7 +41,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Virginia?
 
-Start with these automated leads: Midas of Richmond (Mark Smith, six central Virginia locations), Ball Construction Company, Camrett Logistics. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Midas of Richmond (Mark Smith, six central Virginia locations), Camrett Logistics. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Virginia?
 

@@ -7,10 +7,11 @@
  },
  "FCE-0002": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0003": {
   "last_try": "2026-12-21",
@@ -58,10 +59,11 @@
  },
  "FCE-0010": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0011": {
   "last_try": "2026-12-21",
@@ -83,17 +85,19 @@
  },
  "FCE-0014": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "thin",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0015": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "thin",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0016": {
   "last_try": "2026-12-21",
@@ -115,10 +119,11 @@
  },
  "FCE-0019": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "thin",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0020": {
   "last_try": "2026-12-21",
@@ -145,17 +150,19 @@
  },
  "FCE-0024": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0025": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "thin",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0026": {
   "last_try": "2026-12-21",
@@ -224,10 +231,11 @@
  },
  "FCE-0037": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0038": {
   "last_try": "2026-12-21",
@@ -255,10 +263,11 @@
  },
  "FCE-0042": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0043": {
   "last_try": "2026-12-21",
@@ -292,23 +301,26 @@
  },
  "FCE-0048": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0049": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
-  "last_ok": "2026-12-21"
+  "last_result": "blocked",
+  "blocked_weeks": 1,
+  "last_ok": "2026-12-21",
+  "last_counted": "2026-12-21"
  },
  "FCE-0050": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0051": {
   "last_try": "2026-12-21",
@@ -330,10 +342,11 @@
  },
  "FCE-0054": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0055": {
   "last_try": "2026-12-21",
@@ -343,10 +356,11 @@
  },
  "FCE-0056": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0057": {
   "last_try": "2026-12-21",
@@ -385,10 +399,11 @@
  },
  "FCE-0064": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0065": {
   "last_try": "2026-12-21",
@@ -404,10 +419,11 @@
  },
  "FCE-0067": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0068": {
   "last_try": "2026-12-21",
@@ -435,10 +451,11 @@
  },
  "FCE-0072": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0073": {
   "last_try": "2026-12-21",
@@ -454,10 +471,11 @@
  },
  "FCE-0075": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0076": {
   "last_try": "2026-12-21",
@@ -535,10 +553,11 @@
  },
  "FCE-0088": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0089": {
   "last_try": "2026-12-21",
@@ -554,10 +573,11 @@
  },
  "FCE-0091": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0092": {
   "last_try": "2026-12-21",
@@ -627,10 +647,11 @@
  },
  "FCE-0105": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
+  "last_result": "blocked",
   "last_ok": "2026-12-21",
-  "blocked_weeks": 0,
-  "last_ok_by": "home internet"
+  "blocked_weeks": 1,
+  "last_ok_by": "home internet",
+  "last_counted": "2026-12-21"
  },
  "FCE-0106": {
   "last_try": "2026-12-21",
@@ -688,17 +709,19 @@
  },
  "FCE-0115": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0116": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0117": {
   "last_try": "2026-12-21",
@@ -720,17 +743,19 @@
  },
  "FCE-0120": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0121": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0122": {
   "last_try": "2026-12-21",
@@ -793,10 +818,11 @@
  },
  "FCE-0132": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0133": {
   "last_try": "2026-12-21",
@@ -832,10 +858,11 @@
  },
  "FCE-0139": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0140": {
   "last_try": "2026-12-21",
@@ -899,10 +926,11 @@
  },
  "FCE-0154": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0155": {
   "last_try": "2026-12-21",
@@ -972,17 +1000,19 @@
  },
  "FCE-0167": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0168": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0169": {
   "last_try": "2026-12-21",
@@ -1028,10 +1058,11 @@
  },
  "FCE-0176": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
+  "last_result": "blocked",
   "last_ok": "2026-12-21",
-  "blocked_weeks": 0,
-  "last_ok_by": "home internet"
+  "blocked_weeks": 1,
+  "last_ok_by": "home internet",
+  "last_counted": "2026-12-21"
  },
  "FCE-0177": {
   "last_try": "2026-12-21",
@@ -1089,10 +1120,11 @@
  },
  "FCE-0187": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
+  "last_result": "blocked",
   "last_ok": "2026-12-21",
-  "blocked_weeks": 0,
-  "last_ok_by": "home internet"
+  "blocked_weeks": 1,
+  "last_ok_by": "home internet",
+  "last_counted": "2026-12-21"
  },
  "FCE-0188": {
   "last_try": "2026-12-21",
@@ -1108,10 +1140,11 @@
  },
  "FCE-0190": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0192": {
   "last_try": "2026-12-21",
@@ -1133,10 +1166,11 @@
  },
  "FCE-0195": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "thin",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0196": {
   "last_try": "2026-12-21",
@@ -1239,10 +1273,11 @@
  },
  "FCE-0213": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0214": {
   "last_try": "2026-12-21",
@@ -1282,10 +1317,11 @@
  },
  "FCE-0220": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0221": {
   "last_try": "2026-12-21",
@@ -1325,10 +1361,11 @@
  },
  "FCE-0227": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0228": {
   "last_try": "2026-12-21",
@@ -1492,10 +1529,11 @@
  },
  "FCE-0255": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "home internet"
+  "last_ok_by": "home internet",
+  "last_counted": "2026-12-21"
  },
  "FCE-0256": {
   "last_try": "2026-12-21",
@@ -1505,10 +1543,11 @@
  },
  "FCE-0257": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0258": {
   "last_try": "2026-12-21",
@@ -1589,10 +1628,11 @@
  },
  "FCE-0271": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "pdf",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "PDF text"
+  "last_ok_by": "PDF text",
+  "last_counted": "2026-12-21"
  },
  "FCE-0272": {
   "last_try": "2026-12-21",
@@ -1638,10 +1678,11 @@
  },
  "FCE-0279": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "home internet"
+  "last_ok_by": "home internet",
+  "last_counted": "2026-12-21"
  },
  "FCE-0280": {
   "last_try": "2026-12-21",
@@ -1681,17 +1722,19 @@
  },
  "FCE-0286": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0287": {
   "last_try": "2026-12-21",
-  "last_result": "ok",
-  "blocked_weeks": 0,
+  "last_result": "blocked",
+  "blocked_weeks": 1,
   "last_ok": "2026-12-21",
-  "last_ok_by": "AI: found in browser"
+  "last_ok_by": "AI: found in browser",
+  "last_counted": "2026-12-21"
  },
  "FCE-0288": {
   "last_try": "2026-12-21",
@@ -1706,5 +1749,11 @@
   "last_result": "ok",
   "last_ok": "2026-12-21",
   "blocked_weeks": 0
+ },
+ "FCE-0290": {
+  "last_try": "2026-12-21",
+  "last_result": "thin",
+  "last_counted": "2026-12-21",
+  "blocked_weeks": 1
  }
 }

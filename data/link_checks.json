@@ -111,7 +111,8 @@
  },
  "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Fair-Chance-Act-FAQ_ENG.pdf": {
   "attempt": "2026-12-21",
-  "status": 200
+  "status": 403,
+  "failed_since": "2026-12-21"
  },
  "https://capitol.tn.gov/Bills/109/Bill/SB2440.pdf": {
   "attempt": "2026-12-21",
@@ -306,8 +307,7 @@
  },
  "https://docs.legis.wisconsin.gov/statutes/statutes/230/II/16": {
   "attempt": "2026-12-21",
-  "status": 0,
-  "failed_since": "2026-12-21"
+  "status": 200
  },
  "https://does.dc.gov/service/american-job-center": {
   "attempt": "2026-12-21",
@@ -359,7 +359,8 @@
  },
  "https://dws.wyo.gov/dws-division/workforce-centers-and-program-operations/job-seekers/": {
   "attempt": "2026-12-21",
-  "status": 200
+  "status": 504,
+  "failed_since": "2026-12-21"
  },
  "https://edd.ca.gov/en/jobs_and_training/Job_Seeker_Information/": {
   "attempt": "2026-12-21",
@@ -1367,20 +1368,22 @@
  },
  "https://www.tn.gov/safety/driver-services.html": {
   "attempt": "2026-12-21",
-  "status": 0,
+  "status": 403,
   "failed_since": "2026-12-21"
  },
  "https://www.tn.gov/tbi/divisions/cjis-division/diversions-expungements.html": {
   "attempt": "2026-12-21",
-  "status": 200
+  "status": 403,
+  "failed_since": "2026-12-21"
  },
  "https://www.tn.gov/workforce.html": {
   "attempt": "2026-12-21",
-  "status": 200
+  "status": 403,
+  "failed_since": "2026-12-21"
  },
  "https://www.tn.gov/workforce/reentrytn.html": {
   "attempt": "2026-12-21",
-  "status": 0,
+  "status": 403,
   "failed_since": "2026-12-21"
  },
  "https://www.twc.texas.gov/find-locations": {

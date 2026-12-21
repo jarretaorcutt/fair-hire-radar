@@ -6,15 +6,14 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **Cara Collective (Cleanslate)** (social enterprise job training, Chicago, IL). Employer page: “The program was created as a vehicle for individuals with significant obstacles to employment - particularly individuals with criminal backgrounds - to gain on-the-job work experience” Source: https://caracollective.org/wp-content/uploads/2024/12/FS_2024-Final.pdf . Last recorded 2026-12-21.
 - **Chicago Transit Authority (CTA)** (public transit agency, Chicago, IL). Employer page: “provides jobs to returning residents, victims of abuse and others who face barriers to employment” Source: https://www.transitchicago.com/secondchance/ . Last recorded 2026-12-21.
-- **Growing Home Inc.** (food production social enterprise, Chicago, IL). Employer policy or program: “Growing Home considers applications from individuals who meet all of the above qualifications, as well as those who may have been previously incarcerated, have misdemeanor or felony convictions” Source: https://www.growinghomeinc.org/wp-content/uploads/2026/02/General-Growing-Home-Production-Assistant-Job-Description-Last-Updated-2_2_26.pdf . Last recorded 2026-12-21.
-- **Mercy Housing Management Group** (affordable housing management, Chicago, IL). Job posting: “Mercy Housing is a fair chance employer; while we conduct background checks for all positions, we will consider qualified applicants with arrest and conviction records.” Source: https://recruiting2.ultipro.com/MER1030MCYH/JobBoard/9dfd3499-936d-466b-bf72-845d91876d92/OpportunityDetail?opportunityId=a302ce33-3892-4170-8830-917cebe7b9de . Last recorded 2026-12-21.
 - **Sweet Beginnings, LLC (beelove)** (honey and body care manufacturing, Chicago, IL). News report: “Since 2008, Sweet Beginnings has hired more than 750 people with criminal records.” Source: https://www.jpmorganchase.com/newsroom/stories/sweet-beginnings . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- No listings.
+- **Cara Collective (Cleanslate)** (social enterprise job training, Chicago, IL). Employer page: “The program was created as a vehicle for individuals with significant obstacles to employment - particularly individuals with criminal backgrounds - to gain on-the-job work experience” Source: https://caracollective.org/wp-content/uploads/2024/12/FS_2024-Final.pdf . Last recorded 2026-12-21.
+- **Growing Home Inc.** (food production social enterprise, Chicago, IL). Employer policy or program: “Growing Home considers applications from individuals who meet all of the above qualifications, as well as those who may have been previously incarcerated, have misdemeanor or felony convictions” Source: https://www.growinghomeinc.org/wp-content/uploads/2026/02/General-Growing-Home-Production-Assistant-Job-Description-Last-Updated-2_2_26.pdf . Last recorded 2026-12-21.
+- **Mercy Housing Management Group** (affordable housing management, Chicago, IL). Job posting: “Mercy Housing is a fair chance employer; while we conduct background checks for all positions, we will consider qualified applicants with arrest and conviction records.” Source: https://recruiting2.ultipro.com/MER1030MCYH/JobBoard/9dfd3499-936d-466b-bf72-845d91876d92/OpportunityDetail?opportunityId=a302ce33-3892-4170-8830-917cebe7b9de . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -44,7 +43,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Illinois?
 
-Start with these automated leads: Cara Collective (Cleanslate), Chicago Transit Authority (CTA), Growing Home Inc., Mercy Housing Management Group, Sweet Beginnings, LLC (beelove). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Chicago Transit Authority (CTA), Sweet Beginnings, LLC (beelove). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Illinois?
 
