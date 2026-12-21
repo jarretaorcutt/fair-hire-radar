@@ -57,7 +57,7 @@ p{{font-size:28px;line-height:1.35;margin:0;max-width:30em}}
 .f span{{display:flex;align-items:center;gap:12px}}
 </style></head><body><div class="win"><div class="bar"><span>Fair Hire Radar</span><span class="ctl"><i></i><i></i></span></div>
 <div class="in"><span class="k">{E(kicker)}</span><h1>{E(headline)}</h1>
-<p>Employers that said in public they hire people with records, each with its own words and the proof. Free, and checked every week.</p>
+<p>Weekly automated search. No human review. Contact the business directly about current openings and hiring policies.</p>
 <div class="f"><span><img src="{(ROOT / 'assets/icon.svg').as_uri()}" width="44" height="44" alt="">{E(build.SITE)}</span><span>by {E(build.AUTHOR['name'])}</span></div></div></div>
 </body></html>"""
 

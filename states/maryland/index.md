@@ -2,56 +2,60 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-5 Maryland employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **Flagger Force** (traffic control and flagging services; Baltimore, MD). Their words: "Flagger Force is committed to fair chance hiring and offers employment opportunities to qualified candidates with criminal records or justice-impacted backgrounds looking to build a better future." Proof: https://www.flaggerforce.com/careers/frequently-asked-questions/ . Last checked 2026-12-20.
-- **Johns Hopkins University** (university and health system; Baltimore, MD). Their words: "Broaden access to employment at Johns Hopkins University and Health System for citizens with criminal records" Proof: https://hopkinslocal.jhu.edu/hopkinslocal-goals/hire-goals/ . Last checked 2026-12-19.
-- **Roca, Inc. (Roca Baltimore)** (violence prevention nonprofit; Baltimore, MD). Their words: "Roca leaders said their best candidates come from communities like those they serve. They value lived experience as much as formal credentials and have hired formerly incarcerated individuals" Proof: https://www.thebanner.com/community/local-news/roca-baltimore-violence-prevention-program-PGSLEJE4ONHT5FYINMYZQVSLVI/ . Last checked 2026-12-20.
-- **Second Chance, Inc.** (architectural salvage; Baltimore, MD). Their words: "We are proud to provide background-friendly employment to those who need it most." Proof: https://secondchanceinc.org/news/renewing-the-past-the-second-chance-inc-guide-to-architectural-salvage/ . Last checked 2026-12-20.
-- **Howard EcoWorks** (environmental conservation crews; Columbia, MD). Their words: "Consistent with our workforce-development mission, we also do not discriminate on the basis of socioeconomic status or prior justice involvement." Proof: https://www.howardecoworks.org/senior-conservation-crew-leader . Last checked 2026-12-20.
+- **Flagger Force** (traffic control and flagging services, Baltimore, MD). Employer page: “Flagger Force is committed to fair chance hiring and offers employment opportunities to qualified candidates with criminal records or justice-impacted backgrounds looking to build a better future.” Source: https://www.flaggerforce.com/careers/frequently-asked-questions/ . Last recorded 2026-12-20.
+- **Roca, Inc. (Roca Baltimore)** (violence prevention nonprofit, Baltimore, MD). News report: “Roca leaders said their best candidates come from communities like those they serve. They value lived experience as much as formal credentials and have hired formerly incarcerated individuals” Source: https://www.thebanner.com/community/local-news/roca-baltimore-violence-prevention-program-PGSLEJE4ONHT5FYINMYZQVSLVI/ . Last recorded 2026-12-20.
+- **Second Chance, Inc.** (architectural salvage, Baltimore, MD). Employer page: “We are proud to provide background-friendly employment to those who need it most.” Source: https://secondchanceinc.org/news/renewing-the-past-the-second-chance-inc-guide-to-architectural-salvage/ . Last recorded 2026-12-20.
+- **Howard EcoWorks** (environmental conservation crews, Columbia, MD). Employer policy or program: “Consistent with our workforce-development mission, we also do not discriminate on the basis of socioeconomic status or prior justice involvement.” Source: https://www.howardecoworks.org/senior-conservation-crew-leader . Last recorded 2026-12-20.
+
+## Needs a check
+
+- **Johns Hopkins University** (university and health system, Baltimore, MD). Employer policy or program: “Broaden access to employment at Johns Hopkins University and Health System for citizens with criminal records” Source: https://hopkinslocal.jhu.edu/hopkinslocal-goals/hire-goals/ . Last recorded 2026-12-19.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Reentry Services (Maryland DPSCS Reentry Unit)](https://dpscs.maryland.gov/rehabservs/reentry/reentryunit.shtml). Learn how DPSCS reentry specialists help plan release and connect people to community services.
-- Find a job center: [Job Seeker Services (Maryland Division of Workforce Development and Adult Learning)](https://www.labor.maryland.gov/employment/jobseekers.shtml). Find out about American Job Centers, the Maryland Workforce Exchange, and a returning citizens program.
-- Get a state ID: [Identification (ID) Card (MDOT Motor Vehicle Administration)](https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id/identification-id-card). Learn what documents you need for a Maryland ID card and how to schedule an MVA appointment.
-- Clear or seal your record: [Expungement (Adult) (Maryland Courts)](https://www.mdcourts.gov/legalhelp/expungement). See when an adult criminal record may be expunged, which forms apply, and the filing fees.
-- Free legal help: [Maryland Legal Aid](https://www.mdlab.org/). Apply online or call for free civil legal help if you are financially eligible.
-- 211: local help: [211 Maryland](https://211md.org/). Call 211 to find local help with food, housing, utility bills, and other needs.
+- Reentry help from the state: [Reentry Services (Maryland DPSCS Reentry Unit)](https://dpscs.maryland.gov/rehabservs/reentry/reentryunit.shtml). Learn how DPSCS reentry specialists help plan release and connect people to community services. Reviewed 2026-12-19.
+- Find a job center: [Job Seeker Services (Maryland Division of Workforce Development and Adult Learning)](https://www.labor.maryland.gov/employment/jobseekers.shtml). Find out about American Job Centers, the Maryland Workforce Exchange, and a returning citizens program. Reviewed 2026-12-19.
+- Get a state ID: [Identification (ID) Card (MDOT Motor Vehicle Administration)](https://mva.maryland.gov/licenses-ids/get-new-license-permit-or-id/identification-id-card). Learn what documents you need for a Maryland ID card and how to schedule an MVA appointment. Reviewed 2026-12-19.
+- Clear or seal your record: [Expungement (Adult) (Maryland Courts)](https://www.mdcourts.gov/legalhelp/expungement). See when an adult criminal record may be expunged, which forms apply, and the filing fees. Reviewed 2026-12-19.
+- Free legal help: [Maryland Legal Aid](https://www.mdlab.org/). Apply online or call for free civil legal help if you are financially eligible. Reviewed 2026-12-19.
+- 211: local help: [211 Maryland](https://211md.org/). Call 211 to find local help with food, housing, utility bills, and other needs. Reviewed 2026-12-19.
 
 ## Do I check the box in Maryland?
 
 - Maryland law bars employers with 15 or more full-time employees from asking job applicants about a criminal record before the first in-person interview. Source: https://labor.maryland.gov/labor/wages/esscrimscreen.shtml
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Maryland?
+### Where can I start my job search in Maryland?
 
-5 Maryland employers have said in public that they hire people with records: Flagger Force, Johns Hopkins University, Roca, Inc. (Roca Baltimore), Second Chance, Inc., Howard EcoWorks. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: Flagger Force, Roca, Inc. (Roca Baltimore), Second Chance, Inc., Howard EcoWorks. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Maryland?
 
-Maryland law bars employers with 15 or more full-time employees from asking job applicants about a criminal record before the first in-person interview. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Maryland law bars employers with 15 or more full-time employees from asking job applicants about a criminal record before the first in-person interview. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -63,6 +67,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

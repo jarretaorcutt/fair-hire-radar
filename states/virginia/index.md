@@ -2,54 +2,58 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-3 Virginia employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops; Richmond, VA). Their words: "I have people who have criminal records who work for me, and I embrace them the same as I would those who don't." Proof: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last checked 2026-12-20.
-- **Ball Construction Company** (construction company; Southwest Virginia, VA). Their words: "We recognize Ball Construction Company and Southwest Tool Rental as second-chance employers." Proof: https://vcwsouthwest.com/helping-employers-now-5/ . Last checked 2026-12-19.
-- **Camrett Logistics** (trucking and logistics; Wytheville, VA). Their words: "Camrett has had many success stories when it comes to second-chance employment." Proof: https://virginiahasjobs.com/FairChance . Last checked 2026-12-20.
+- **Midas of Richmond (Mark Smith, six central Virginia locations)** (auto repair shops, Richmond, VA). Government or program list: “I have people who have criminal records who work for me, and I embrace them the same as I would those who don't.” Source: https://www.vedp.org/news/second-chance-hiring-business-proposition-virginia-employers . Last recorded 2026-12-20.
+- **Camrett Logistics** (trucking and logistics, Wytheville, VA). Government or program list: “Camrett has had many success stories when it comes to second-chance employment.” Source: https://virginiahasjobs.com/FairChance . Last recorded 2026-12-20.
+
+## Needs a check
+
+- **Ball Construction Company** (construction company, Southwest Virginia, VA). Government or program list: “We recognize Ball Construction Company and Southwest Tool Rental as second-chance employers.” Source: https://vcwsouthwest.com/helping-employers-now-5/ . Last recorded 2026-12-19.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Reentry Resources | Virginia Department of Corrections](https://vadoc.virginia.gov/inmates-and-supervisees/reentry-resources). Read the VADOC reentry resources, including the order to get a birth certificate, Social Security card, and state ID before release.
-- Find a job center: [Find My Local Center | Virginia Works](https://virginiaworks.gov/locations/). Find a Virginia Career Works center near you for free job search and resume help.
-- Get a state ID: [Get an Identification Card | Virginia Department of Motor Vehicles](https://www.dmv.virginia.gov/licenses-ids/id-cards/get-id). Read how to get a Virginia ID card, including the proof of identity, legal presence, and two proofs of Virginia residency required.
-- Clear or seal your record: [CC-1473(INST) Instructions for Petition for Expungement Filed In a Circuit Court - Acquittal/Dismissal](https://www.courts.state.va.us/static/forms/circuit/cc1473inst.pdf). Read the court instructions for petitioning to expunge a charge that ended in acquittal or dismissal; this process does not cover convictions.
-- Free legal help: [Get Legal Help | Virginia Law Help](https://www.virginialawhelp.org/en/get-legal-help). Find your local free civil legal aid office by city or county, or call 866-LEGLAID (866-534-5243).
-- 211: local help: [211 Virginia](https://211virginia.org/). Dial 2-1-1 or call 1-800-230-6977 to find local housing, food, and other services.
+- Reentry help from the state: [Reentry Resources | Virginia Department of Corrections](https://vadoc.virginia.gov/inmates-and-supervisees/reentry-resources). Read the VADOC reentry resources, including the order to get a birth certificate, Social Security card, and state ID before release. Reviewed 2026-12-19.
+- Find a job center: [Find My Local Center | Virginia Works](https://virginiaworks.gov/locations/). Find a Virginia Career Works center near you for free job search and resume help. Reviewed 2026-12-19.
+- Get a state ID: [Get an Identification Card | Virginia Department of Motor Vehicles](https://www.dmv.virginia.gov/licenses-ids/id-cards/get-id). Read how to get a Virginia ID card, including the proof of identity, legal presence, and two proofs of Virginia residency required. Reviewed 2026-12-19.
+- Clear or seal your record: [CC-1473(INST) Instructions for Petition for Expungement Filed In a Circuit Court - Acquittal/Dismissal](https://www.courts.state.va.us/static/forms/circuit/cc1473inst.pdf). Read the court instructions for petitioning to expunge a charge that ended in acquittal or dismissal; this process does not cover convictions. Reviewed 2026-12-19.
+- Free legal help: [Get Legal Help | Virginia Law Help](https://www.virginialawhelp.org/en/get-legal-help). Find your local free civil legal aid office by city or county, or call 866-LEGLAID (866-534-5243). Reviewed 2026-12-19.
+- 211: local help: [211 Virginia](https://211virginia.org/). Dial 2-1-1 or call 1-800-230-6977 to find local housing, food, and other services. Reviewed 2026-12-19.
 
 ## Do I check the box in Virginia?
 
 - Virginia's law covers state agencies and local governments. They cannot ask about arrests, charges or convictions on an application, and can only ask during or after an interview with staff. Private employers can still ask on the application. Source: https://law.lis.virginia.gov/vacode/title2.2/chapter28/2.2-2812.1/
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Virginia?
+### Where can I start my job search in Virginia?
 
-3 Virginia employers have said in public that they hire people with records: Midas of Richmond (Mark Smith, six central Virginia locations), Ball Construction Company, Camrett Logistics. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: Midas of Richmond (Mark Smith, six central Virginia locations), Camrett Logistics. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Virginia?
 
-Virginia's law covers state agencies and local governments. They cannot ask about arrests, charges or convictions on an application, and can only ask during or after an interview with staff. Private employers can still ask on the application. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Virginia's law covers state agencies and local governments. They cannot ask about arrests, charges or convictions on an application, and can only ask during or after an interview with staff. Private employers can still ask on the application. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -61,6 +65,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

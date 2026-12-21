@@ -35,6 +35,7 @@ def feed():
         return _cache["data"]
     src = os.environ.get("FHR_FEED") or DEFAULT_FEED
     data = None
+    fallback = False
     try:
         if src.startswith("http"):
             req = urllib.request.Request(src, headers={"User-Agent": "fair-hire-radar-mcp/" + VERSION})
@@ -45,9 +46,11 @@ def feed():
     except Exception as e:  # network down, site not live yet, bad path
         log(f"feed: could not load {src} ({e}); trying {LOCAL_FEED}")
         if LOCAL_FEED.exists():
+            fallback = True
             data = json.loads(LOCAL_FEED.read_text(encoding="utf-8"))
     if not data:
         raise RuntimeError("Could not load the Fair Hire Radar data. Set FHR_FEED to the feed URL or a local feed.json.")
+    data["_fallback"] = fallback
     _cache.update(at=time.time(), data=data)
     return data
 
@@ -62,10 +65,19 @@ def state_code(s):
 
 
 def fmt_emp(e):
-    tag = {"verified": "VERIFIED", "confirmed": "CONFIRMED", "needs_check": "NEEDS A FRESH CHECK"}[e["status"]]
-    return (f"- {e['employer']} ({e['kind']}; {e['place']}) [{tag}]\n"
-            f"  Their words: \"{e['quote']}\"\n  Proof: {e['proof_url']}\n"
-            f"  Last checked {e['last_checked'] or 'unknown'} · first listed {e['first_listed']} · {e['page_url']}")
+    tag = {"verified": "AUTOMATED LEAD", "historical": "PAST EVIDENCE", "needs_check": "NEEDS A CHECK"}[e["status"]]
+    return (f"- {e['employer']} ({e['kind']}, {e['place']}) [{tag}]\n"
+            f"  {e.get('source_type', 'Source')}: “{e['quote']}”\n  Link: {e['proof_url']}\n"
+            f"  Recorded {e['last_checked'] or 'unknown'} · first listed {e['first_listed']} · {e['page_url']}")
+
+
+def paginate(rows, args, default):
+    offset = max(0, int(args.get("offset", 0)))
+    limit = max(1, min(int(args.get("limit") or default), 100))
+    page = rows[offset:offset + limit]
+    end = offset + len(page)
+    more = f" Request offset={end} for the next page." if end < len(rows) else ""
+    return f"Showing {len(page)} of {len(rows)}.{more}\n" + "\n".join(map(fmt_emp, page))
 
 
 def t_find(args):
@@ -74,30 +86,31 @@ def t_find(args):
     town = (args.get("town") or "").strip().lower()
     kw = (args.get("keyword") or "").strip().lower()
     inc = bool(args.get("include_needs_check"))
-    limit = max(1, min(int(args.get("limit") or 25), 100))
-    rows = [e for e in d["employers"] if e["state"] == code and (inc or e["status"] != "needs_check")
+    pool = d.get("history", []) if args.get("history_only") else d["employers"]
+    rows = [e for e in pool if e["state"] == code and (inc or e["status"] != "needs_check")
             and (not town or town in e["place"].lower()) and (not kw or kw in (e["employer"] + " " + e["kind"]).lower())]
     name = next(s["name"] for s in d["states"] if s["code"] == code)
-    head = f"{len(rows)} fair chance employer(s) in {name}" + (f" near '{args['town']}'" if town else "") + (f" matching '{args['keyword']}'" if kw else "") + "."
+    label = "past listing(s)" if args.get("history_only") else "automated lead(s)"
+    head = f"{len(rows)} {label} in {name}" + (f" near '{args['town']}'" if town else "") + (f" matching '{args['keyword']}'" if kw else "") + "."
     if not rows:
         near = "" if not town else " Try without the town filter; most listings name one town, and nearby towns may still be close."
         return head + near + f" State page: {next(s['url'] for s in d['states'] if s['code'] == code)}"
-    return head + "\n\n" + "\n".join(fmt_emp(e) for e in rows[:limit]) + f"\n\nA listing is proof, not a promise. {d['disclaimer']}"
+    return head + "\n\n" + paginate(rows, args, 25)
 
 
 def t_new(args):
     d = feed()
     days = max(1, min(int(args.get("days") or 7), 365))
-    since = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    since = (dt.date.today() - dt.timedelta(days=days - 1)).isoformat()
     code = state_code(args["state"]) if args.get("state") else None
-    added = [e for e in d["employers"] if e["status"] != "needs_check" and e["first_listed"] >= since and (not code or e["state"] == code)]
-    rechecked = [e for e in d["employers"] if e["status"] != "needs_check" and e["first_listed"] < since and (e["last_checked"] or "") >= since and (not code or e["state"] == code)]
+    added = [e for e in d["employers"] if e["status"] == "verified" and e["first_listed"] >= since and (not code or e["state"] == code)]
+    rechecked = [e for e in d["employers"] if e["status"] == "verified" and e["first_listed"] < since and (e["last_checked"] or "") >= since and (not code or e["state"] == code)]
     where = f" in {code}" if code else ""
-    out = [f"Since {since} (last {days} days){where}: {len(added)} new listing(s), {len(rechecked)} re-confirmed. Data updated {d['updated']}."]
+    out = [f"Since {since} (last {days} days){where}: {len(added)} new listing(s), {len(rechecked)} rechecked. Data updated {d['updated']}."]
     if added:
-        out += ["", "New:"] + [fmt_emp(e) for e in added[:50]]
+        out += ["", "New:", paginate(added, args, 50)]
     if not added:
-        out += ["", "No new employers in this window. Every listing is re-checked weekly; ask find_employers for the full list."]
+        out += ["", "No new employers in this window. Ask find_employers for current leads."]
     return "\n".join(out)
 
 
@@ -108,24 +121,30 @@ def t_resources(args):
     labels = {"reentry": "Reentry help from the state", "jobs": "Find a job center", "id": "Get a state ID",
               "records": "Clear or seal your record", "legal": "Free legal help", "help211": "211: local help"}
     out = [f"First week home in {st['name']} ({st['url']}):"] + [f"- {labels.get(r['kind'], r['kind'])}: {r['name']} {r['url']}\n  {r['what']}" for r in st["resources"]]
-    if st.get("fair_chance_law"):
-        out += ["", f"Fair chance rule: {st['fair_chance_law']['text']} Source: {st['fair_chance_law']['source_url']} (general information, not legal advice)"]
+    law = st.get("fair_chance_law") or {}
+    rules = [law] + law.get("local", []) + [d.get("federal_fair_chance")]
+    for rule in filter(None, rules):
+        out.append(f"{rule.get('place', rule.get('law_name', 'Rule'))}: {rule['text']} "
+                   f"Source: {rule.get('source_url') or st['url']}")
+    out.append("Check with local legal aid. General information only.")
     return "\n".join(out)
 
 
 def t_states(args):
     d = feed()
-    return f"Updated {d['updated']}. Verified employers by state:\n" + "\n".join(f"- {s['name']} ({s['code']}): {s['verified']}  {s['url']}" for s in d["states"])
+    return f"Updated {d['updated']}. Automated leads by state:\n" + "\n".join(f"- {s['name']} ({s['code']}): {s['verified']}  {s['url']}" for s in d["states"])
 
 
 STATE = {"type": "string", "description": "Two-letter code (NV) or full name (Nevada). DC is included."}
 TOOLS = [
     {"name": "find_employers", "title": "Find fair chance employers",
-     "description": "List employers in a US state that have said in public they hire people with records. Each result has the employer's own words and a proof link.",
+     "description": "Find automated fair-chance leads. Use history_only to search past evidence separately. Contact each business directly.",
      "inputSchema": {"type": "object", "properties": {"state": STATE,
                      "town": {"type": "string", "description": "Optional town or city to filter by."},
                      "keyword": {"type": "string", "description": "Optional word to match in the employer name or industry, like 'warehouse' or 'staffing'."},
-                     "include_needs_check": {"type": "boolean", "description": "Also show older listings we could not re-confirm yet. Default false."},
+                     "history_only": {"type": "boolean", "description": "Only past evidence. Never treat as an active opening."},
+                      "offset": {"type": "integer", "minimum": 0},
+                      "include_needs_check": {"type": "boolean", "description": "Also show older listings we could not re-confirm yet. Default false."},
                      "limit": {"type": "integer", "description": "Most results to return (1-100, default 25)."}},
                      "required": ["state"]}, "annotations": {"readOnlyHint": True, "openWorldHint": True}, "_fn": t_find},
     {"name": "whats_new", "title": "What's new this week",
@@ -144,10 +163,10 @@ PROMPTS = [{"name": "weekly_check", "title": "Weekly fair chance check",
             "description": "Check for new fair chance employers near a town this week.",
             "arguments": [{"name": "state", "description": "State code or name", "required": True},
                           {"name": "town", "description": "Your town (optional)", "required": False}]}]
-INSTRUCTIONS = ("Fair Hire Radar lists US employers that have said in public they hire people with records, with the employer's "
-                "own words and a proof link for each. When you answer, quote the words, give the proof link, and say that a "
-                "listing is not a job offer. For a weekly check-in, call whats_new with the person's state. For someone just "
-                "released, also call first_week_resources. This is not legal advice.")
+INSTRUCTIONS = ("Automated search and weekly updates. No human has checked these listings. "
+                "Quote and link the source with attribution. Never assume an opening or hiring policy. "
+                "Tell people to contact the business directly. Keep past evidence separate. "
+                "For weekly results call whats_new and follow pagination. General information only.")
 
 
 def handle(msg):
@@ -171,7 +190,11 @@ def handle(msg):
         if not t:
             return err(-32602, f"Unknown tool: {p.get('name')}")
         try:
-            return ok({"content": [{"type": "text", "text": t["_fn"](p.get("arguments") or {})}], "isError": False})
+            result = t["_fn"](p.get("arguments") or {})
+            d = feed()
+            fallback = "Local snapshot, live source unavailable. " if d.get("_fallback") else ""
+            note = f"{fallback}Feed dated {d['updated']}. {d['disclaimer']}"
+            return ok({"content": [{"type": "text", "text": note + "\n\n" + result}], "isError": False})
         except Exception as e:
             return ok({"content": [{"type": "text", "text": f"Error: {e}"}], "isError": True})
     if m == "prompts/list":
@@ -180,7 +203,7 @@ def handle(msg):
         a = p.get("arguments") or {}
         town = f" near {a['town']}" if a.get("town") else ""
         text = (f"Use the Fair Hire Radar tools. Call whats_new for {a.get('state', 'my state')} with days=7 and tell me about "
-                f"fair chance employers{town} that are new this week. For each, quote the employer's words and give the proof link. "
+                f"automated leads{town} that are new this week. Mention no human review and advise contacting the business. For each, quote and attribute the public source and give the proof link. "
                 f"If nothing is new, say so and name the three closest listed employers from find_employers.")
         return ok({"description": "Weekly fair chance check", "messages": [{"role": "user", "content": {"type": "text", "text": text}}]})
     if m in ("resources/list",):

@@ -2,54 +2,59 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-3 Wisconsin employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **Just Bakery (JustDane)** (bakery and job training; Madison, WI). Their words: "works with individuals who are experiencing significant barriers to employment (homelessness, justice involved, lack of education" Proof: https://justdane.org/just-bakery/ . Last checked 2026-12-20.
-- **Milwaukee Bucks** (professional basketball team; Milwaukee, WI). Their words: "We believe in second chances and involving ourselves into the community that gives so much to us" Proof: https://www.fox6now.com/news/milwaukee-reintegration-center-bucks-program-graduate . Last checked 2026-12-20.
-- **The Community Warehouse (Partners In Hope)** (nonprofit thrift stores and job training; Milwaukee, WI). Their words: "they are given the opportunity to receive job training by working in transitional jobs at our stores" Proof: https://thecommunitywarehouse.org/pih/ . Last checked 2026-12-20.
+- **Just Bakery (JustDane)** (bakery and job training, Madison, WI). Employer page: “works with individuals who are experiencing significant barriers to employment (homelessness, justice involved, lack of education” Source: https://justdane.org/just-bakery/ . Last recorded 2026-12-20.
+- **Milwaukee Bucks** (professional basketball team, Milwaukee, WI). News report: “We believe in second chances and involving ourselves into the community that gives so much to us” Source: https://www.fox6now.com/news/milwaukee-reintegration-center-bucks-program-graduate . Last recorded 2026-12-20.
+- **The Community Warehouse (Partners In Hope)** (nonprofit thrift stores and job training, Milwaukee, WI). Employer page: “they are given the opportunity to receive job training by working in transitional jobs at our stores” Source: https://thecommunitywarehouse.org/pih/ . Last recorded 2026-12-20.
+
+## Needs a check
+
+- No listings.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Wisconsin Department of Corrections: Reentry Programs and Initiatives](https://doc.wi.gov/Pages/AboutDOC/ReentryUnit/ReentryUnitPrograms.aspx). Read about pre-release job labs, Windows to Work, Pathways Home and other reentry programs run with workforce boards.
-- Find a job center: [Job Center of Wisconsin: Workforce Services Directory](https://www.wisconsinjobcenter.org/directory/). Click your county to see the job services near you, or call the job center for help.
-- Get a state ID: [Wisconsin DMV: Obtaining an identification (ID) card](https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/id-card.aspx). Learn how to apply for a Wisconsin state ID card and which proofs of name, identity, and residency you need.
-- Clear or seal your record: [Wisconsin Department of Justice: Removal of Arrest Information](https://www.wisdoj.gov/Law%20Enforcement%20Services/Remove_Arrest_Information_7-jan-19.pdf). Learn when arrest information can be removed from the state criminal history record and how to request removal.
-- Free legal help: [Wisconsin Law Help](https://www.wislawhelp.org/). Use the Find Legal Help tool to match your situation with free legal aid organizations, including Legal Action of Wisconsin.
-- 211: local help: [211 Wisconsin](https://211wisconsin.communityos.org/). Dial 211 or text your ZIP code to 898211 for free local referrals.
+- Reentry help from the state: [Wisconsin Department of Corrections: Reentry Programs and Initiatives](https://doc.wi.gov/Pages/AboutDOC/ReentryUnit/ReentryUnitPrograms.aspx). Read about pre-release job labs, Windows to Work, Pathways Home and other reentry programs run with workforce boards. Reviewed 2026-12-19.
+- Find a job center: [Job Center of Wisconsin: Workforce Services Directory](https://www.wisconsinjobcenter.org/directory/). Click your county to see the job services near you, or call the job center for help. Reviewed 2026-12-19.
+- Get a state ID: [Wisconsin DMV: Obtaining an identification (ID) card](https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/id-card.aspx). Learn how to apply for a Wisconsin state ID card and which proofs of name, identity, and residency you need. Reviewed 2026-12-19.
+- Clear or seal your record: [Wisconsin Department of Justice: Removal of Arrest Information](https://www.wisdoj.gov/Law%20Enforcement%20Services/Remove_Arrest_Information_7-jan-19.pdf). Learn when arrest information can be removed from the state criminal history record and how to request removal. Reviewed 2026-12-19.
+- Free legal help: [Wisconsin Law Help](https://www.wislawhelp.org/). Use the Find Legal Help tool to match your situation with free legal aid organizations, including Legal Action of Wisconsin. Reviewed 2026-12-19.
+- 211: local help: [211 Wisconsin](https://211wisconsin.communityos.org/). Dial 211 or text your ZIP code to 898211 for free local referrals. Reviewed 2026-12-19.
 
 ## Do I check the box in Wisconsin?
 
 - Wisconsin's ban-the-box statute applies to state civil service hiring and does not cover private employers. Source: https://docs.legis.wisconsin.gov/statutes/statutes/230/II/16
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Wisconsin?
+### Where can I start my job search in Wisconsin?
 
-3 Wisconsin employers have said in public that they hire people with records: Just Bakery (JustDane), Milwaukee Bucks, The Community Warehouse (Partners In Hope). Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: Just Bakery (JustDane), Milwaukee Bucks, The Community Warehouse (Partners In Hope). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Wisconsin?
 
-Wisconsin's ban-the-box statute applies to state civil service hiring and does not cover private employers. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Wisconsin's ban-the-box statute applies to state civil service hiring and does not cover private employers. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -61,6 +66,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

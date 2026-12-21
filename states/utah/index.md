@@ -2,55 +2,59 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-4 Utah employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **The Other Side Thrift Boutique** (thrift store social enterprise; Murray, UT). Their words: "As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves." Proof: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/ . Last checked 2026-12-20.
-- **Advantage Services, Inc.** (nonprofit social enterprise (landscaping, custodial, moving); Salt Lake City, UT). Their words: "Over the years we have adapted into a Social Enterprise model to provide supportive and permanent employment to anyone with any disability or those who are disadvantaged (homeless, coming out of Jail or prison, living below the poverty level. etc.)." Proof: https://asofutah.com/wp-content/uploads/2023/02/2022-Final-Employment-Report.pdf . Last checked 2026-12-20.
-- **LiveSwitch** (real-time video software company; Salt Lake City, UT). Their words: "LiveSwitch believes in second chances." Proof: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/ . Last checked 2026-12-20.
-- **Rize Sweet Rollz** (cinnamon roll bakery; South Salt Lake, UT). Their words: "hires other former inmates who are also having a hard time finding work" Proof: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/ . Last checked 2026-12-20.
+- **The Other Side Thrift Boutique** (thrift store social enterprise, Murray, UT). News report: “As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves.” Source: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/ . Last recorded 2026-12-20.
+- **LiveSwitch** (real-time video software company, Salt Lake City, UT). News report: “LiveSwitch believes in second chances.” Source: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/ . Last recorded 2026-12-20.
+- **Rize Sweet Rollz** (cinnamon roll bakery, South Salt Lake, UT). News report: “hires other former inmates who are also having a hard time finding work” Source: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/ . Last recorded 2026-12-20.
+
+## Needs a check
+
+- **Advantage Services, Inc.** (nonprofit social enterprise (landscaping, custodial, moving), Salt Lake City, UT). Employer policy or program: “Over the years we have adapted into a Social Enterprise model to provide supportive and permanent employment to anyone with any disability or those who are disadvantaged (homeless, coming out of Jail or prison, living below the poverty level. etc.).” Source: https://asofutah.com/wp-content/uploads/2023/02/2022-Final-Employment-Report.pdf . Last recorded 2026-12-20.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Reentry and Rehabilitation | Utah Department of Corrections](https://corrections.utah.gov/inmate-services/reentry-and-rehabilitation/). Read how the Reentry & Rehabilitation Division plans for release, including help with Medicaid, vital documents and connections to workforce services.
-- Find a job center: [Office Search | Utah Department of Workforce Services](https://jobs.utah.gov/office-search/map). Find the Workforce Services employment center nearest you to get help with job search, resumes and training.
-- Get a state ID: [ID Card Services | Utah Driver License Division](https://dld.utah.gov/id-card-services/). Choose the Regular ID card option for U.S. citizens and read the first-time, renewal and replacement steps, which require an appointment at a Driver License office.
-- Clear or seal your record: [Expunging Adult Criminal Records | Utah Courts](https://www.utcourts.gov/en/self-help/case-categories/criminal-justice/expunge.html). Learn about automatic expungement and the petition process, including the Utah BCI certificate of eligibility required before filing a petition.
-- Free legal help: [Utah Legal Services](https://www.utahlegalservices.org/). Apply online or call 801-328-8891 for free civil legal help; the site lists criminal expungements among the services it may assist with.
-- 211: local help: [211 Utah | United Ways of Utah](https://211utah.org/). Dial 211 or 888-826-9790 to speak with a service navigator about food, housing, health care, financial help and other local services.
+- Reentry help from the state: [Reentry and Rehabilitation | Utah Department of Corrections](https://corrections.utah.gov/inmate-services/reentry-and-rehabilitation/). Read how the Reentry & Rehabilitation Division plans for release, including help with Medicaid, vital documents and connections to workforce services. Reviewed 2026-12-19.
+- Find a job center: [Office Search | Utah Department of Workforce Services](https://jobs.utah.gov/office-search/map). Find the Workforce Services employment center nearest you to get help with job search, resumes and training. Reviewed 2026-12-19.
+- Get a state ID: [ID Card Services | Utah Driver License Division](https://dld.utah.gov/id-card-services/). Choose the Regular ID card option for U.S. citizens and read the first-time, renewal and replacement steps, which require an appointment at a Driver License office. Reviewed 2026-12-19.
+- Clear or seal your record: [Expunging Adult Criminal Records | Utah Courts](https://www.utcourts.gov/en/self-help/case-categories/criminal-justice/expunge.html). Learn about automatic expungement and the petition process, including the Utah BCI certificate of eligibility required before filing a petition. Reviewed 2026-12-19.
+- Free legal help: [Utah Legal Services](https://www.utahlegalservices.org/). Apply online or call 801-328-8891 for free civil legal help; the site lists criminal expungements among the services it may assist with. Reviewed 2026-12-19.
+- 211: local help: [211 Utah | United Ways of Utah](https://211utah.org/). Dial 211 or 888-826-9790 to speak with a service navigator about food, housing, health care, financial help and other local services. Reviewed 2026-12-19.
 
 ## Do I check the box in Utah?
 
 - Utah's law covers state and local government jobs. These employers cannot ask about criminal convictions on the application or before the first interview, but can ask during or after it. Private employers can still ask on the application. Source: https://le.utah.gov/xcode/Title34/Chapter52/34-52-S201.html
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Utah?
+### Where can I start my job search in Utah?
 
-4 Utah employers have said in public that they hire people with records: The Other Side Thrift Boutique, Advantage Services, Inc., LiveSwitch, Rize Sweet Rollz. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: The Other Side Thrift Boutique, LiveSwitch, Rize Sweet Rollz. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Utah?
 
-Utah's law covers state and local government jobs. These employers cannot ask about criminal convictions on the application or before the first interview, but can ask during or after it. Private employers can still ask on the application. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Utah's law covers state and local government jobs. These employers cannot ask about criminal convictions on the application or before the first interview, but can ask during or after it. Private employers can still ask on the application. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -62,6 +66,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

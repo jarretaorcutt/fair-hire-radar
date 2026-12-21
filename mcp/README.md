@@ -36,3 +36,9 @@ There is also a `weekly_check` prompt. If your assistant can run scheduled tasks
 ## Data
 
 By default the server reads the live feed (`<site>/data/feed.json`, from `config.json`). Set `FHR_FEED` to another URL or a local file to use your own copy. If the live feed can't be reached, it uses `data/feed.json` next to it.
+
+## Evidence and pagination
+
+Automated search and weekly updates. No human has checked these listings. Ask the employer directly about openings and eligibility. Quotes are attributed to the named source.
+
+Use history_only=true on find_employers to request past evidence separately. The default excludes uncertain leads. Use include_needs_check=true to include them. Both find_employers and whats_new accept offset and limit. Follow the returned offset until there are no further results. A local fallback is marked with its feed date.

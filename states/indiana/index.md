@@ -2,56 +2,60 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-5 Indiana employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **Goodwill of Central and Southern Indiana (New Beginnings)** (nonprofit thrift stores and job training; Indianapolis, IN). Their words: "Goodwill of Central & Southern Indiana is a proud second-chance employer, offering a career path and family-sustaining incomes to people with past experiences with the criminal justice system." Proof: https://www.goodwillindy.org/wp-content/uploads/2024/04/2024-Goodwill-New-Beginnings-Reentry-Celebration.pdf . Last checked 2026-12-19.
-- **RecycleForce** (recycling and electronics refurbishing; Indianapolis, IN). Their words: "RecycleForce will hire any person after they get out, regardless of the charges on their record, according to chief operating officer Tiana Johnson." Proof: https://mirrorindy.org/second-chance-employment-guide-prison-jail-reentry-indianapolis-jobs-2026/ . Last checked 2026-12-20.
-- **Volumod** (employer; Indianapolis, IN). Their words: "Volumod believes in second chances! We hire out of incarceration or addiction recovery and invest in our re-entry program" Proof: https://www.volumod.com/impact . Last checked 2026-12-20.
-- **Willoughby Industries** (employer; Indianapolis, IN). Their words: "You have a long practice of hiring ex-offenders, which I find very interesting—especially because the retention rate is so great for you." Proof: https://willoughby-ind.com/knowledge-hub/news/willoughby-featured-on-wfyi-indianapolis/ . Last checked 2026-12-20.
-- **Crossroads Solar** (solar manufacturing; South Bend, IN). Their words: "We hire formerly incarcerated men and women, paying living wages with benefits and equipping them with valuable manufacturing skills." Proof: https://crossroads-solar.com/ . Last checked 2026-12-20.
+- **RecycleForce** (recycling and electronics refurbishing, Indianapolis, IN). News report: “RecycleForce will hire any person after they get out, regardless of the charges on their record, according to chief operating officer Tiana Johnson.” Source: https://mirrorindy.org/second-chance-employment-guide-prison-jail-reentry-indianapolis-jobs-2026/ . Last recorded 2026-12-20.
+- **Volumod** (employer, Indianapolis, IN). Employer page: “Volumod believes in second chances! We hire out of incarceration or addiction recovery and invest in our re-entry program” Source: https://www.volumod.com/impact . Last recorded 2026-12-20.
+- **Willoughby Industries** (employer, Indianapolis, IN). Employer page: “You have a long practice of hiring ex-offenders, which I find very interesting—especially because the retention rate is so great for you.” Source: https://willoughby-ind.com/knowledge-hub/news/willoughby-featured-on-wfyi-indianapolis/ . Last recorded 2026-12-20.
+- **Crossroads Solar** (solar manufacturing, South Bend, IN). Employer page: “We hire formerly incarcerated men and women, paying living wages with benefits and equipping them with valuable manufacturing skills.” Source: https://crossroads-solar.com/ . Last recorded 2026-12-20.
+
+## Needs a check
+
+- **Goodwill of Central and Southern Indiana (New Beginnings)** (nonprofit thrift stores and job training, Indianapolis, IN). Employer page: “Goodwill of Central & Southern Indiana is a proud second-chance employer, offering a career path and family-sustaining incomes to people with past experiences with the criminal justice system.” Source: https://www.goodwillindy.org/wp-content/uploads/2024/04/2024-Goodwill-New-Beginnings-Reentry-Celebration.pdf . Last recorded 2026-12-19.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Indiana Department of Correction: Previously Incarcerated Resources](https://www.in.gov/idoc/previously-incarcerated/?a=116259). Find state reentry resources for people who have been incarcerated, including the Hoosier Initiative for Re-Entry (HIRE) and a link to Indiana 211.
-- Find a job center: [WorkOne Locations (Indiana Department of Workforce Development)](https://www.in.gov/dwd/workone/). Find a WorkOne job center near you and contact an expert about job search, career advice, and training programs.
-- Get a state ID: [Indiana BMV: Identification Cards](https://www.in.gov/bmv/licenses-permits-ids/learners-permits-and-drivers-licenses-overview/identification-cards). Learn what documents you need to get a state photo ID card from a BMV branch.
-- Clear or seal your record: [Expungement-Criminal and Non-Conviction (Indiana Legal Help)](https://indianalegalhelp.org/legal-topic/expungement-criminal-and-non-conviction/). Read the court expungement (record sealing) forms and instructions, with a note that you should talk to an attorney before filing.
-- Free legal help: [Get Legal Help (Indiana Legal Help)](https://indianalegalhelp.org/get-help/). Enter your county or zip code to find free and low-cost legal aid organizations and clinics near you.
-- 211: local help: [Indiana 211 (FSSA)](https://www.in.gov/fssa/indiana-211/). Dial 2-1-1 or text your ZIP code to 898-211 to get free, confidential referrals to local services, 24 hours a day.
+- Reentry help from the state: [Indiana Department of Correction: Previously Incarcerated Resources](https://www.in.gov/idoc/previously-incarcerated/?a=116259). Find state reentry resources for people who have been incarcerated, including the Hoosier Initiative for Re-Entry (HIRE) and a link to Indiana 211. Reviewed 2026-12-19.
+- Find a job center: [WorkOne Locations (Indiana Department of Workforce Development)](https://www.in.gov/dwd/workone/). Find a WorkOne job center near you and contact an expert about job search, career advice, and training programs. Reviewed 2026-12-19.
+- Get a state ID: [Indiana BMV: Identification Cards](https://www.in.gov/bmv/licenses-permits-ids/learners-permits-and-drivers-licenses-overview/identification-cards). Learn what documents you need to get a state photo ID card from a BMV branch. Reviewed 2026-12-19.
+- Clear or seal your record: [Expungement-Criminal and Non-Conviction (Indiana Legal Help)](https://indianalegalhelp.org/legal-topic/expungement-criminal-and-non-conviction/). Read the court expungement (record sealing) forms and instructions, with a note that you should talk to an attorney before filing. Reviewed 2026-12-19.
+- Free legal help: [Get Legal Help (Indiana Legal Help)](https://indianalegalhelp.org/get-help/). Enter your county or zip code to find free and low-cost legal aid organizations and clinics near you. Reviewed 2026-12-19.
+- 211: local help: [Indiana 211 (FSSA)](https://www.in.gov/fssa/indiana-211/). Dial 2-1-1 or text your ZIP code to 898-211 to get free, confidential referrals to local services, 24 hours a day. Reviewed 2026-12-19.
 
 ## Do I check the box in Indiana?
 
 - Indiana Executive Order 17-15 removes questions about convictions and criminal history from job applications for Indiana Executive Branch state positions; it does not cover private employers. Source: https://iar.iga.in.gov/register/20170705-IR-GOV170308EOA
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Indiana?
+### Where can I start my job search in Indiana?
 
-5 Indiana employers have said in public that they hire people with records: Goodwill of Central and Southern Indiana (New Beginnings), RecycleForce, Volumod, Willoughby Industries, Crossroads Solar. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: RecycleForce, Volumod, Willoughby Industries, Crossroads Solar. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Indiana?
 
-Indiana Executive Order 17-15 removes questions about convictions and criminal history from job applications for Indiana Executive Branch state positions; it does not cover private employers. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Indiana Executive Order 17-15 removes questions about convictions and criminal history from job applications for Indiana Executive Branch state positions; it does not cover private employers. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -63,6 +67,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

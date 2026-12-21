@@ -2,60 +2,61 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-3 Montana employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **CM+E Construction LLC** (construction company; Billings, MT). Their words: "while they give their employees a second chance, the company still holds them accountable and hopes to help change their lives around." Proof: https://www.kulr8.com/community/local-construction-company-keeps-doors-open-for-incarcerated-workforce/article_3c8f8c9a-0786-11ec-b751-07759f0dd601.html . Last checked 2026-12-20.
-- **Flathead County** (county government; Kalispell, MT). Their words: "A criminal conviction does not automatically disqualify an applicant from employment." Proof: https://flatheadcounty.gov/department-directory/human-resources/apply . Last checked 2026-12-20.
-- **Missoula Interfaith Collaborative** (poverty relief and workforce nonprofit; Missoula, MT). Their words: "laser-focused on addressing poverty among those with barriers to employment - such as previous incarceration, experiencing homelessness, or physical limitations" Proof: https://www.missoulaworks.com/ . Last checked 2026-12-20.
+- **CM+E Construction LLC** (construction company, Billings, MT). News report: “while they give their employees a second chance, the company still holds them accountable and hopes to help change their lives around.” Source: https://www.kulr8.com/community/local-construction-company-keeps-doors-open-for-incarcerated-workforce/article_3c8f8c9a-0786-11ec-b751-07759f0dd601.html . Last recorded 2026-12-20.
+- **Flathead County** (county government, Kalispell, MT). Employer page: “A criminal conviction does not automatically disqualify an applicant from employment.” Source: https://flatheadcounty.gov/department-directory/human-resources/apply . Last recorded 2026-12-20.
+- **Missoula Interfaith Collaborative** (poverty relief and workforce nonprofit, Missoula, MT). Employer page: “laser-focused on addressing poverty among those with barriers to employment - such as previous incarceration, experiencing homelessness, or physical limitations” Source: https://www.missoulaworks.com/ . Last recorded 2026-12-20.
 
-## Needs a fresh check
+## Needs a check
 
-- **Billings RV** (Billings, MT). Earlier proof: https://www.billingsrv.com/careers
-- **Jonas Sprinklers & Fertilization** (Great Falls, MT). Earlier proof: https://jonassprinklers.com/join-our-team/
+- **Billings RV** (recreational vehicle dealership, Billings, MT). Employer page: “Conviction will not necessarily disqualify an applicant from employment.” Source: https://www.billingsrv.com/careers . Last recorded 2026-12-20.
+- **Jonas Sprinklers & Fertilization** (lawn sprinkler service company, Great Falls, MT). Employer page: “A criminal record or a conviction will not automatically bar employment” Source: https://jonassprinklers.com/join-our-team/ . Last recorded 2026-12-20.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Transitional Assistance and Rental Voucher Information | Montana Department of Corrections](https://cor.mt.gov/ProgramsandServices/TransitionalAssistanceandRentalVoucherInformation). Read about rental vouchers and transitional assistance funds for people released on parole, and how to ask your case manager before you leave prison.
-- Find a job center: [Job Service Montana | MontanaWorks](https://montanaworks.gov/job-service-montana/). Find a Job Service Montana office near you for free help with resumes, job searches and interview practice, and request an appointment through the Job Seeker Portal.
-- Get a state ID: [Identification Card | Montana Motor Vehicle Division](https://mvdmt.gov/id-card/). Learn how to schedule an in-person visit at an MVD exam station for a Montana ID card, including the documents and fee.
-- Clear or seal your record: [Conviction Expungement Process | Montana Department of Justice](https://dojmt.gov/dci-home/conviction-expungement-process/). Read the state's steps for expunging qualifying misdemeanor convictions through district court and the DOJ CRISS process.
-- Free legal help: [Montana Law Help | Montana Legal Services Association](https://www.montanalawhelp.org/). Browse free DIY legal information and forms, and apply for free civil legal help from MLSA; MLSA does not handle criminal cases.
-- 211: local help: [Montana 211](https://montana211.org/). Search for local services by keyword or call 2-1-1 to speak with a resource specialist about food, housing, utilities and other needs.
+- Reentry help from the state: [Transitional Assistance and Rental Voucher Information | Montana Department of Corrections](https://cor.mt.gov/ProgramsandServices/TransitionalAssistanceandRentalVoucherInformation). Read about rental vouchers and transitional assistance funds for people released on parole, and how to ask your case manager before you leave prison. Reviewed 2026-12-19.
+- Find a job center: [Job Service Montana | MontanaWorks](https://montanaworks.gov/job-service-montana/). Find a Job Service Montana office near you for free help with resumes, job searches and interview practice, and request an appointment through the Job Seeker Portal. Reviewed 2026-12-19.
+- Get a state ID: [Identification Card | Montana Motor Vehicle Division](https://mvdmt.gov/id-card/). Learn how to schedule an in-person visit at an MVD exam station for a Montana ID card, including the documents and fee. Reviewed 2026-12-19.
+- Clear or seal your record: [Conviction Expungement Process | Montana Department of Justice](https://dojmt.gov/dci-home/conviction-expungement-process/). Read the state's steps for expunging qualifying misdemeanor convictions through district court and the DOJ CRISS process. Reviewed 2026-12-19.
+- Free legal help: [Montana Law Help | Montana Legal Services Association](https://www.montanalawhelp.org/). Browse free DIY legal information and forms, and apply for free civil legal help from MLSA; MLSA does not handle criminal cases. Reviewed 2026-12-19.
+- 211: local help: [Montana 211](https://montana211.org/). Search for local services by keyword or call 2-1-1 to speak with a resource specialist about food, housing, utilities and other needs. Reviewed 2026-12-19.
 
 ## Do I check the box in Montana?
 
 - Montana has no statewide law that limits when employers can ask about a record.
 - Some cities and counties have their own rules. Free legal aid in Montana can tell you which apply to you.
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Montana?
+### Where can I start my job search in Montana?
 
-3 Montana employers have said in public that they hire people with records: CM+E Construction LLC, Flathead County, Missoula Interfaith Collaborative. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: CM+E Construction LLC, Flathead County, Missoula Interfaith Collaborative. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Montana?
 
-Montana has no statewide law that limits when employers can ask about a record. Some cities and counties have their own rules. Free legal aid in Montana can tell you which apply to you. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Montana has no statewide law that limits when employers can ask about a record. Some cities and counties have their own rules. Free legal aid in Montana can tell you which apply to you. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -67,6 +68,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

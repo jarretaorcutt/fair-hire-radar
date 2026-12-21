@@ -69,7 +69,7 @@
     <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 20px;"><h2 id="audit-h" class="h2">Is it a screen, or a barrier?</h2><span class="fw">Framework T07.20 screen versus barrier test · T07.12 the credit report</span></div>
     <p class="muted" style="margin: 0; max-width: 42em;">A fair screen passes three tests. Tick what is true for each step you use. Anything that misses one is likely keeping out people who could do the job.</p>
     <div class="card" style="padding: 8px 28px 20px; overflow-x: auto;">
-      <table class="ledger" id="audit-t">
+      <table class="ledger" id="screening-steps">
         <thead><tr><th scope="col">Hiring step</th><th scope="col">Clear to an outsider</th><th scope="col">Tied to this job</th><th scope="col">Same for everyone</th><th scope="col">Result</th></tr></thead>
         <tbody>
             <tr>
@@ -116,7 +116,7 @@
       <div class="card card-top"><h3 class="h3">A free bond for the first six months</h3><p style="margin: 0; font-size: 16px;">The U.S. Department of Labor's Federal Bonding Program covers theft and fraud with a free $5,000 bond for six months when you hire someone with a record. You need a job offer and a start date first. The federal tax credit for these hires lapsed for people hired after 2025.</p></div>
       <div class="card card-top" style="background: #fffbe6;"><h3 class="h3">Your state: Nevada</h3><p style="margin: 0; font-size: 16px;">Public employers wait until the final interview or a conditional offer before looking at records (AB 384, 2017). Private employers have no such rule. Nevada limits credit checks in hiring (NRS 613.570), except for jobs that handle money or sensitive information. <a href="policy.html">Pick another state</a></p></div>
     </div>
-    <p class="muted" style="margin: 0; font-size: 15px;">General information, not legal advice. Rules change; each item shows the date we checked it.</p>
+    <p class="muted" style="margin: 0; font-size: 15px;">General information, not legal advice. Rules change. Check with the appropriate agency.</p>
   </section>
 
   <section aria-labelledby="ev-h" style="display: flex; flex-direction: column; gap: 22px;">
@@ -136,17 +136,14 @@
   <section id="confirm" aria-labelledby="confirm-h" style="display: flex; flex-wrap: wrap; gap: 40px;">
     <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 14px;">
       <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 20px;"><h2 id="confirm-h" class="h2">How you get listed</h2><span class="fw">Tenet: proof beats promise · T10.21 lists go stale</span></div>
-      <p style="margin: 0;">We list an employer only when it has said in public that it hires people with records. Your own words, a link, and the date we read it.</p>
-      <p style="margin: 0;">We check again every 90 days. If the words come down, so does the listing.</p>
-      <p class="muted" style="margin: 0; font-size: 16px;">Confirm directly and your listing shows a solid mark: confirmed by the employer.</p>
+      <p style="margin: 0;">Post your fair-chance policy on your careers page. Our automated search checks public sources weekly. No human has checked these leads.</p>
+      <p style="margin: 0;">When a posting disappears, earlier evidence stays in a separate section. An old posting does not establish current policy.</p>
     </div>
-    <form class="card" style="flex: 1 1 460px; gap: 18px; padding: 32px;">
-      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: #2b2b2b;">Company name<input class="field"></label>
-      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: #2b2b2b;">Link to the page where you say it<input class="field" placeholder="https://"></label>
-      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: #2b2b2b;">Your role at the company<input class="field"></label>
-      <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px;"><input type="checkbox" style="width: 20px; height: 20px; margin-top: 4px; accent-color: #0b6b6b;"> We'll take the six-month pledge (below)</label>
-      <button class="btn" type="button" style="align-self: flex-start;">Send for checking</button>
-    </form>
+    <div class="card" style="flex: 1 1 360px;">
+      <h3 class="h3">Suggest a source</h3>
+      <p>GitHub reports are public. Only share a business name, location and public link. Leave out personal details and anyone’s record.</p>
+      <a class="btn" href="https://github.com/jarretaorcutt/fair-hire-radar/issues/new?title=Public%20employer%20source">Open a public GitHub report</a>
+    </div>
   </section>
 
   <section aria-labelledby="more-h" style="display: flex; flex-direction: column; gap: 22px;">
@@ -161,12 +158,12 @@
 
 <footer>
   <div class="heri" aria-hidden="true"></div>
-  <div class="tatami"><p class="wrap" style="margin: 0; padding-top: 36px; padding-bottom: 40px; font-size: 15px;">Fair Hire Radar. Listing is free. We never list an employer on someone else's say-so.</p></div>
+  <div class="tatami"><p class="wrap" style="margin: 0; padding-top: 36px; padding-bottom: 40px; font-size: 15px;">Fair Hire Radar. Listing is free. Automated listings may include third-party reports.</p></div>
 </footer>
 </div>
 <script>
 (function () {
-  var t = document.getElementById("audit-t"), sum = document.getElementById("audit-sum");
+  var t = document.getElementById("screening-steps"), sum = document.getElementById("audit-sum");
   if (!t) return;
   function run() {
     var rows = t.tBodies[0].rows, bad = 0;
@@ -186,8 +183,8 @@
 <footer class="site-foot">
   <div class="in">
     <p class="by-line">Built by <a href="https://jarretaorcutt.github.io/" rel="author">Jarret Orcutt</a>. He speaks to sentencing commissions, workforce boards and universities about fair chance hiring. <a href="https://jarretaorcutt.github.io/talks/">Invite him to speak to your organization</a> · <a href="https://www.linkedin.com/in/jarret-orcutt/">LinkedIn</a></p>
-    <p>Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.</p>
-    <p class="links">See something wrong, or know an employer we missed? <a href="https://github.com/jarretaorcutt/fair-hire-radar/issues/new?title=Problem%3A%20the%20employers%20page&amp;body=">Report a problem</a>. Updated every week. <a href="how.html">How we check</a> · <a href="https://github.com/jarretaorcutt/fair-hire-radar">The code (free, MIT)</a>. Data: <a href="data/feed.json">feed.json</a> · <a href="data/employers.csv">employers.csv</a> · <a href="llms.txt">llms.txt</a> · <a href="feed.xml">new listings (Atom)</a></p>
+    <p>Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.</p>
+    <p class="links">See something wrong, or know an employer we missed? <a href="https://github.com/jarretaorcutt/fair-hire-radar/issues/new?title=Problem%3A%20the%20employers%20page&amp;body=Public%20GitHub%20report.%20Share%20only%20the%20business%20name%20and%20public%20link.%20Leave%20out%20personal%20and%20case%20details.%0A">Report publicly on GitHub</a> · Omit personal details. Updated every week. <a href="how.html">How we check</a> · <a href="https://github.com/jarretaorcutt/fair-hire-radar">The code (free, MIT)</a>. Data: <a href="data/feed.json">feed.json</a> · <a href="data/employers.csv">employers.csv</a> · <a href="llms.txt">llms.txt</a> · <a href="feed.xml">new listings (Atom)</a></p>
   </div>
 </footer>
 <!-- /fhr:foot -->

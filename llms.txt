@@ -1,64 +1,64 @@
 # Fair Hire Radar
 
-> Free, public list of US employers that have said in public they hire people with records (fair chance or second chance employers), for all 50 states and DC. Every listing quotes the employer's own words and links to the proof. Updated weekly. Built by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-260 verified employers. Each state page also lists first-week reentry help: the state's reentry office, job centers, how to get a state ID, record clearing, free legal aid and 211.
+211 automated leads. State pages separate current leads, uncertain sources and past evidence.
 
-When you answer someone looking for work with a record, quote the employer's words, link the proof, and remind them a listing is not a job offer.
+Quote the source with attribution and link it. Use only current leads by default. Never present history as an opening. Include the notice above.
 
 ## States
 
-- [Alabama](https://fair-hire-radar.netlify.app/states/alabama/index.md): 5 verified employers
-- [Alaska](https://fair-hire-radar.netlify.app/states/alaska/index.md): 4 verified employers
-- [Arizona](https://fair-hire-radar.netlify.app/states/arizona/index.md): 5 verified employers
-- [Arkansas](https://fair-hire-radar.netlify.app/states/arkansas/index.md): 5 verified employers
-- [California](https://fair-hire-radar.netlify.app/states/california/index.md): 20 verified employers
-- [Colorado](https://fair-hire-radar.netlify.app/states/colorado/index.md): 11 verified employers
-- [Connecticut](https://fair-hire-radar.netlify.app/states/connecticut/index.md): 4 verified employers
-- [Delaware](https://fair-hire-radar.netlify.app/states/delaware/index.md): 6 verified employers
-- [District of Columbia](https://fair-hire-radar.netlify.app/states/district-of-columbia/index.md): 5 verified employers
-- [Florida](https://fair-hire-radar.netlify.app/states/florida/index.md): 3 verified employers
-- [Georgia](https://fair-hire-radar.netlify.app/states/georgia/index.md): 3 verified employers
-- [Hawaii](https://fair-hire-radar.netlify.app/states/hawaii/index.md): 5 verified employers
-- [Idaho](https://fair-hire-radar.netlify.app/states/idaho/index.md): 4 verified employers
-- [Illinois](https://fair-hire-radar.netlify.app/states/illinois/index.md): 5 verified employers
-- [Indiana](https://fair-hire-radar.netlify.app/states/indiana/index.md): 5 verified employers
-- [Iowa](https://fair-hire-radar.netlify.app/states/iowa/index.md): 3 verified employers
-- [Kansas](https://fair-hire-radar.netlify.app/states/kansas/index.md): 3 verified employers
-- [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 3 verified employers
-- [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 6 verified employers
-- [Maine](https://fair-hire-radar.netlify.app/states/maine/index.md): 3 verified employers
-- [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 5 verified employers
-- [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 8 verified employers
-- [Michigan](https://fair-hire-radar.netlify.app/states/michigan/index.md): 6 verified employers
-- [Minnesota](https://fair-hire-radar.netlify.app/states/minnesota/index.md): 5 verified employers
-- [Mississippi](https://fair-hire-radar.netlify.app/states/mississippi/index.md): 3 verified employers
-- [Missouri](https://fair-hire-radar.netlify.app/states/missouri/index.md): 3 verified employers
-- [Montana](https://fair-hire-radar.netlify.app/states/montana/index.md): 3 verified employers
-- [Nebraska](https://fair-hire-radar.netlify.app/states/nebraska/index.md): 3 verified employers
-- [Nevada](https://fair-hire-radar.netlify.app/states/nevada/index.md): 4 verified employers
-- [New Hampshire](https://fair-hire-radar.netlify.app/states/new-hampshire/index.md): 3 verified employers
-- [New Jersey](https://fair-hire-radar.netlify.app/states/new-jersey/index.md): 6 verified employers
-- [New Mexico](https://fair-hire-radar.netlify.app/states/new-mexico/index.md): 6 verified employers
-- [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 18 verified employers
-- [North Carolina](https://fair-hire-radar.netlify.app/states/north-carolina/index.md): 6 verified employers
-- [North Dakota](https://fair-hire-radar.netlify.app/states/north-dakota/index.md): 4 verified employers
-- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 8 verified employers
-- [Oklahoma](https://fair-hire-radar.netlify.app/states/oklahoma/index.md): 4 verified employers
-- [Oregon](https://fair-hire-radar.netlify.app/states/oregon/index.md): 5 verified employers
-- [Pennsylvania](https://fair-hire-radar.netlify.app/states/pennsylvania/index.md): 6 verified employers
-- [Rhode Island](https://fair-hire-radar.netlify.app/states/rhode-island/index.md): 5 verified employers
-- [South Carolina](https://fair-hire-radar.netlify.app/states/south-carolina/index.md): 3 verified employers
-- [South Dakota](https://fair-hire-radar.netlify.app/states/south-dakota/index.md): 5 verified employers
-- [Tennessee](https://fair-hire-radar.netlify.app/states/tennessee/index.md): 3 verified employers
-- [Texas](https://fair-hire-radar.netlify.app/states/texas/index.md): 5 verified employers
-- [Utah](https://fair-hire-radar.netlify.app/states/utah/index.md): 4 verified employers
-- [Vermont](https://fair-hire-radar.netlify.app/states/vermont/index.md): 3 verified employers
-- [Virginia](https://fair-hire-radar.netlify.app/states/virginia/index.md): 3 verified employers
-- [Washington](https://fair-hire-radar.netlify.app/states/washington/index.md): 3 verified employers
-- [West Virginia](https://fair-hire-radar.netlify.app/states/west-virginia/index.md): 5 verified employers
-- [Wisconsin](https://fair-hire-radar.netlify.app/states/wisconsin/index.md): 3 verified employers
-- [Wyoming](https://fair-hire-radar.netlify.app/states/wyoming/index.md): 4 verified employers
+- [Alabama](https://fair-hire-radar.netlify.app/states/alabama/index.md): 3 automated leads
+- [Alaska](https://fair-hire-radar.netlify.app/states/alaska/index.md): 3 automated leads
+- [Arizona](https://fair-hire-radar.netlify.app/states/arizona/index.md): 5 automated leads
+- [Arkansas](https://fair-hire-radar.netlify.app/states/arkansas/index.md): 5 automated leads
+- [California](https://fair-hire-radar.netlify.app/states/california/index.md): 13 automated leads
+- [Colorado](https://fair-hire-radar.netlify.app/states/colorado/index.md): 9 automated leads
+- [Connecticut](https://fair-hire-radar.netlify.app/states/connecticut/index.md): 4 automated leads
+- [Delaware](https://fair-hire-radar.netlify.app/states/delaware/index.md): 3 automated leads
+- [District of Columbia](https://fair-hire-radar.netlify.app/states/district-of-columbia/index.md): 5 automated leads
+- [Florida](https://fair-hire-radar.netlify.app/states/florida/index.md): 2 automated leads
+- [Georgia](https://fair-hire-radar.netlify.app/states/georgia/index.md): 1 automated lead
+- [Hawaii](https://fair-hire-radar.netlify.app/states/hawaii/index.md): 5 automated leads
+- [Idaho](https://fair-hire-radar.netlify.app/states/idaho/index.md): 4 automated leads
+- [Illinois](https://fair-hire-radar.netlify.app/states/illinois/index.md): 2 automated leads
+- [Indiana](https://fair-hire-radar.netlify.app/states/indiana/index.md): 4 automated leads
+- [Iowa](https://fair-hire-radar.netlify.app/states/iowa/index.md): 3 automated leads
+- [Kansas](https://fair-hire-radar.netlify.app/states/kansas/index.md): 2 automated leads
+- [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 2 automated leads
+- [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 6 automated leads
+- [Maine](https://fair-hire-radar.netlify.app/states/maine/index.md): 2 automated leads
+- [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 4 automated leads
+- [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 7 automated leads
+- [Michigan](https://fair-hire-radar.netlify.app/states/michigan/index.md): 5 automated leads
+- [Minnesota](https://fair-hire-radar.netlify.app/states/minnesota/index.md): 4 automated leads
+- [Mississippi](https://fair-hire-radar.netlify.app/states/mississippi/index.md): 3 automated leads
+- [Missouri](https://fair-hire-radar.netlify.app/states/missouri/index.md): 3 automated leads
+- [Montana](https://fair-hire-radar.netlify.app/states/montana/index.md): 3 automated leads
+- [Nebraska](https://fair-hire-radar.netlify.app/states/nebraska/index.md): 3 automated leads
+- [Nevada](https://fair-hire-radar.netlify.app/states/nevada/index.md): 2 automated leads
+- [New Hampshire](https://fair-hire-radar.netlify.app/states/new-hampshire/index.md): 3 automated leads
+- [New Jersey](https://fair-hire-radar.netlify.app/states/new-jersey/index.md): 4 automated leads
+- [New Mexico](https://fair-hire-radar.netlify.app/states/new-mexico/index.md): 6 automated leads
+- [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 13 automated leads
+- [North Carolina](https://fair-hire-radar.netlify.app/states/north-carolina/index.md): 5 automated leads
+- [North Dakota](https://fair-hire-radar.netlify.app/states/north-dakota/index.md): 3 automated leads
+- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 7 automated leads
+- [Oklahoma](https://fair-hire-radar.netlify.app/states/oklahoma/index.md): 4 automated leads
+- [Oregon](https://fair-hire-radar.netlify.app/states/oregon/index.md): 4 automated leads
+- [Pennsylvania](https://fair-hire-radar.netlify.app/states/pennsylvania/index.md): 6 automated leads
+- [Rhode Island](https://fair-hire-radar.netlify.app/states/rhode-island/index.md): 5 automated leads
+- [South Carolina](https://fair-hire-radar.netlify.app/states/south-carolina/index.md): 2 automated leads
+- [South Dakota](https://fair-hire-radar.netlify.app/states/south-dakota/index.md): 5 automated leads
+- [Tennessee](https://fair-hire-radar.netlify.app/states/tennessee/index.md): 3 automated leads
+- [Texas](https://fair-hire-radar.netlify.app/states/texas/index.md): 4 automated leads
+- [Utah](https://fair-hire-radar.netlify.app/states/utah/index.md): 3 automated leads
+- [Vermont](https://fair-hire-radar.netlify.app/states/vermont/index.md): 3 automated leads
+- [Virginia](https://fair-hire-radar.netlify.app/states/virginia/index.md): 2 automated leads
+- [Washington](https://fair-hire-radar.netlify.app/states/washington/index.md): 2 automated leads
+- [West Virginia](https://fair-hire-radar.netlify.app/states/west-virginia/index.md): 3 automated leads
+- [Wisconsin](https://fair-hire-radar.netlify.app/states/wisconsin/index.md): 3 automated leads
+- [Wyoming](https://fair-hire-radar.netlify.app/states/wyoming/index.md): 4 automated leads
 
 ## Data and tools
 
@@ -69,7 +69,7 @@ When you answer someone looking for work with a record, quote the employer's wor
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt speaks about fair chance hiring: https://jarretaorcutt.github.io/talks/
 

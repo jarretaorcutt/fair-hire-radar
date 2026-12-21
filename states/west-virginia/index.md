@@ -2,61 +2,62 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-5 West Virginia employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **First Choice Services** (behavioral health nonprofit; Charleston, WV). Their words: "First Choice Services is proud that of its roughly 200 employees—about 30%—are second-chance employees." Proof: https://www.wboy.com/news/west-virginia/how-first-choice-services-is-giving-a-second-chance-to-people-with-a-criminal-record/ . Last checked 2026-12-20.
-- **Coalfield Development** (workforce development nonprofit; Huntington, WV). Their words: "Workforce programs are intentionally inclusive, with outreach that engages a broad range of applicants, including those facing employment barriers due to a criminal record." Proof: https://www.jff.org/idea/work-based-learning-framework/exemplars/ . Last checked 2026-12-20.
-- **Facing Hunger Foodbank** (food bank; Huntington, WV). Their words: "Facing Hunger Foodbank is one of the businesses in the area that will hire those with existing felonies on their records" Proof: https://www.wvgazettemail.com/news/facing-hunger-foodbank-expansion-project-will-be-another-opportunity-to-hire-second-chance-workforce/article_27b34ddc-6174-534e-bcb3-a0edb5e86516.html . Last checked 2026-12-20.
-- **Huntington Steel** (steel fabrication company; Huntington, WV). Their words: "As a second-chance employer, we believe in helping people rebuild and succeed" Proof: https://www.huntingtonsteel.com/careers/ . Last checked 2026-12-20.
-- **Cornerstone Building Brands (via WDRI second-chance hiring pathway)** (building products manufacturer; Martinsburg, WV). Their words: "WDRI is proud to partner with Cornerstone Building Brands in Martinsburg, West Virginia" Proof: https://wdri.org/forms . Last checked 2026-12-20.
+- **Coalfield Development** (workforce development nonprofit, Huntington, WV). Third-party report: “Workforce programs are intentionally inclusive, with outreach that engages a broad range of applicants, including those facing employment barriers due to a criminal record.” Source: https://www.jff.org/idea/work-based-learning-framework/exemplars/ . Last recorded 2026-12-20.
+- **Facing Hunger Foodbank** (food bank, Huntington, WV). News report: “Facing Hunger Foodbank is one of the businesses in the area that will hire those with existing felonies on their records” Source: https://www.wvgazettemail.com/news/facing-hunger-foodbank-expansion-project-will-be-another-opportunity-to-hire-second-chance-workforce/article_27b34ddc-6174-534e-bcb3-a0edb5e86516.html . Last recorded 2026-12-20.
+- **Cornerstone Building Brands (via WDRI second-chance hiring pathway)** (building products manufacturer, Martinsburg, WV). Employer policy or program: “WDRI is proud to partner with Cornerstone Building Brands in Martinsburg, West Virginia” Source: https://wdri.org/forms . Last recorded 2026-12-20.
 
-## Needs a fresh check
+## Needs a check
 
-- **Solar Holler** (Huntington, WV). Earlier proof: https://www.solarholler.com/wp-content/uploads/2024/04/Act-Now-Training-Agreement-12623.docx.pdf
+- **First Choice Services** (behavioral health nonprofit, Charleston, WV). News report: “First Choice Services is proud that of its roughly 200 employees—about 30%—are second-chance employees.” Source: https://www.wboy.com/news/west-virginia/how-first-choice-services-is-giving-a-second-chance-to-people-with-a-criminal-record/ . Last recorded 2026-12-20.
+- **Huntington Steel** (steel fabrication company, Huntington, WV). Employer page: “As a second-chance employer, we believe in helping people rebuild and succeed” Source: https://www.huntingtonsteel.com/careers/ . Last recorded 2026-12-20.
+- **Solar Holler** (solar installation, Huntington, WV). Employer page: “Coalfield Development designs pre-apprenticeships and apprenticeships for people facing barriers to employment (including Substance Use Disorder, long-term unemployment, and justice-system involvement).” Source: https://www.solarholler.com/wp-content/uploads/2024/04/Act-Now-Training-Agreement-12623.docx.pdf . Last recorded 2026-12-19.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Offender Services - WV Division of Corrections and Rehabilitation](https://dcr.wv.gov/services/offenderservices/Pages/default.aspx). Find the Reentry Planner and the Jails Reentry Handbook for planning release.
-- Find a job center: [Job Seekers: Specialized Services - WorkForce West Virginia](https://workforcewv.org/job-seeker/specialized-services/). Find WorkForce West Virginia job-seeker programs, including federal bonding and the Work Opportunity Tax Credit information.
-- Get a state ID: [Driver's Licenses and ID Cards - WV Division of Motor Vehicles](https://dmv.wv.gov/driver-services/drivers/drivers-licenses-and-id-cards). See the two ID card types and the proof documents needed to get a West Virginia ID card.
-- Clear or seal your record: [SCA-C900 - Instructions for Expungement of Records Petition - WV Judiciary](https://www.courtswv.gov/node/595). Read the official instructions for filing an expungement petition in West Virginia.
-- Free legal help: [Legal Aid WV](https://legalaidwv.org/). Apply for free civil legal help, including expungement and driver's license issues, by phone or online.
-- 211: local help: [West Virginia 211](https://wv211.org/). Dial 2-1-1 or text your zip code to 898-211 to reach a community resource specialist.
+- Reentry help from the state: [Offender Services - WV Division of Corrections and Rehabilitation](https://dcr.wv.gov/services/offenderservices/Pages/default.aspx). Find the Reentry Planner and the Jails Reentry Handbook for planning release. Reviewed 2026-12-19.
+- Find a job center: [Job Seekers: Specialized Services - WorkForce West Virginia](https://workforcewv.org/job-seeker/specialized-services/). Find WorkForce West Virginia job-seeker programs, including federal bonding and the Work Opportunity Tax Credit information. Reviewed 2026-12-19.
+- Get a state ID: [Driver's Licenses and ID Cards - WV Division of Motor Vehicles](https://dmv.wv.gov/driver-services/drivers/drivers-licenses-and-id-cards). See the two ID card types and the proof documents needed to get a West Virginia ID card. Reviewed 2026-12-19.
+- Clear or seal your record: [SCA-C900 - Instructions for Expungement of Records Petition - WV Judiciary](https://www.courtswv.gov/node/595). Read the official instructions for filing an expungement petition in West Virginia. Reviewed 2026-12-19.
+- Free legal help: [Legal Aid WV](https://legalaidwv.org/). Apply for free civil legal help, including expungement and driver's license issues, by phone or online. Reviewed 2026-12-19.
+- 211: local help: [West Virginia 211](https://wv211.org/). Dial 2-1-1 or text your zip code to 898-211 to reach a community resource specialist. Reviewed 2026-12-19.
 
 ## Do I check the box in West Virginia?
 
 - West Virginia has no statewide law that limits when employers can ask about a record.
 - Some cities and counties have their own rules. Free legal aid in West Virginia can tell you which apply to you.
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in West Virginia?
+### Where can I start my job search in West Virginia?
 
-5 West Virginia employers have said in public that they hire people with records: First Choice Services, Coalfield Development, Facing Hunger Foodbank, Huntington Steel, Cornerstone Building Brands (via WDRI second-chance hiring pathway). Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: Coalfield Development, Facing Hunger Foodbank, Cornerstone Building Brands (via WDRI second-chance hiring pathway). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in West Virginia?
 
-West Virginia has no statewide law that limits when employers can ask about a record. Some cities and counties have their own rules. Free legal aid in West Virginia can tell you which apply to you. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+West Virginia has no statewide law that limits when employers can ask about a record. Some cities and counties have their own rules. Free legal aid in West Virginia can tell you which apply to you. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -68,6 +69,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

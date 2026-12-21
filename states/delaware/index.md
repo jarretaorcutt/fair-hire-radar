@@ -2,57 +2,61 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-6 Delaware employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **The Way Home (WORCS Career Pathways)** (residential reentry program; Georgetown, DE). Their words: "The WORCS Program is a person-centered program that assists returning citizens to discover a career-pathway." Proof: https://www.twhprogram.org/residential-care . Last checked 2026-12-20.
-- **Eastern Industrial Services** (industrial services company; New Castle, DE). Their words: "ReEntry Delaware also works to identify employers willing to hire people with criminal records. One of those companies is New Castle-based Eastern Industrial Services, which says the approach has led to success." Proof: https://www.nbcphiladelphia.com/news/local/delaware-job-fair-helps-former-offenders-find-work-and-a-fresh-start/4443328/ . Last checked 2026-12-20.
-- **M. Davis & Sons** (electrical and mechanical contractor; Newark, DE). Their words: "M. Davis & Sons has provided career opportunities for four graduates who were formerly incarcerated, helping them rebuild their lives and create a sustainable future." Proof: https://www.mdavisinc.com/second-chances-workforce-development/ . Last checked 2026-12-20.
-- **Delaware Center for Horticulture (Branches to Chances)** (horticulture workforce nonprofit; Wilmington, DE). Their words: "for unemployed, underemployed, those in recovery and/or previously incarcerated individuals" Proof: https://thedch.org/workforce-development/ . Last checked 2026-12-19.
-- **Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay)** (nonprofit retail and workforce agency; Wilmington, DE). Their words: "This is a 6-8 program that offers full-time employment, as well as job readiness training to justice-involved individuals." Proof: https://www.goodwillde.org/work-a-day-earn-a-pay/ . Last checked 2026-12-20.
-- **The Trash Porters LLC** (junk removal and waste hauling company; Wilmington, DE). Their words: "People with a criminal record are encouraged to apply" Proof: https://www.indeed.com/viewjob?jk=16bca4fbb0799fe3 . Last checked 2026-12-20.
+- **The Way Home (WORCS Career Pathways)** (residential reentry program, Georgetown, DE). Employer policy or program: “The WORCS Program is a person-centered program that assists returning citizens to discover a career-pathway.” Source: https://www.twhprogram.org/residential-care . Last recorded 2026-12-20.
+- **M. Davis & Sons** (electrical and mechanical contractor, Newark, DE). Employer page: “M. Davis & Sons has provided career opportunities for four graduates who were formerly incarcerated, helping them rebuild their lives and create a sustainable future.” Source: https://www.mdavisinc.com/second-chances-workforce-development/ . Last recorded 2026-12-20.
+- **Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay)** (nonprofit retail and workforce agency, Wilmington, DE). Employer page: “This is a 6-8 program that offers full-time employment, as well as job readiness training to justice-involved individuals.” Source: https://www.goodwillde.org/work-a-day-earn-a-pay/ . Last recorded 2026-12-20.
+
+## Needs a check
+
+- **Eastern Industrial Services** (industrial services company, New Castle, DE). News report: “ReEntry Delaware also works to identify employers willing to hire people with criminal records. One of those companies is New Castle-based Eastern Industrial Services, which says the approach has led to success.” Source: https://www.nbcphiladelphia.com/news/local/delaware-job-fair-helps-former-offenders-find-work-and-a-fresh-start/4443328/ . Last recorded 2026-12-20.
+- **Delaware Center for Horticulture (Branches to Chances)** (horticulture workforce nonprofit, Wilmington, DE). Employer page: “for unemployed, underemployed, those in recovery and/or previously incarcerated individuals” Source: https://thedch.org/workforce-development/ . Last recorded 2026-12-19.
+- **The Trash Porters LLC** (junk removal and waste hauling company, Wilmington, DE). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.indeed.com/viewjob?jk=16bca4fbb0799fe3 . Last recorded 2026-12-20.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [DCRC - Delaware Correctional Reentry Commision](https://doc.delaware.gov/reentry/). Read about Delaware's state reentry services for people leaving prison, including housing, job training, and discharge planning, and find the reentry contact email.
-- Find a job center: [Job Seeker Services - Delaware Department of Labor](https://labor.delaware.gov/divisions/employment-training/job-seeker-services/). Find American Job Center help with job search, interview practice, and resume support, and create a free Delaware JobLink job seeker account.
-- Get a state ID: [Drivers License/Identification Cards - Division of Motor Vehicles](https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_idcard). See the documents you need to bring to a Delaware DMV office to get a state ID card and find DMV office phone numbers.
-- Clear or seal your record: [How to Apply for an Expungement - Board of Pardons - State of Delaware](https://pardons.delaware.gov/how-apply-expungement/). Learn that you must first contact the State Bureau of Identification to check whether you are eligible for an expungement, and that ineligible people are directed to apply for a pardon.
-- Free legal help: [Delaware Legal Help Link](https://delegalhelplink.org/). Answer a few questions to get referrals to free nonprofit civil legal aid providers in Delaware (this site does not handle criminal or traffic matters).
-- 211: local help: [Free, Confidential Hotline | Delaware 211](https://delaware211.org/). Dial 211, text your ZIP code to 898-211, or chat to get free local referrals for food, housing, jobs, and other needs.
+- Reentry help from the state: [DCRC - Delaware Correctional Reentry Commision](https://doc.delaware.gov/reentry/). Read about Delaware's state reentry services for people leaving prison, including housing, job training, and discharge planning, and find the reentry contact email. Reviewed 2026-12-19.
+- Find a job center: [Job Seeker Services - Delaware Department of Labor](https://labor.delaware.gov/divisions/employment-training/job-seeker-services/). Find American Job Center help with job search, interview practice, and resume support, and create a free Delaware JobLink job seeker account. Reviewed 2026-12-19.
+- Get a state ID: [Drivers License/Identification Cards - Division of Motor Vehicles](https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_idcard). See the documents you need to bring to a Delaware DMV office to get a state ID card and find DMV office phone numbers. Reviewed 2026-12-19.
+- Clear or seal your record: [How to Apply for an Expungement - Board of Pardons - State of Delaware](https://pardons.delaware.gov/how-apply-expungement/). Learn that you must first contact the State Bureau of Identification to check whether you are eligible for an expungement, and that ineligible people are directed to apply for a pardon. Reviewed 2026-12-19.
+- Free legal help: [Delaware Legal Help Link](https://delegalhelplink.org/). Answer a few questions to get referrals to free nonprofit civil legal aid providers in Delaware (this site does not handle criminal or traffic matters). Reviewed 2026-12-19.
+- 211: local help: [Free, Confidential Hotline | Delaware 211](https://delaware211.org/). Dial 211, text your ZIP code to 898-211, or chat to get free local referrals for food, housing, jobs, and other needs. Reviewed 2026-12-19.
 
 ## Do I check the box in Delaware?
 
 - Delaware's law covers state and local government jobs. Government employers cannot ask about criminal history until after the first interview. Private employers can still ask on the application. Source: https://delcode.delaware.gov/title19/c007/sc02/index.html
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Delaware?
+### Where can I start my job search in Delaware?
 
-6 Delaware employers have said in public that they hire people with records: The Way Home (WORCS Career Pathways), Eastern Industrial Services, M. Davis & Sons, Delaware Center for Horticulture (Branches to Chances), Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay), The Trash Porters LLC. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: The Way Home (WORCS Career Pathways), M. Davis & Sons, Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Delaware?
 
-Delaware's law covers state and local government jobs. Government employers cannot ask about criminal history until after the first interview. Private employers can still ask on the application. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Delaware's law covers state and local government jobs. Government employers cannot ask about criminal history until after the first interview. Private employers can still ask on the application. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -64,6 +68,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

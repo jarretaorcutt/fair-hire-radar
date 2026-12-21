@@ -1,42 +1,30 @@
 # Fair Hire Radar
 
-A free, public list of US employers that have said in public they hire people with records, for all 50 states and DC. Every listing quotes the employer's own words and links to the proof. Each state also has a page of first-week help: the state's reentry office, job centers, a state ID, record clearing, free legal aid and 211.
+[Search the map](https://fair-hire-radar.netlify.app/) · [Past evidence example](https://fair-hire-radar.netlify.app/states/new-hampshire/#history) · [Weekly maintenance prompt](prompts/weekly-update.md)
 
-Built by [Jarret Orcutt](https://jarretaorcutt.github.io/) as a worked example of an automated job search: pick one topic, prove every result, and keep it checked every week. Jarret speaks to sentencing commissions, workforce boards and universities about fair chance hiring. [Invite him to speak to your organization](https://jarretaorcutt.github.io/talks/).
+**Software searches public postings and checks sources weekly. No human has checked these listings.** A lead carries no promise of an opening, an interview or a job. Contact the business directly about its current policy and openings.
 
 ## How I built it
 
-I'm Jarret Orcutt. I built Fair Hire Radar with Claude, Anthropic's AI, to show how one person can automate a job search on one topic and make it something anyone can copy.
+I'm [Jarret Orcutt](https://jarretaorcutt.github.io/). I built Fair Hire Radar to show how one person can automate a job search on one topic and share the results. I used Claude and Codex as tools for research, coding and testing. I chose the question, the evidence rules and the way older postings stay accessible. [Invite me to speak](https://jarretaorcutt.github.io/talks/).
 
-- **I set the goal.** One question, answered for every state, with proof: who hires people with records?
-- **I guided, and Claude built.** I said what I wanted in plain words. Claude wrote the code, the pages and the research prompts.
-- **We checked.** AI researchers found employers, first-week help and state laws. Separate AI checkers re-opened every page and matched the exact words. Anything that didn't hold up came off the list.
-- **I reprompted.** When a result was thin, wrong or too strict, I sent it back with sharper instructions until it held up.
-- **I automated it.** Every week a GitHub Action re-opens every proof link, rebuilds the site and emails me if something breaks. Netlify publishes the result.
-- **I gave it away.** The site, the code, the ledger and the prompts are all here, free under the MIT license.
+The state-by-state employer pages of Steel Man Resumes inspired this project.
 
-The idea came from the state-by-state employer pages of Steel Man Resumes (steelmanresumes.com), which inspired this project.
+## What you can find
 
-## The four parts
+- **Automated leads** link to employer pages, job postings, news stories and government or program lists. Quotes belong to the cited source. A report about one hire does not prove current policy.
+- **Needs a check** holds uncertain, blocked, unreadable or overdue sources. A temporary access problem tells us nothing about an employer’s decision.
+- **Past evidence** keeps the original quote, link and date when a previously documented posting disappears or its wording changes. Use the menu on the map or the Past evidence section of any state page. Past listings stay out of current alerts.
 
-| Part | Where | What it does |
-|---|---|---|
-| The site | Netlify, built from this repo | What people read: a page for every state, the home page map, and guides for job seekers, employers and policymakers |
-| The code | `scripts/`, `mcp/` | Builds the pages, checks the proof every week, and serves the data to AI assistants |
-| The ledger | `data/employers.csv` | Every listing with its quote, proof link, check date and next check due. Updated every week |
-| The prompts | `prompts/` | The exact instructions used to find employers, check proof, research laws and first-week help, and run the weekly AI update |
+Each state page includes reentry help, employment services, ID, records, legal aid and 211. Verify rules with the agency or a lawyer. Public GitHub reports should contain only business information and public links. Never include private contact details or case information.
 
-## Use it
+## How the updates work
 
-- **Read it:** open the site and pick your state.
-- **Point your AI at it:** see `ai.html`. Paste the weekly prompt into any assistant, follow a state's Atom feed, or connect the MCP server in `mcp/`.
-- **Use the data:** `data/feed.json` (everything), `data/employers.csv` (the list), `data/state_resources.json` (first-week help), `llms.txt` (a guide for AI).
+The Monday GitHub Action at 14:00 UTC checks known sources and rebuilds the site. The checker requires a full normalized quote match. It cannot tell whether a job is open. Availability checks for resources and policy links are separate from content reviews. Build checks compare the published records, disclosures and state feeds before the Action pushes an update.
 
-## How it stays current
+The separate Monday research task uses [the weekly prompt](prompts/weekly-update.md) to search for additions and review changed sources. A fork needs its own scheduled assistant for this step. See [maintenance instructions](AGENTS.md). Run local tests with python -m unittest discover -s tests.
 
-Every Monday a GitHub Action (`.github/workflows/weekly.yml`) runs `scripts/weekly_check.py`. It re-opens every proof link and confirms the employer's words are still on the page, then rebuilds the site. If words or pages have gone, it opens an issue so the owner gets an email. New employers are found and verified with AI: see `AGENTS.md`.
-
-The rule for a listing: we found the employer's own words, on its own site or a trusted public page, saying it hires people with records. The words are copied exactly and linked. Anything we can't re-confirm is marked "needs a fresh check".
+Use data/feed.json for publication status. The employers array contains automated leads and uncertain rows. The separate history array contains past evidence. The legacy verified key means automated leads only. data/employers.csv is the source ledger. data/checks.json stores automated attempts. The feed combines them. [MCP setup](mcp/README.md) and [AI guide](https://fair-hire-radar.netlify.app/ai.html).
 
 ## Make your own
 
@@ -44,7 +32,7 @@ The same code can track any kind of employer: veteran hiring, apprenticeships, a
 
 1. Copy this repo.
 2. Edit `config.json`: your site name, your web address, and your own name and links as the author.
-3. Replace `data/employers.csv` with your list (same columns) and `data/state_resources.json` with your resources.
+3. Start with fresh check and first-listed files when reusing IDs. Replace `data/employers.csv` with your list (same columns) and `data/state_resources.json` with your resources.
 4. Run `python scripts/build.py`. It needs only Python 3.10 or later, with no packages.
 5. Publish it: connect the repo to Netlify (it reads `netlify.toml`; no build step needed) or turn on GitHub Pages. Keep the weekly Action on; each weekly commit republishes the site.
 6. When you're ready for search engines, set `"index": true` in `config.json` and build again. That opens `robots.txt` and adds canonical links.
@@ -69,7 +57,7 @@ The same code can track any kind of employer: veteran hiring, apprenticeships, a
 
 ## Fine print
 
-Fair Hire Radar is an independent project and is not legal advice. A listing is not an endorsement, a job offer, or a promise of a job. See something wrong? Open an issue.
+Fair Hire Radar is an independent project and is not legal advice. A listing is not an endorsement, a job offer, or a promise of a job. Reports on GitHub are public. Leave out private details.
 
 ## License
 

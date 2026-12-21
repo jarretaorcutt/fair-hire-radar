@@ -2,58 +2,63 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-6 Pennsylvania employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **Flagger Force** (traffic control and flagging services; , PA). Their words: "We also pride ourselves on being a fair chance (also known as second chance) employer." Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last checked 2026-12-20.
-- **Center for Employment Opportunities (CEO) - Harrisburg** (reentry employment nonprofit; Harrisburg, PA). Their words: "The Center for Employment Opportunities (CEO) Harrisburg provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://www.ceoworks.org/locations/harrisburg . Last checked 2026-12-20.
-- **Flagger Force** (traffic control services; Hummelstown, PA). Their words: "We also pride ourselves on being a fair chance (also known as second chance) employer." Proof: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last checked 2026-12-20.
-- **Center for Employment Opportunities (CEO) - Philadelphia** (reentry employment nonprofit; Philadelphia, PA). Their words: "provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration." Proof: https://ceoworks.org/locations/philadelphia . Last checked 2026-12-20.
-- **Triple Bottom Brewing** (craft brewery; Philadelphia, PA). Their words: "we’ve operated as a fair chance employer — actively creating jobs and pathways for people who have been overlooked and underestimated, particularly those impacted by the justice system" Proof: https://www.phila.gov/2026-04-30-fair-chance-hiring-initiative-spotlight-triple-bottom-brewing/ . Last checked 2026-12-20.
-- **Center for Employment Opportunities (CEO) - Pittsburgh** (transitional jobs nonprofit; Pittsburgh, PA). Their words: "The nonprofit puts justice-impacted people on a transition work crew for daily pay on day one" Proof: https://www.ceoworks.org/blog/finding-stability-and-rebuilding-a-life-anthonys-reckoning . Last checked 2026-12-20.
+- **Flagger Force** (traffic control and flagging services, , PA). Employer page: “We also pride ourselves on being a fair chance (also known as second chance) employer.” Source: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last recorded 2026-12-20.
+- **Center for Employment Opportunities (CEO) - Harrisburg** (reentry employment nonprofit, Harrisburg, PA). Employer policy or program: “The Center for Employment Opportunities (CEO) Harrisburg provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration.” Source: https://www.ceoworks.org/locations/harrisburg . Last recorded 2026-12-20.
+- **Flagger Force** (traffic control services, Hummelstown, PA). Employer page: “We also pride ourselves on being a fair chance (also known as second chance) employer.” Source: https://www.flaggerforce.com/blog/workforce-development-at-flagger-force/ . Last recorded 2026-12-20.
+- **Center for Employment Opportunities (CEO) - Philadelphia** (reentry employment nonprofit, Philadelphia, PA). Employer page: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration.” Source: https://ceoworks.org/locations/philadelphia . Last recorded 2026-12-20.
+- **Triple Bottom Brewing** (craft brewery, Philadelphia, PA). Government or program list: “we’ve operated as a fair chance employer — actively creating jobs and pathways for people who have been overlooked and underestimated, particularly those impacted by the justice system” Source: https://www.phila.gov/2026-04-30-fair-chance-hiring-initiative-spotlight-triple-bottom-brewing/ . Last recorded 2026-12-20.
+- **Center for Employment Opportunities (CEO) - Pittsburgh** (transitional jobs nonprofit, Pittsburgh, PA). Employer page: “The nonprofit puts justice-impacted people on a transition work crew for daily pay on day one” Source: https://www.ceoworks.org/blog/finding-stability-and-rebuilding-a-life-anthonys-reckoning . Last recorded 2026-12-20.
+
+## Needs a check
+
+- No listings.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Inmates and Reentrants (Pennsylvania Department of Corrections)](https://www.pa.gov/agencies/cor/inmates-and-reentrants). Find reentry resources for people who are leaving prison, including the PA Navigate directory of community services.
-- Find a job center: [PA CareerLink](https://www.pacareerlink.pa.gov/). Find job listings, job search help, and training through the state's CareerLink network.
-- Get a state ID: [Get a Photo ID (PennDOT Driver and Vehicle Services)](https://www.pa.gov/services/dmv/get-a-photo-id). Learn how to apply for a Pennsylvania photo ID card at a Driver License Center.
-- Clear or seal your record: [Apply for Criminal Record Expungement (Pennsylvania State Police)](https://www.pa.gov/services/psp/apply-for-criminal-record-expungement). Read the first steps for an expungement request through the State Police, which then involves the county Clerk of Courts.
-- Free legal help: [Pennsylvania Legal Aid Network (PLAN)](https://palegalaid.net/). Find statewide free civil legal aid programs that serve low-income people in every county.
-- 211: local help: [PA 211](https://www.pa211.org/). Dial 211 or text your ZIP code to 898-211 to get connected to local help.
+- Reentry help from the state: [Inmates and Reentrants (Pennsylvania Department of Corrections)](https://www.pa.gov/agencies/cor/inmates-and-reentrants). Find reentry resources for people who are leaving prison, including the PA Navigate directory of community services. Reviewed 2026-12-19.
+- Find a job center: [PA CareerLink](https://www.pacareerlink.pa.gov/). Find job listings, job search help, and training through the state's CareerLink network. Reviewed 2026-12-19.
+- Get a state ID: [Get a Photo ID (PennDOT Driver and Vehicle Services)](https://www.pa.gov/services/dmv/get-a-photo-id). Learn how to apply for a Pennsylvania photo ID card at a Driver License Center. Reviewed 2026-12-19.
+- Clear or seal your record: [Apply for Criminal Record Expungement (Pennsylvania State Police)](https://www.pa.gov/services/psp/apply-for-criminal-record-expungement). Read the first steps for an expungement request through the State Police, which then involves the county Clerk of Courts. Reviewed 2026-12-19.
+- Free legal help: [Pennsylvania Legal Aid Network (PLAN)](https://palegalaid.net/). Find statewide free civil legal aid programs that serve low-income people in every county. Reviewed 2026-12-19.
+- 211: local help: [PA 211](https://www.pa211.org/). Dial 211 or text your ZIP code to 898-211 to get connected to local help. Reviewed 2026-12-19.
 
 ## Do I check the box in Pennsylvania?
 
 - Pennsylvania's fair chance hiring policy covers state government jobs under the Governor. For most of those jobs, the application leaves out the criminal history question, and agencies can ask after the first interview. Private employers can still ask on the application. Source: https://www.pa.gov/agencies/employment/how-to-apply/faqs
 - Philadelphia's Fair Criminal Records Screening Standards law covers city agencies and private employers in the city (criminal justice agencies are exempt), and most employers cannot ask about a criminal record until after a conditional job offer. Source: https://www.phila.gov/media/20261023154512/fair-chance-hiring-law-for-website.pdf
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Pennsylvania?
+### Where can I start my job search in Pennsylvania?
 
-6 Pennsylvania employers have said in public that they hire people with records: Flagger Force, Center for Employment Opportunities (CEO) - Harrisburg, Flagger Force, Center for Employment Opportunities (CEO) - Philadelphia, Triple Bottom Brewing, Center for Employment Opportunities (CEO) - Pittsburgh. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: Flagger Force, Center for Employment Opportunities (CEO) - Harrisburg, Flagger Force, Center for Employment Opportunities (CEO) - Philadelphia, Triple Bottom Brewing, Center for Employment Opportunities (CEO) - Pittsburgh. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Pennsylvania?
 
-Pennsylvania's fair chance hiring policy covers state government jobs under the Governor. For most of those jobs, the application leaves out the criminal history question, and agencies can ask after the first interview. Private employers can still ask on the application. Philadelphia's Fair Criminal Records Screening Standards law covers city agencies and private employers in the city (criminal justice agencies are exempt), and most employers cannot ask about a criminal record until after a conditional job offer. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Pennsylvania's fair chance hiring policy covers state government jobs under the Governor. For most of those jobs, the application leaves out the criminal history question, and agencies can ask after the first interview. Private employers can still ask on the application. Philadelphia's Fair Criminal Records Screening Standards law covers city agencies and private employers in the city (criminal justice agencies are exempt), and most employers cannot ask about a criminal record until after a conditional job offer. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -65,6 +70,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

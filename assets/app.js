@@ -1,5 +1,4 @@
-// Fair Hire Radar, retro desktop home: reads data/employers.csv and draws the state map,
-// the results window and the closable system messages. No build step, no tracking.
+// Use the same publication decisions as the state pages. Search terms stay in memory.
 (function () {
   "use strict";
 
@@ -13,27 +12,6 @@
   const slugToCode = {};
   Object.keys(NAMES).forEach((c) => { slugToCode[NAMES[c].toLowerCase().replace(/ /g, "-")] = c; });
 
-  // RFC 4180 CSV parser: quoted fields, doubled quotes, commas and newlines inside quotes.
-  function parseCSV(text) {
-    const rows = [];
-    let row = [], field = "", i = 0, q = false;
-    while (i < text.length) {
-      const c = text[i];
-      if (q) {
-        if (c === '"') { if (text[i + 1] === '"') { field += '"'; i += 2; continue; } q = false; i++; continue; }
-        field += c; i++; continue;
-      }
-      if (c === '"') { q = true; i++; continue; }
-      if (c === ",") { row.push(field); field = ""; i++; continue; }
-      if (c === "\r") { i++; continue; }
-      if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; i++; continue; }
-      field += c; i++;
-    }
-    if (field !== "" || row.length) { row.push(field); rows.push(row); }
-    const head = rows.shift() || [];
-    return rows.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, k) => [h, r[k] || ""])));
-  }
-
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const host = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
@@ -42,17 +20,13 @@
     if (!m) return iso || "";
     return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
   };
-  const today = new Date().toISOString().slice(0, 10);
-
   const MARK = {
-    person_confirmed: ["CONFIRMED", "t-conf", "v"],
-    public_independent: ["VERIFIED", "t-ver", "v"],
-    public_seed_only: ["VERIFIED", "t-ver", "v"],
-    weak: ["NEEDS A CHECK", "t-weak", "w"]
+    verified: ["AUTOMATED LEAD", "t-ver", "No human review. Call the business about openings and hiring rules."],
+    needs_check: ["NEEDS A CHECK", "t-weak", "The evidence is uncertain or unreadable. Contact the business directly."],
+    historical: ["PAST EVIDENCE", "t-weak", "Earlier posting or wording no longer available. Ask the business about its policy today."]
   };
-
-  let ALL = [], ver = {}, all = {};
-  const S = { st: "NV", weak: false, q: "" };
+  let ALL = [], ver = {};
+  const S = { st: "NV", scope: "verified", q: "" };
 
   function shade(n) {
     return n >= 6 ? "s6" : n >= 3 ? "s3" : n >= 1 ? "s1" : "s0";
@@ -60,12 +34,19 @@
 
   function drawTiles() {
     const box = $("tiles");
+    if (box.children.length) {
+      for (const b of box.children) {
+        b.classList.toggle("on", b.dataset.code === S.st);
+        b.setAttribute("aria-pressed", String(b.dataset.code === S.st));
+      }
+      return;
+    }
     box.replaceChildren(...Object.keys(GRID).map((c) => {
       const [r, col] = GRID[c], n = ver[c] || 0;
       const b = el("button", "tile " + shade(n) + (c === S.st ? " on" : ""));
-      b.type = "button";
+      b.type = "button"; b.dataset.code = c;
       b.style.gridRow = String(r + 1); b.style.gridColumn = String(col + 1);
-      b.setAttribute("aria-label", NAMES[c] + ": " + n + " verified");
+      b.setAttribute("aria-label", NAMES[c] + ": " + n + " leads");
       b.setAttribute("aria-pressed", c === S.st ? "true" : "false");
       b.append(document.createTextNode(c), el("small", null, n ? String(n) : "-"));
       b.addEventListener("click", () => { S.st = c; update(); });
@@ -74,78 +55,65 @@
   }
 
   function card(r) {
-    const [mark, tcls, kind] = MARK[r.strength];
-    const a = el("article", "emp" + (kind === "w" ? " is-weak" : ""));
+    const [mark, tcls] = MARK[r.status];
+    const a = el("article", "emp" + (r.status !== "verified" ? " is-weak" : ""));
     const top = el("div", "top");
     top.append(el("h3", null, r.employer));
     const tags = el("span", "tags");
     tags.append(el("b", "tag " + tcls, mark));
-    if (r.next_check_due && r.next_check_due < today) tags.append(el("b", "tag t-weak", "CHECK OVERDUE"));
     top.append(tags);
     a.append(top);
-    const parts = (r.where || "").split(" · ");
-    let place = parts[0] || NAMES[r.code];
-    if (!S.st && place.indexOf(NAMES[r.code]) < 0 && !new RegExp("\\b" + r.code + "$").test(place)) place += " · " + NAMES[r.code];
-    a.append(el("span", "where", place + (parts[1] ? " · " + parts.slice(1).join(" · ") : "")));
-    if (r.quote) a.append(el("p", "quote", "\u201c" + r.quote.replace(/^["\u201c]|["\u201d]$/g, "") + "\u201d"));
+    a.append(el("span", "where", r.place + " · " + r.kind + " · " + r.source_type));
+    a.append(el("p", "quote", "“" + r.quote + "”"));
     const meta = el("div", "meta");
-    if (r.evidence_url) {
-      const link = el("a", null, "See the proof >");
-      link.href = r.evidence_url; link.rel = "noopener noreferrer"; link.target = "_blank";
-      meta.append(link, el("span", "src", host(r.evidence_url)));
-    }
-    meta.append(el("span", "dates", "Checked " + fmtDate(r.our_check_date)));
+    const link = el("a", null, r.status === "historical" ? "Original link (may be offline)" : "Open source >");
+    link.href = r.proof_url; link.rel = "noopener noreferrer"; link.target = "_blank";
+    meta.append(link, el("span", "src", host(r.proof_url)),
+      el("span", "dates", "Last recorded " + fmtDate(r.last_checked)),
+      el("span", null, "Automated · No human review · Contact the business directly"));
     a.append(meta);
     return a;
   }
 
-  function near(code) {
-    const [sr, sc] = GRID[code];
-    return Object.keys(GRID).filter((c) => c !== code && (ver[c] || 0) > 0)
-      .map((c) => ({ c, d: Math.abs(GRID[c][0] - sr) + Math.abs(GRID[c][1] - sc) }))
-      .sort((a, b) => a.d - b.d || ver[b.c] - ver[a.c]).slice(0, 4).map((x) => x.c);
-  }
-
-  function chip(text, fn) { const b = el("button", "b", text); b.type = "button"; b.addEventListener("click", fn); return b; }
-
   function update() {
-    const { st, weak } = S;
+    const { st, scope } = S;
     const q = S.q.trim().toLowerCase();
     drawTiles();
     $("state").value = st;
-    $("weak").checked = weak;
-    const list = ALL.filter((r) => (!st || r.code === st) && (weak || r.kind === "v") &&
-      (!q || (r.employer + " " + r.where + " " + NAMES[r.code]).toLowerCase().includes(q)))
-      .sort((a, b) => (st ? 0 : a.code.localeCompare(b.code)) || (a.kind === b.kind ? a.employer.localeCompare(b.employer) : a.kind === "v" ? -1 : 1));
+    $("scope").value = scope;
+    const matches = ALL.filter(r => (!st || r.state === st) &&
+      (!q || [r.employer, r.place, r.kind, r.state_name].join(" ").toLowerCase().includes(q)));
+    const list = matches.filter(r => r.status === scope)
+      .sort((a, b) => a.state.localeCompare(b.state) || a.employer.localeCompare(b.employer));
+    for (const opt of $("scope").options) {
+      const n = matches.filter(r => r.status === opt.value).length;
+      opt.textContent = MARK[opt.value][0] + " (" + n + ")";
+    }
     $("results").replaceChildren(...list.map(card));
-    const nv = list.filter((r) => r.kind === "v").length, nw = list.length - nv;
     const sp = $("state-page");
-    if (sp) { sp.href = st ? "states/" + NAMES[st].toLowerCase().replace(/ /g, "-") + "/" : "states/"; sp.textContent = st ? "Open the full " + NAMES[st] + " page >" : "All 51 state pages >"; }
-    $("res-t").textContent = (st ? NAMES[st] : "All states") + ": employers" + (q ? " matching \u201c" + S.q.trim() + "\u201d" : "");
-    const allW = ALL.filter((r) => (!st || r.code === st) && r.kind === "w" && (!q || (r.employer + " " + r.where).toLowerCase().includes(q))).length;
-    const needs = (n) => n + (n === 1 ? " needs" : " need") + " a check";
-    $("count").textContent = nv + " verified" + (weak && nw ? " · " + needs(nw) : (!weak && allW ? " · " + allW + " more" + needs(allW).slice(String(allW).length) : ""));
-    const none = $("none");
-    none.hidden = list.length > 0;
+    sp.href = st ? "states/" + NAMES[st].toLowerCase().replace(/ /g, "-") + "/" + (scope === "historical" ? "#history" : "") : "states/";
+    sp.textContent = st ? "Open the full " + NAMES[st] + " page >" : "All 51 state pages >";
+    $("res-t").textContent = (st ? NAMES[st] : "All states") + ": employers";
+    $("count").textContent = list.length + (list.length === 1 ? " result" : " results");
+    $("scope-note").textContent = MARK[scope][2];
+    $("none").hidden = !!list.length;
     if (!list.length) {
+      $("none-t").textContent = "No matches in this section.";
+      $("none-x").textContent = "Change the section above or widen your search.";
       const chips = [];
-      if (q) {
-        $("none-t").textContent = "Nothing matches \u201c" + S.q.trim() + "\u201d" + (st ? " in " + NAMES[st] : "") + ".";
-        $("none-x").textContent = "Check the spelling, or widen the search.";
-        if (st) chips.push(chip("Search all states", () => { S.st = ""; update(); }));
-        chips.push(chip("Clear the search", () => { S.q = ""; $("q").value = ""; update(); }));
-      } else {
-        $("none-t").textContent = "No verified employers in " + NAMES[st] + " yet.";
-        $("none-x").textContent = (allW ? allW + (allW === 1 ? " is" : " are") + " waiting on a fresh check (tick the box above). " : "") + "We keep looking. Try a nearby state:";
-        near(st).forEach((c) => chips.push(chip(NAMES[c] + " (" + ver[c] + ")", () => { S.st = c; update(); })));
+      function chip(label, action) {
+        const b = el("button", "b", label);
+        b.type = "button";
+        b.addEventListener("click", () => { action(); update(); });
+        chips.push(b);
       }
+      if (st) chip("Search all states", () => { S.st = ""; });
+      if (q) chip("Clear search", () => { S.q = ""; $("q").value = ""; });
       $("near").replaceChildren(...chips);
     }
-    const p = new URLSearchParams();
-    if (st) p.set("state", st); else p.set("state", "all");
-    if (S.q.trim()) p.set("q", S.q.trim());
-    if (weak) p.set("evidence", "all");
-    history.replaceState(null, "", "?" + p);
+    const p = new URLSearchParams({ state: st || "all" });
+    if (scope !== "verified") p.set("section", scope);
+    history.replaceState(null, "", "?" + p + location.hash);
   }
 
   // System messages: OK / Yes / No / Retry close a window; one button brings them all back.
@@ -161,14 +129,15 @@
     const o = el("option", null, NAMES[c]); o.value = c; $("state").append(o);
   });
 
-  fetch("data/employers.csv", { cache: "no-cache" }).then((r) => r.text()).then((text) => {
-    ALL = parseCSV(text).filter((r) => MARK[r.strength] && slugToCode[r.state])
-      .map((r) => Object.assign(r, { code: slugToCode[r.state], kind: MARK[r.strength][2] }));
-    ALL.forEach((r) => { all[r.code] = (all[r.code] || 0) + 1; if (r.kind === "v") ver[r.code] = (ver[r.code] || 0) + 1; });
-    const nV = ALL.filter((r) => r.kind === "v").length;
-    $("tb-v").textContent = nV + " verified";
-    $("tb-s").textContent = Object.keys(ver).length + " of 51 states";
-    $("last").textContent = fmtDate(ALL.map((r) => r.our_check_date).filter(Boolean).sort().pop());
+  fetch("data/feed.json", { cache: "no-cache" }).then(r => {
+    if (!r.ok) throw Error("Feed unavailable");
+    return r.json();
+  }).then(data => {
+    ALL = data.employers.concat(data.history || []);
+    for (const row of data.states) ver[row.code] = row.verified;
+    $("tb-v").textContent = data.employers.filter(r => r.status === "verified").length + " leads";
+    $("tb-s").textContent = Object.values(ver).filter(Boolean).length + " of 51 states";
+    $("last").textContent = fmtDate(data.updated);
 
     const p = new URLSearchParams(location.search);
     const ps = (p.get("state") || "").trim();
@@ -176,10 +145,10 @@
     else if (NAMES[ps.toUpperCase()]) S.st = ps.toUpperCase();
     else if (slugToCode[ps.toLowerCase()]) S.st = slugToCode[ps.toLowerCase()];
     if (p.get("q")) { S.q = p.get("q"); $("q").value = S.q; }
-    if (p.get("evidence") === "all") S.weak = true;
-
-    $("state").addEventListener("change", (e) => { S.st = e.target.value; update(); });
-    $("weak").addEventListener("change", (e) => { S.weak = e.target.checked; update(); });
+    if (p.get("evidence") === "all") S.scope = "needs_check";
+    if (Object.hasOwn(MARK, p.get("section"))) S.scope = p.get("section");
+    $("state").addEventListener("change", e => { S.st = e.target.value; update(); });
+    $("scope").addEventListener("change", e => { S.scope = e.target.value; update(); });
     $("q").addEventListener("input", (e) => { S.q = e.target.value; update(); });
     update();
   }).catch(() => { $("count").textContent = "The employer list could not be loaded."; });

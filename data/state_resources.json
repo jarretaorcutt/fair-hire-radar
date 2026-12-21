@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "how_checked": "Found by AI research agents, each page opened; every link re-opened 2026-12-19 (curl, then Exa for pages that block plain fetches). Law lines checked against the source page word for word. Fair chance rules (12-20): researched by AI agents from official sources, then re-opened by a separate AI checker; every quote matched.",
+ "how_checked": "Automated research. Resource dates refer to individual content reviews. Weekly link checks only test availability.",
  "states": {
   "AL": {
    "name": "Alabama",
@@ -842,6 +842,13 @@
    "name": "Iowa",
    "resources": [
     {
+     "kind": "reentry",
+     "name": "Iowa Department of Corrections district contacts",
+     "url": "https://doc.iowa.gov/contact-us",
+     "what": "Call your district office and ask for a reentry coordinator or local help planning your return.",
+     "checked": "2026-12-20"
+    },
+    {
      "kind": "jobs",
      "name": "Iowa Workforce Development: Returning Citizen Initiative",
      "url": "https://workforce.iowa.gov/jobs/worker-programs/returning-citizen",
@@ -1355,6 +1362,13 @@
      "url": "https://www.driverservicebureau.dps.ms.gov/Drivers/Identification_Cards",
      "what": "Apply for a state ID card; the page lists required documents and recommends booking an appointment.",
      "checked": "2026-12-19"
+    },
+    {
+     "kind": "records",
+     "name": "Mississippi Access to Justice Commission · Criminal record expungement",
+     "url": "https://msatjc.org/criminal-record-expungement",
+     "what": "Find eligibility tools, legal aid providers and workshops for clearing a record.",
+     "checked": "2026-12-20"
     },
     {
      "kind": "legal",
@@ -2852,7 +2866,7 @@
   }
  },
  "federal_fair_chance": {
-  "text": "Federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act.",
+  "text": "With exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules.",
   "source_url": "https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf",
   "quote": "To comply with the Fair Chance Act, the regulations, with some exceptions, prohibit Federal agencies and Federal contractors acting on their behalf from requesting that an applicant for Federal employment disclose criminal history record information before the agency makes a conditional offer of employment to that applicant.",
   "law_name": "Fair Chance to Compete for Jobs Act of 2019 (5 U.S.C. §§ 9201-9206; 5 CFR Part 920)",

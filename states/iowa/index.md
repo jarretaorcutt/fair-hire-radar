@@ -2,54 +2,60 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-3 Iowa employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **Nearing Construction** (residential construction; Des Moines area, IA). Their words: "Dilla recently hired a former inmate with whom he had talked several times at the job fairs." Proof: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last checked 2026-12-20.
-- **515 Mechanical** (mechanical contracting; Elkhart, IA). Their words: "Palmer has hired two men who participated in Homes for Iowa, a nonprofit launched in 2019 to provide minimum-security inmates with training in all aspects of residential construction" Proof: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last checked 2026-12-20.
-- **Frontier Co-op** (farm cooperative; Norway, IA). Their words: "A criminal history doesn’t disqualify someone from working for Frontier, so long as the candidate hasn’t been convicted of a violent crime or sex offense." Proof: https://www.hr-brew.com/stories/2026/03/27/second-chance-hiring-frontier-co-op . Last checked 2026-12-20.
+- **Nearing Construction** (residential construction, Des Moines area, IA). News report: “Dilla recently hired a former inmate with whom he had talked several times at the job fairs.” Source: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last recorded 2026-12-20.
+- **515 Mechanical** (mechanical contracting, Elkhart, IA). News report: “Palmer has hired two men who participated in Homes for Iowa, a nonprofit launched in 2019 to provide minimum-security inmates with training in all aspects of residential construction” Source: https://www.businessrecord.com/homes-for-iowa-develops-skilled-workers-plus-provides-affordable-homes/ . Last recorded 2026-12-20.
+- **Frontier Co-op** (farm cooperative, Norway, IA). News report: “A criminal history doesn’t disqualify someone from working for Frontier, so long as the candidate hasn’t been convicted of a violent crime or sex offense.” Source: https://www.hr-brew.com/stories/2026/03/27/second-chance-hiring-frontier-co-op . Last recorded 2026-12-20.
+
+## Needs a check
+
+- No listings.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Find a job center: [Iowa Workforce Development: Returning Citizen Initiative](https://workforce.iowa.gov/jobs/worker-programs/returning-citizen). Read about a program where reentry workforce advisors help returning citizens prepare for and find work, with a contact listed on the page.
-- Get a state ID: [Iowa Department of Transportation: Driver's Licenses & IDs](https://iowadot.gov/mvd/driverslicense). Book an appointment and get a driver's license or state ID card through the Iowa DOT.
-- Clear or seal your record: [Iowa Judicial Branch: Expunge Court Record forms](https://www.iowacourts.gov/browse/files/categories/b564f20a927f4c758d8439cd2167363a). Download the official court application forms for expunging a dismissed or acquitted case or certain convictions under Iowa Code chapter 901C.
-- Free legal help: [Iowa Legal Aid](https://www.iowalegalaid.org/). Apply for free civil legal help if you are low-income.
-- 211: local help: [211 Iowa](https://www.211iowa.org). Call 2-1-1 for free help finding food, housing, utility and other local services.
+- Reentry help from the state: [Iowa Department of Corrections district contacts](https://doc.iowa.gov/contact-us). Call your district office and ask for a reentry coordinator or local help planning your return. Reviewed 2026-12-20.
+- Find a job center: [Iowa Workforce Development: Returning Citizen Initiative](https://workforce.iowa.gov/jobs/worker-programs/returning-citizen). Read about a program where reentry workforce advisors help returning citizens prepare for and find work, with a contact listed on the page. Reviewed 2026-12-19.
+- Get a state ID: [Iowa Department of Transportation: Driver's Licenses & IDs](https://iowadot.gov/mvd/driverslicense). Book an appointment and get a driver's license or state ID card through the Iowa DOT. Reviewed 2026-12-19.
+- Clear or seal your record: [Iowa Judicial Branch: Expunge Court Record forms](https://www.iowacourts.gov/browse/files/categories/b564f20a927f4c758d8439cd2167363a). Download the official court application forms for expunging a dismissed or acquitted case or certain convictions under Iowa Code chapter 901C. Reviewed 2026-12-19.
+- Free legal help: [Iowa Legal Aid](https://www.iowalegalaid.org/). Apply for free civil legal help if you are low-income. Reviewed 2026-12-19.
+- 211: local help: [211 Iowa](https://www.211iowa.org). Call 2-1-1 for free help finding food, housing, utility and other local services. Reviewed 2026-12-19.
 
 ## Do I check the box in Iowa?
 
 - Iowa has no statewide law that limits when employers can ask about a record.
 - Some cities and counties have their own rules. Free legal aid in Iowa can tell you which apply to you.
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Iowa?
+### Where can I start my job search in Iowa?
 
-3 Iowa employers have said in public that they hire people with records: Nearing Construction, 515 Mechanical, Frontier Co-op. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: Nearing Construction, 515 Mechanical, Frontier Co-op. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Iowa?
 
-Iowa has no statewide law that limits when employers can ask about a record. Some cities and counties have their own rules. Free legal aid in Iowa can tell you which apply to you. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Iowa has no statewide law that limits when employers can ask about a record. Some cities and counties have their own rules. Free legal aid in Iowa can tell you which apply to you. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -61,6 +67,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

@@ -167,3 +167,12 @@ html.intro-on{overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){.intro .ipop,.intro.out .ipop,.intro.out .imain{animation:none!important}.intro .imain{transform:translate(-50%,-50%)}}
 #home-h:focus{outline:none}
+.home-tools,.intro-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.home-tools .b,.intro-controls .b{min-height:36px;padding:4px 12px;font-size:15px}
+.intro-controls{position:absolute;top:8px;right:10px;z-index:4;gap:6px}
+.intro-controls .b{background:#c0c0c0;color:#111}
+.intro.restart .ipop{animation:none!important}
+.intro .imain{max-height:calc(100dvh - 104px);overflow:auto}
+#scope-note{font:16px/1.35 'Atkinson Hyperlegible',system-ui,sans-serif;background:#fffbe6;color:#111;padding:6px 10px;margin:0;width:100%}
+#scope{max-width:100%;padding:4px;font-size:14px}
+@media print{.home-tools,.intro{display:none!important}}

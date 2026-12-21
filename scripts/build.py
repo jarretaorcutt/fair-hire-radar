@@ -49,20 +49,49 @@ SLUG = {c: n.lower().replace(" ", "-") for c, n in NAMES.items()}
 CODE = {v: k for k, v in SLUG.items()}
 RES_LABEL = {"reentry": "Reentry help from the state", "jobs": "Find a job center", "id": "Get a state ID",
              "records": "Clear or seal your record", "legal": "Free legal help", "help211": "211: local help"}
-MARK = {"conf": ("CONFIRMED", "conf"), "ok": ("VERIFIED", "ok"), "weak": ("NEEDS A FRESH CHECK", "weak")}
+MARK = {"ok": ("AUTOMATED LEAD", "ok"), "weak": ("NEEDS A CHECK", "weak"),
+        "past": ("PAST EVIDENCE", "weak")}
+SOURCES = {"employer_own_page": "Employer page", "employer_policy_or_program": "Employer policy or program",
+           "job_posting": "Job posting", "news": "News report", "government_or_program_list": "Government or program list",
+           "third_party_report": "Third-party report"}
 NATIONAL = [
-    ("Work Opportunity Tax Credit", "https://www.dol.gov/agencies/eta/wotc",
-     "A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release "
-     "from prison. The employer files the paperwork within 28 days of your start date."),
     ("Federal Bonding Program", "https://bonds4jobs.com/",
-     "Free bonds that cover an employer for the first six months after hiring someone with a record. "
-     "It costs you and the employer nothing."),
+     "Ask your local workforce office whether a free fidelity bond is available for this job and how to apply."),
 ]
-DISCLAIMER = (f"{SITE} is an independent project and is not legal advice. A listing means an employer has said "
-              "in public that it hires people with records. It is not an endorsement, a job offer, or a promise of "
-              "a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so "
-              "check with the employer, the agency or a lawyer before you rely on anything here. Links to other "
-              "sites are there to help you; we do not run those sites.")
+NOTICE = ("Automated search and weekly updates. No human has checked these listings. "
+          "A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly "
+          "to ask about current openings and its policy for the role and location.")
+DISCLAIMER = (f"{SITE} is independent. {NOTICE} Sources can change or be wrong. "
+              "For legal questions, confirm the rules with the agency or a lawyer. This is general information only.")
+PAST = ("These sources previously mentioned fair-chance hiring. The posting or wording is no longer available "
+        "or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.")
+REPORT = "Public GitHub report. Share only the business name and public link. Leave out personal and case details."
+
+
+def source_status(row, check, today):
+    verdict = row["verdict"]
+    if verdict == "HISTORICAL":
+        return "past"
+    if verdict == "WEAK":
+        return "weak"
+    last_try = parse_date(check.get("last_try"))
+    reviewed = parse_date(row.get("our_check_date"))
+    if check.get("archived_since"):
+        return "past"
+    if last_try and (not reviewed or last_try >= reviewed):
+        if check.get("last_result") in ("gone", "words_missing"):
+            return "past"
+        if check.get("last_result") in ("blocked", "thin", "pdf"):
+            return "weak"
+    last = max(filter(None, (reviewed, parse_date(check.get("last_ok")))), default=None)
+    return "ok" if last and (today - last).days <= 14 else "weak"
+
+
+def web_link(url):
+    u = urlparse(url)
+    if u.scheme not in ("https", "http") or not u.hostname or u.username or u.password:
+        raise ValueError("Expected a public HTTP(S) source without credentials")
+    return url
 
 
 def parse_date(s):
@@ -100,26 +129,50 @@ def law_lines(name, law):
 
 
 def load(today):
-    rows = list(csv.DictReader((ROOT / "data/employers.csv").open(encoding="utf-8", newline="")))
+    with (ROOT / "data/employers.csv").open(encoding="utf-8", newline="") as ledger:
+        rows = list(csv.DictReader(ledger))
     res = json.loads((ROOT / "data/state_resources.json").read_text(encoding="utf-8"))["states"]
     cp = ROOT / "data/checks.json"
     checks = json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else {}
     fp = ROOT / "data/first_listed.json"
     first = json.loads(fp.read_text(encoding="utf-8")) if fp.exists() else {}
-    emps = []
+    emps, seen = [], set()
+    for state in res.values():
+        for resource in state["resources"]:
+            web_link(resource["url"])
+            if not parse_date(resource.get("checked")):
+                raise ValueError("Resource is missing a review date")
+        law = state.get("fair_chance_law") or {}
+        for rule in [law] + law.get("local", []):
+            if rule.get("source_url"):
+                web_link(rule["source_url"])
     for r in rows:
-        if r["verdict"] not in ("VERIFIED", "WEAK"):
+        key = r["ledger_id"]
+        if key in seen or not re.fullmatch(r"FCE-[0-9]{4,}", key):
+            raise ValueError(f"Invalid or duplicate ID {key}")
+        seen.add(key)
+        if r["verdict"] == "NOT_FOUND":
             continue
+        if r["verdict"] not in ("VERIFIED", "WEAK", "HISTORICAL") or not all(
+                r[k].strip() for k in ("employer", "quote", "where", "evidence_url")):
+            raise ValueError(f"Incomplete or invalid row {key}")
+        web_link(r["evidence_url"])
+        if r["state"] not in CODE and r["state"].upper() not in NAMES:
+            raise ValueError(f"Unknown state for {key}")
+        if not parse_date(r["our_check_date"]) or r["evidence_type"] not in SOURCES:
+            raise ValueError(f"Review date or source type missing for {key}")
         code = CODE.get(r["state"], r["state"].upper())
         place, _, kind = r["where"].partition(" · ")
         last = max(filter(None, [parse_date(r["our_check_date"]), parse_date(checks.get(r["ledger_id"], {}).get("last_ok"))]), default=None)
         if r["ledger_id"] not in first:
             first[r["ledger_id"]] = r["our_check_date"][:10] or today.isoformat()
-        status = "conf" if r["strength"] == "person_confirmed" else "ok" if r["verdict"] == "VERIFIED" else "weak"
+        check = checks.get(key, {})
+        status = source_status(r, check, today)
         emps.append({"id": r["ledger_id"], "code": code, "employer": r["employer"].strip(), "place": place.strip(),
-                     "kind": (kind or "employer").strip(), "status": status, "quote": r["quote"].strip(),
+                     "source": SOURCES[r["evidence_type"]], "attempt": check.get("last_try", ""),
+                     "result": check.get("last_result", ""), "kind": (kind or "employer").strip(), "status": status, "quote": r["quote"].strip(),
                      "proof": r["evidence_url"].strip(), "evidence_date": r["evidence_date"][:10],
-                     "last": last, "due": (last + dt.timedelta(days=90)) if last else None,
+                     "last": last, "due": max(parse_date(check.get("last_try")) or last, last) + dt.timedelta(days=7),
                      "first": first[r["ledger_id"]]})
     fp.write_text(json.dumps(dict(sorted(first.items())), indent=1) + "\n", encoding="utf-8")
     return emps, res
@@ -131,7 +184,7 @@ def page_url(code, frag=""):
 
 def report_link(subject, ctx=""):
     if CFG.get("repo_url"):
-        return f"{CFG['repo_url'].rstrip('/')}/issues/new?title={urlquote('Problem: ' + subject)}&body={urlquote(ctx)}"
+        return f"{CFG['repo_url'].rstrip('/')}/issues/new?title={urlquote('Problem: ' + subject)}&body={urlquote(REPORT + chr(10) + ctx)}"
     return AUTHOR["linkedin"]
 
 
@@ -146,7 +199,8 @@ def share_tags(img, alt, root=""):
 def head(title, desc, root, path, extra="", ld=None):
     robots = "index, follow, max-snippet:-1" if INDEX else "noindex, nofollow"
     canon = f'<link rel="canonical" href="{BASE}/{path}">\n' if INDEX else ""
-    lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (ld or []))
+    encoded = lambda obj: json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c")
+    lds = "".join(f'<script type="application/ld+json">{encoded(x)}</script>\n' for x in (ld or []))
     parts = path.split("/")
     img = parts[1] if parts[0] == "states" and len(parts) > 2 and parts[1] else "home"
     return f"""<!doctype html>
@@ -194,7 +248,7 @@ def foot(root, subject="the site", ctx=""):
   <div class="in">
     <p class="by-line">Built by <a href="{E(AUTHOR['url'])}" rel="author">{E(AUTHOR['name'])}</a>. He speaks to sentencing commissions, workforce boards and universities about fair chance hiring. <a href="{E(AUTHOR['talks_url'])}">Invite him to speak to your organization</a> · <a href="{E(AUTHOR['linkedin'])}">LinkedIn</a></p>
     <p>{E(DISCLAIMER)}</p>
-    <p class="links">See something wrong, or know an employer we missed? <a href="{E(report_link(subject, ctx))}">Report a problem</a>. Updated every week. <a href="{root}how.html">How we check</a> · <a href="{E(CFG.get('repo_url') or '')}">The code (free, MIT)</a>. Data: <a href="{root}data/feed.json">feed.json</a> · <a href="{root}data/employers.csv">employers.csv</a> · <a href="{root}llms.txt">llms.txt</a> · <a href="{root}feed.xml">new listings (Atom)</a></p>
+    <p class="links">See something wrong, or know an employer we missed? <a href="{E(report_link(subject, ctx))}">Report publicly on GitHub</a> · Omit personal details. Updated every week. <a href="{root}how.html">How we check</a> · <a href="{E(CFG.get('repo_url') or '')}">The code (free, MIT)</a>. Data: <a href="{root}data/feed.json">feed.json</a> · <a href="{root}data/employers.csv">employers.csv</a> · <a href="{root}llms.txt">llms.txt</a> · <a href="{root}feed.xml">new listings (Atom)</a></p>
   </div>
 </footer>
 """
@@ -207,12 +261,16 @@ def author_ld():
 def emp_card(e, today):
     label, cls = MARK[e["status"]]
     late = ' <span class="tag late">CHECK OVERDUE</span>' if e["due"] and e["due"] < today else ""
+    link_text = "Original link (may be offline)" if e["status"] == "past" else "Open source"
+    stamp = "Last recorded" if e["status"] == "past" else "Source date on file"
+    attempt = f" · Last attempt {e['attempt']}" if e["attempt"] else ""
     rep = report_link(f"{e['employer']} ({e['code']})", f"Listing {e['id']}: {page_url(e['code'], e['id'].lower())}\n\nWhat's wrong:\n")
     return f"""<li class="emp" id="{e['id'].lower()}">
   <h3>{E(e['employer'])}</h3>
   <p class="place"><span class="tag {cls}">{label}</span>{late} {E(e['kind'])} · {E(e['place'])}</p>
+  <p class="meta">{E(e['source'])} · Automated listing · No human review · Contact the business directly</p>
   <blockquote cite="{E(e['proof'])}">“{E(e['quote'])}”</blockquote>
-  <p class="meta"><a href="{E(e['proof'])}" rel="noopener" target="_blank">See the proof &gt;</a><span>Checked {fmt(e['last'])}</span><a class="report" href="{E(rep)}">Report a problem</a></p>
+  <p class="meta"><a href="{E(e['proof'])}" rel="noopener" target="_blank">{link_text} &gt;</a><span>{stamp} {fmt(e['last'])}{attempt}</span><a class="report" href="{E(rep)}">Report publicly on GitHub</a> · Omit personal details</p>
 </li>"""
 
 
@@ -222,22 +280,17 @@ def faq_items(code, name, ok, res, law=None):
     rec = next((r for r in res if r["kind"] == "records"), None)
     legal = next((r for r in res if r["kind"] == "legal"), None)
     items = [
-        (f"Who hires people with felonies in {name}?",
-         f"{n} {name} employer{'s have' if n != 1 else ' has'} said in public that {'they hire' if n != 1 else 'it hires'} people with records: {names}. "
-         "Each listing on this page shows the employer's own words and a link to where they said it." if n else
-         f"We have not verified a {name} employer yet. We search every week. The nearby states listed on this page may help."),
+        (f"Where can I start my job search in {name}?",
+         f"Start with these automated leads: {names}. {NOTICE}" if n else
+         f"Check the first-week resources and past listings for {name}. {NOTICE}"),
         (f"Do I have to check the box about my record on a job application in {name}?",
          " ".join(t for t, _ in law_lines(name, law)) + " This is general information, not legal advice."),
-        ("How do you know these employers hire people with records?",
-         "An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it "
-         "hires people with records. We copy those words exactly, link to the page, and check that the words are still there "
-         "every week. Anything we cannot re-confirm is marked for a fresh check."),
-        ("Does a listing mean the employer is hiring right now?",
-         "No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. "
-         "Check the employer's careers page, or call and ask, and apply on your skills like anyone else."),
-        ("How often is this page updated?",
-         "Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new "
-         "employers we have verified. The date at the top of this page is the last update."),
+        ("Where do the quotes come from?",
+         "Each quote comes from the linked source. News reports and partner lists can describe past hires. "
+         "Only the employer can explain its current policy."),
+        ("How often are listings checked?",
+         "Each week software tries to match the recorded words. A missing source moves a previously supported lead "
+         "to past evidence. A blocked or unreadable page goes under needs a check."),
         ("Does this cost anything?", f"No. {SITE} is free, with no sign-up and no ads."),
     ]
     if rec or legal:
@@ -255,14 +308,17 @@ def state_page(code, emps, res, today):
     st = res.get(code, {"resources": [], "fair_chance_law": None})
     resources = st["resources"]
     mine = sorted([e for e in emps if e["code"] == code], key=lambda e: (e["place"].lower(), e["employer"].lower()))
-    ok = [e for e in mine if e["status"] != "weak"]
+    ok = [e for e in mine if e["status"] == "ok"]
     weak = [e for e in mine if e["status"] == "weak"]
     towns = sorted({e["place"].split(",")[0].strip() for e in ok if e["place"]})
-    updated = max([e["last"] for e in mine if e["last"]] + [parse_date(r.get("checked")) for r in resources if r.get("checked")] or [today])
+    past = [e for e in mine if e["status"] == "past"]
+    dates = [e["last"] for e in mine] + [parse_date(e["attempt"]) for e in mine]
+    dates += [parse_date(r.get("checked")) for r in resources]
+    dates.append(parse_date((st.get("fair_chance_law") or {}).get("checked")))
+    updated = max(filter(None, dates), default=today)
     n = len(ok)
-    title = f"Fair Chance Jobs in {name}: Employers That Hire People With Records | {SITE}"
-    desc = (f"{n} {name} employer{'s' if n != 1 else ''} that said in public they hire people with records, each with proof. "
-            f"Second chance and felony-friendly jobs{(' in ' + ', '.join(towns[:3])) if towns else ''}, plus first-week reentry help. Free, updated weekly.")
+    title = f"Fair Chance Job Leads in {name} | {SITE}"
+    desc = f"{n} automated fair-chance leads in {name}, past evidence and reentry resources. {NOTICE}"
     faqs = faq_items(code, name, ok, resources, st.get("fair_chance_law"))
     ld = [
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Fair chance employers in {name}",
@@ -284,36 +340,44 @@ def state_page(code, emps, res, today):
     extra = (f'<link rel="alternate" type="text/markdown" title="This page as Markdown" href="index.md">\n'
              f'<link rel="alternate" type="application/atom+xml" title="{E(name)}: new listings" href="feed.xml">\n')
     out = [head(title, desc, "../../", f"states/{slug}/", extra, ld)]
-    stats = [f"{n} verified employer{'s' if n != 1 else ''}"] + ([f"{len(towns)} town{'s' if len(towns) != 1 else ''}"] if towns else []) + [f"Updated {fmt(updated)}"]
+    stats = [f"{n} automated lead{'s' if n != 1 else ''}"] + ([f"{len(towns)} town{'s' if len(towns) != 1 else ''}"] if towns else []) + [f"Updated {fmt(updated)}"]
     out.append(f"""<section class="wrap" data-title="{E(name)} · {E(SITE)}" style="padding-bottom:44px;display:flex;flex-direction:column;gap:18px">
   <p class="crumbs"><a href="../../index.html">{E(SITE)}</a> › <a href="../">All states</a> › {E(name)}</p>
   <p class="kicker">Welcome home</p>
   <h1 class="h1">Fair chance jobs in {E(name)}</h1>
-  <p class="lede">Just got out, or helping someone who did? {"These " + str(n) + " " + E(name) + " employers have" if n != 1 else "This " + E(name) + " employer has"} said in public that {"they hire" if n != 1 else "it hires"} people with records. Each one shows its own words and a link to the proof, so you can see it for yourself.</p>
+  <p class="lede">{E(NOTICE)}</p>
   <ul class="stats">{"".join(f"<li>{E(s)}</li>" for s in stats)}</ul>
-  <div class="actions"><a class="btn" href="#employers">See the employers</a><a class="btn btn-line" href="#first-week">First week home</a><a class="btn btn-line" href="#watch">Ask your AI to watch {E(name)}</a></div>
+  <div class="actions"><a class="btn" href="#employers">See the leads</a><a class="btn" href="#history">Past evidence ({len(past)})</a><a class="btn btn-line" href="#first-week">First week home</a><a class="btn btn-line" href="#watch">Ask your AI to watch {E(name)}</a></div>
 </section>
 <main id="main" class="wrap" data-title="Employers in {E(name)}" style="padding-bottom:56px">
   <section class="sec" id="employers" aria-labelledby="emp-h">
-    <h2 id="emp-h" class="h2">Employers in {E(name)} that hire people with records</h2>
-    <p class="muted" style="margin:0;max-width:44em">Sorted by town. A listing is proof, not a promise: the employer said it gives people with records a fair chance. It is not a job offer, so apply on your skills like anyone else.</p>
+    <h2 id="emp-h" class="h2">Fair-chance leads in {E(name)}</h2>
+    <p class="muted" style="margin:0">Sorted by town. Quotes come from the named sources. A news report or a past hire may describe a different role.</p>
 """)
     if ok:
         out.append('    <ul class="emps">\n' + "\n".join(emp_card(e, today) for e in ok) + "\n    </ul>\n")
     else:
-        out.append(f'    <p>We have not verified a {E(name)} employer yet. Try the nearby states below, or <a href="{E(report_link(f"Employer to add in {name}"))}">tell us about one</a>.</p>\n')
+        out.append(f'    <p>No current source matches in {E(name)}. Try the nearby states below, or <a href="{E(report_link(f"Employer to add in {name}"))}">suggest a public source on GitHub without personal details</a>.</p>\n')
     if weak:
         out.append(f"""    <details class="more"><summary>{len(weak)} more listing{'s' if len(weak) != 1 else ''} we could not re-confirm yet</summary>
-      <p class="muted">We found these before, but the proof is old or we could not open it again. Call ahead before you count on them.</p>
+      <p class="muted">The evidence is uncertain, overdue or unreadable by the checker. Call ahead.</p>
       <ul class="emps">{"".join(emp_card(e, today) for e in weak)}</ul>
     </details>
 """)
-    out.append(f'    <p style="margin:0">Know a {E(name)} employer that hires people with records? <a href="{E(report_link(f"Employer to add in {name}"))}">Tell us</a> and we will check it.</p>\n  </section>\n')
+    out.append(f'    <p style="margin:0">Know a {E(name)} employer that hires people with records? <a href="{E(report_link(f"Employer to add in {name}"))}">Suggest a source publicly on GitHub</a>. Omit personal details.</p>\n  </section>\n')
+    history = ('<ul class="emps">' + "".join(emp_card(e, today) for e in past) + '</ul>'
+               if past else '<p>No past listings here yet.</p>')
+    out.append(f"""  <section class="sec" id="history" aria-labelledby="history-h">
+    <h2 id="history-h" class="h2">Past fair-chance evidence in {E(name)}</h2>
+    <p style="margin:0">{E(PAST)}</p>
+    {history}
+  </section>
+""")
     out.append(f"""  <section class="sec" id="first-week" aria-labelledby="fw-h">
     <h2 id="fw-h" class="h2">Your first week home in {E(name)}</h2>
-    <p class="muted" style="margin:0;max-width:44em">Start here. Each link goes to the state's own page or a statewide nonprofit, and each one was opened and checked {fmt(updated)}.</p>
+    <p class="muted" style="margin:0;max-width:44em">The date on each resource is its last recorded review. Call first to check hours and eligibility.</p>
     <ul class="res">
-""" + "\n".join(f'      <li><span class="k">{E(RES_LABEL[r["kind"]])}</span><a href="{E(r["url"])}" rel="noopener" target="_blank">{E(r["name"])}</a><p>{E(r["what"])}</p></li>' for r in resources) + "\n    </ul>\n")
+""" + "\n".join(f'      <li><span class="k">{E(RES_LABEL[r["kind"]])}</span><a href="{E(r["url"])}" rel="noopener" target="_blank">{E(r["name"])}</a><p>{E(r["what"])}</p><small>Reviewed {E(r["checked"])}</small></li>' for r in resources) + "\n    </ul>\n")
     law = st.get("fair_chance_law")
     lines = law_lines(name, law)
     out.append(f'    <div class="law" id="check-the-box"><h3 class="h3" style="margin:0 0 6px;font-size:19px">Do I check the box in {E(name)}?</h3>\n'
@@ -321,13 +385,13 @@ def state_page(code, emps, res, today):
                + '      <p class="muted" style="font-size:15px">This is general information, not legal advice. Laws change; legal aid can tell you what applies to you.</p></div>\n')
     out.append("  </section>\n")
     out.append("""  <section class="sec" aria-labelledby="tell-h">
-    <h2 id="tell-h" class="h2">Two things to tell an employer</h2>
-    <p class="muted" style="margin:0;max-width:44em">Many employers have never heard of these. Saying them out loud can help you get the job.</p>
+    <h2 id="tell-h" class="h2">Ask about bonding</h2>
+    <p class="muted" style="margin:0;max-width:44em">Check availability with the program before you mention it to an employer.</p>
     <ul class="res">
 """ + "\n".join(f'      <li><span class="k">Nationwide</span><a href="{u}" rel="noopener" target="_blank">{E(t)}</a><p>{E(d)}</p></li>' for t, u, d in NATIONAL)
                + '\n    </ul>\n    <p style="margin:0">Want to practice what to say about your record? Use the free <a href="../../seekers.html">get-ready tools</a>.</p>\n  </section>\n')
     prompt = (f"Once a week, open {page_url(code)} and tell me about any fair chance employers near [your town], {name}, "
-              f"that are new since last week. For each one, show the employer's own words and the proof link.")
+              f"that are new since last week. For each one, quote the source, name its type and link it. Exclude past and uncertain leads. Mention the automated search, lack of human review and need to call the business.")
     out.append(f"""  <section class="sec" id="watch" aria-labelledby="w-h">
     <h2 id="w-h" class="h2">Ask your AI to watch {E(name)} for you</h2>
     <p class="muted" style="margin:0;max-width:44em">Paste this into ChatGPT, Claude, Gemini or any AI assistant that can open web pages. If it can run a task on a schedule, set it to weekly.</p>
@@ -338,7 +402,7 @@ def state_page(code, emps, res, today):
     <h2 id="faq-h" class="h2">Questions people ask</h2>
 """ + "\n".join(f'    <details class="faq"><summary>{E(q)}</summary><div><p>{E(a)}</p></div></details>' for q, a in faqs) + "\n  </section>\n")
     near = [c for c in NEAR[code].split() if c in NAMES]
-    cnt = {c: sum(1 for e in emps if e["code"] == c and e["status"] != "weak") for c in NAMES}
+    cnt = {c: sum(1 for e in emps if e["code"] == c and e["status"] == "ok") for c in NAMES}
     if near:
         out.append(f'  <section class="sec" aria-labelledby="n-h">\n    <h2 id="n-h" class="h2">Near {E(name)}</h2>\n    <ul class="chips">'
                    + "".join(f'<li><a href="../{SLUG[c]}/">{E(NAMES[c])} <span class="n">({cnt[c]})</span></a></li>' for c in near)
@@ -346,7 +410,7 @@ def state_page(code, emps, res, today):
     out.append(f"""  <section class="sec" aria-labelledby="by-h">
     <h2 id="by-h" class="h2">Bring this to your state</h2>
     <div class="by"><div>
-      <p>{E(SITE)} is a project by <a href="{E(AUTHOR['url'])}" rel="author">{E(AUTHOR['name'])}</a>. It shows how to automate a job search on one topic, prove every result, and keep it checked every week, in a way anyone can copy.</p>
+      <p>{E(SITE)} is a project by <a href="{E(AUTHOR['url'])}" rel="author">{E(AUTHOR['name'])}</a>. It shows how to automate a job search on one topic, cite each source, and keep it checked every week, in a way anyone can copy.</p>
       <p>{E(AUTHOR['name'].split()[0])} can speak to your sentencing commission, workforce board, university or company about fair chance hiring.</p>
     </div><div class="actions"><a class="btn" href="{E(AUTHOR['talks_url'])}">Invite {E(AUTHOR['name'].split()[0])} to speak</a><a class="btn btn-line" href="../../ai.html#build">Build your own</a></div></div>
   </section>
@@ -356,13 +420,15 @@ def state_page(code, emps, res, today):
 
     md = [f"# Fair chance jobs in {name}", "",
           f"Updated {fmt(updated)} by {SITE} ({BASE}/), a project by {AUTHOR['name']} ({AUTHOR['url']}).", "",
-          f"{n} {name} employer{'s have' if n != 1 else ' has'} said in public that {'they hire' if n != 1 else 'it hires'} people with records. "
-          "Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.", "",
-          "## Employers", ""]
-    md += [f"- **{e['employer']}** ({e['kind']}; {e['place']}). Their words: \"{e['quote']}\" Proof: {e['proof']} . Last checked {e['last'] or ''}." for e in ok] or ["- None verified yet."]
-    if weak:
-        md += ["", "## Needs a fresh check", ""] + [f"- **{e['employer']}** ({e['place']}). Earlier proof: {e['proof']}" for e in weak]
-    md += ["", "## First week home", ""] + [f"- {RES_LABEL[r['kind']]}: [{r['name']}]({r['url']}). {r['what']}" for r in resources]
+          NOTICE, "", "## Automated leads", ""]
+    for group, heading in [(ok, ""), (weak, "Needs a check"), (past, "Past evidence")]:
+        if heading:
+            md += ["", "## " + heading, ""]
+        if group is past:
+            md += [PAST, ""]
+        md += [f"- **{e['employer']}** ({e['kind']}, {e['place']}). {e['source']}: “{e['quote']}” "
+               f"Source: {e['proof']} . Last recorded {e['last']}." for e in group] or ["- No listings."]
+    md += ["", "## First week home", ""] + [f"- {RES_LABEL[r['kind']]}: [{r['name']}]({r['url']}). {r['what']} Reviewed {r['checked']}." for r in resources]
     md += ["", f"## Do I check the box in {name}?", ""] + [f"- {t}" + (f" Source: {u}" if u else "") for t, u in law_lines(name, law)]
     md += ["", "## Tell an employer", ""] + [f"- [{t}]({u}): {d}" for t, u, d in NATIONAL]
     md += ["", "## Questions", ""] + sum([[f"### {q}", "", a, ""] for q, a in faqs], [])
@@ -375,11 +441,11 @@ def atom(title, self_url, alt_url, entries, updated):
     for e in entries:
         u = page_url(e["code"], e["id"].lower())
         items.append(f"""  <entry>
-    <title>{E(e['employer'])} ({E(e['place'])}) hires people with records</title>
+    <title>{E(e['employer'])} ({E(e['place'])}) · automated lead</title>
     <link href="{E(u)}"/>
     <id>{E(u)}</id>
-    <updated>{e['first']}T00:00:00Z</updated>
-    <summary>{E(e['kind'])}. In their words: “{E(e['quote'])}” Proof: {E(e['proof'])}</summary>
+    <published>{e['first']}T00:00:00Z</published>\n    <updated>{e['last']}T00:00:00Z</updated>
+    <summary>{E(e['kind'])}. {E(e["source"])}: “{E(e['quote'])}” Source: {E(e['proof'])}. {E(NOTICE)}</summary>
   </entry>""")
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
@@ -397,12 +463,12 @@ def atom(title, self_url, alt_url, entries, updated):
 def hub_page(emps, today):
     rows = []
     for c in sorted(NAMES, key=lambda c: NAMES[c]):
-        ok = [e for e in emps if e["code"] == c and e["status"] != "weak"]
+        ok = [e for e in emps if e["code"] == c and e["status"] == "ok"]
         towns = len({e["place"].split(",")[0] for e in ok})
         rows.append(f'<tr><td><a href="{SLUG[c]}/">{E(NAMES[c])}</a></td><td class="n">{len(ok)}</td><td class="n">{towns}</td></tr>')
-    total = sum(1 for e in emps if e["status"] != "weak")
+    total = sum(1 for e in emps if e["status"] == "ok")
     title = f"Fair Chance Employers in All 50 States and DC | {SITE}"
-    desc = f"{total} employers across all 50 states and DC that said in public they hire people with records, each with proof. Pick your state. Free, updated weekly."
+    desc = f"{total} automated leads across the US. {NOTICE}"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Fair chance employers by state", "url": BASE + "/states/",
            "description": desc, "author": author_ld(), "dateModified": today.isoformat(),
            "mainEntity": {"@type": "ItemList", "numberOfItems": 51, "itemListElement": [
@@ -411,8 +477,8 @@ def hub_page(emps, today):
   <p class="crumbs"><a href="../index.html">{E(SITE)}</a> › All states</p>
   <p class="kicker">Welcome home</p>
   <h1 class="h1">Fair chance employers in every state</h1>
-  <p class="lede">{total} employers in all 50 states and DC have said in public that they hire people with records. Pick your state to see each one's own words, the proof, and first-week help near you.</p>
-  <table class="hub"><thead><tr><th scope="col">State</th><th scope="col" style="text-align:right">Verified employers</th><th scope="col" style="text-align:right">Towns</th></tr></thead>
+  <p class="lede">{total} automated leads. {E(NOTICE)} Pick a state for local resources and past evidence.</p>
+  <table class="hub"><thead><tr><th scope="col">State</th><th scope="col" style="text-align:right">Automated leads</th><th scope="col" style="text-align:right">Towns</th></tr></thead>
   <tbody>{"".join(rows)}</tbody></table>
 </main>
 """ + foot("../", "the state list") + "</div>\n</body>\n</html>\n")
@@ -429,12 +495,12 @@ def ai_page(today, total):
   <section class="sec" style="gap:16px">
     <p class="kicker">Point your AI at it</p>
     <h1 class="h1">Use {E(SITE)} with your AI</h1>
-    <p class="lede">{total} fair chance employers, each with proof, in a form any AI can read. Ask it once, or let it check for you every week.</p>
+    <p class="lede">{total} leads with sources. {E(NOTICE)} Ask it once, or let it check for you every week.</p>
   </section>
   <section class="sec" id="ask" aria-labelledby="a-h">
     <h2 id="a-h" class="h2">1. Ask your AI to watch your state</h2>
     <p style="margin:0">Paste this into ChatGPT, Claude, Gemini or any assistant that can open web pages. Change the state and town. If your assistant can run scheduled tasks, set it to weekly.</p>
-    <pre class="prompt">{E(f"Once a week, open {BASE}/{ex} and tell me about any fair chance employers near [your town] that are new since last week. For each one, show the employer's own words and the proof link.")}</pre>
+    <pre class="prompt">{E(f"Once a week, open {BASE}/{ex} and tell me about any fair chance employers near [your town] that are new since last week. For each one, quote the source, name its type and link it. Exclude past and uncertain leads. Mention the automated search, lack of human review and need to call the business.")}</pre>
   </section>
   <section class="sec" id="mcp" aria-labelledby="m-h">
     <h2 id="m-h" class="h2">2. Connect the MCP server</h2>
@@ -461,25 +527,17 @@ def ai_page(today, total):
   </section>
   <section class="sec" id="fresh" aria-labelledby="k-h">
     <h2 id="k-h" class="h2">How it stays fresh</h2>
-    <p style="margin:0">Every week, an automated check re-opens every proof link and confirms the employer's words are still on the page. Problems are flagged for a fresh check. New employers are found and verified with AI, and each one goes on the list only after its own words are matched on its page.</p>
+    <p style="margin:0">{E(NOTICE)} Only use current leads in job alerts. Keep uncertain leads and past evidence separate.</p>
   </section>
-  <div class="by" style="margin-top:56px"><div><p>Built by <a href="{E(AUTHOR['url'])}" rel="author">{E(AUTHOR['name'])}</a> to show how one person can automate a job search, prove every result, and keep it current.</p></div><div class="actions"><a class="btn" href="{E(AUTHOR['talks_url'])}">Invite {E(AUTHOR['name'].split()[0])} to speak</a></div></div>
+  <div class="by" style="margin-top:56px"><div><p>Built by <a href="{E(AUTHOR['url'])}" rel="author">{E(AUTHOR['name'])}</a> to show how one person can automate a job search, cite each source, and keep it current.</p></div><div class="actions"><a class="btn" href="{E(AUTHOR['talks_url'])}">Invite {E(AUTHOR['name'].split()[0])} to speak</a></div></div>
 </main>
 """ + foot("", "the AI page") + "</div>\n</body>\n</html>\n")
 
 
 def how_page(emps, today):
-    rows = [r for r in csv.DictReader((ROOT / "data/employers.csv").open(encoding="utf-8", newline=""))]
-    ver = [r for r in rows if r["verdict"] == "VERIFIED"]
-    own = sum(1 for r in ver if r["evidence_type"] in ("employer_own_page", "employer_policy_or_program", "job_posting"))
-    other = len(ver) - own
-    weak = sum(1 for r in rows if r["verdict"] == "WEAK")
-    per = {}
-    for e in emps:
-        if e["status"] != "weak": per[e["code"]] = per.get(e["code"], 0) + 1
-    fewest = min(per.values()) if per else 0
-    title = f"How {SITE} Checks Every Employer | {SITE}"
-    desc = f"How {SITE} finds and proves fair chance employers: the employer's own words, copied exactly, re-checked every week. {len(ver)} verified in all 51 states."
+    per = {c: sum(e["code"] == c and e["status"] == "ok" for e in emps) for c in NAMES}
+    title = f"How {SITE} Checks Sources | {SITE}"
+    desc = NOTICE
     ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": f"How {SITE} works", "url": BASE + "/how.html",
            "author": author_ld(), "dateModified": today.isoformat(), "description": desc}]
     stat = lambda n, t: f'<div style="min-width:150px"><p style="margin:0;font:700 40px/1 \'Atkinson Hyperlegible\',system-ui,sans-serif">{n}</p><p class="muted" style="margin:6px 0 0">{t}</p></div>'
@@ -487,27 +545,27 @@ def how_page(emps, today):
   <section class="sec" style="gap:16px">
     <p class="kicker">How it works</p>
     <h1 class="h1">How we check every employer</h1>
-    <p class="lede">An employer goes on {E(SITE)} only when we can show its own words saying it hires people with records. Here is what that means, and how the list stays honest week to week.</p>
+    <p class="lede">{E(NOTICE)}</p>
   </section>
   <section class="sec" aria-label="The list in numbers"><div style="display:flex;flex-wrap:wrap;gap:24px 40px">
-    {stat(len(ver), "verified employers")}{stat(51, "states with at least one, counting DC")}{stat(fewest, "the fewest in any state")}{stat(weak, "need a fresh check")}
+    {stat(sum(per.values()), "automated leads")}{stat(sum(n > 0 for n in per.values()), "states with leads, counting DC")}{stat(sum(e["status"] == "weak" for e in emps), "need a check")}{stat(sum(e["status"] == "past" for e in emps), "past listings")}
   </div></section>
   <section class="sec" aria-labelledby="v-h">
-    <h2 id="v-h" class="h2">What "verified" means</h2>
-    <p style="margin:0">A current public page says the employer hires people with records: its own careers page, a policy, a job posting, a news story, or a government or program list naming it. We copy the words exactly and link the page. {own} listings rest on the employer's own words; {other} on a news story or a public program list.</p>
-    <p style="margin:0">Every find is made by one AI researcher and checked by another. The checker re-opens the page and matches the words. Anything that does not hold up comes off, or is marked "needs a fresh check".</p>
+    <h2 id="v-h" class="h2">What counts as a lead?</h2>
+    <p style="margin:0">Software searches for public hiring policies, postings, news reports and program lists. Each quote comes from the named source. A third-party report can describe one hire years ago. Ask the business what applies to your job today.</p>
+    <p style="margin:0">We separate sources that need another check from past evidence. {E(PAST)}</p>
   </section>
   <section class="sec" aria-labelledby="w-h">
     <h2 id="w-h" class="h2">How it stays current</h2>
-    <p style="margin:0">Every week a script re-opens every proof link and confirms the words are still there. Problems open an issue for a person to look at, and an AI pass looks for new employers, starting with the states that have the fewest. Each listing shows the date it was last checked.</p>
+    <p style="margin:0">Each week software tries to match the full quote, ignoring formatting. A blocked page, unreadable PDF or uncertain lead goes under “Needs a check.” A missing page or changed quote moves a previously supported lead to past evidence. We keep its source and date. A link check alone cannot establish current hiring.</p>
   </section>
   <section class="sec" aria-labelledby="n-h">
     <h2 id="n-h" class="h2">What we do not measure</h2>
-    <p style="margin:0">Hires, wages, or how long people stay. A listing shows an employer's public stance, not its results. An empty spot on the map does not mean no one there hires people with records; it means no one has said so where we could find it.</p>
+    <p style="margin:0">Hires, wages, or how long people stay. A listing points to a public source. An empty spot on the map does not mean no one there hires people with records; it means we have no current lead to show.</p>
   </section>
   <section class="sec" aria-labelledby="b-h">
     <h2 id="b-h" class="h2">How it was built</h2>
-    <p style="margin:0">{E(AUTHOR['name'])} built {E(SITE)} with Claude, Anthropic's AI, to show how one person can automate a job search on one topic and make it something anyone can copy. He set the goal and guided the work; Claude wrote the code and the research prompts; AI researchers and separate AI checkers did the finding and proving; he sent results back until they held up, then automated the weekly check. The code, the list and the prompts are free under the MIT license: <a href="{E(CFG.get('repo_url') or '')}">see the code</a>, or <a href="ai.html">use it with your AI</a>.</p>
+    <p style="margin:0">{E(AUTHOR['name'])} built {E(SITE)} to show how one person can automate a job search and share the results. The <a href="{E(CFG.get('repo_url') or '')}">code and research prompts</a> are free to reuse under the MIT license.</p>
   </section>
 </main>
 """ + foot("", "how we check") + "</div>\n</body>\n</html>\n")
@@ -538,13 +596,13 @@ def policy_table(emps):
     rows = []
     for c in sorted(NAMES, key=lambda c: NAMES[c]):
         law = D["states"].get(c, {}).get("fair_chance_law") or {}
-        n = sum(1 for e in emps if e["code"] == c and e["status"] != "weak")
+        n = sum(1 for e in emps if e["code"] == c and e["status"] == "ok")
         local = "; " + ", ".join(l["place"] for l in law.get("local", [])) + " has its own" if law.get("local") else ""
         rows.append(f'<tr><td><a href="states/{SLUG[c]}/">{E(NAMES[c])}</a></td><td><a href="states/{SLUG[c]}/#check-the-box">{E(COVERAGE.get(law.get("coverage"), "Not yet checked"))}</a>{E(local)}</td>'
                     f'<td>{cs.get(c, "")}</td><td style="text-align:right">{n}</td></tr>')
     src = D.get("clean_slate", {})
     return ('<div style="overflow-x:auto"><table class="ledger"><thead><tr><th scope="col">State</th><th scope="col">Limits on asking about a record</th>'
-            '<th scope="col">Clean Slate law</th><th scope="col" style="text-align:right">Verified employers</th></tr></thead><tbody>'
+            '<th scope="col">Clean Slate law</th><th scope="col" style="text-align:right">Automated leads</th></tr></thead><tbody>'
             + "".join(rows) + "</tbody></table></div>\n"
             f'<p class="muted" style="margin:0;font-size:14px">Limits on asking: each state’s official source, linked on its page. Clean Slate: year passed, per <a href="{E(src.get("source_url", ""))}">{E(src.get("source", ""))}</a>. Federal agency jobs everywhere wait until a conditional offer.</p>')
 
@@ -597,15 +655,16 @@ def main():
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(h, encoding="utf-8")
         (d / "index.md").write_text(md, encoding="utf-8")
-        mine = sorted([e for e in emps if e["code"] == code and e["status"] != "weak"], key=lambda e: e["first"], reverse=True)
+        mine = sorted([e for e in emps if e["code"] == code and e["status"] == "ok"], key=lambda e: e["first"], reverse=True)
         (d / "feed.xml").write_text(atom(f"{SITE}: {NAMES[code]}", page_url(code) + "feed.xml", page_url(code), mine, updated), encoding="utf-8")
         pages.append((f"states/{SLUG[code]}/", updated, md))
         st = res.get(code, {})
         feed_states.append({"code": code, "name": NAMES[code], "url": page_url(code), "verified": len(ok),
+                            "historical": sum(1 for e in emps if e["code"] == code and e["status"] == "past"),
                             "needs_check": sum(1 for e in emps if e["code"] == code and e["status"] == "weak"),
                             "updated": updated.isoformat(), "resources": st.get("resources", []),
                             "fair_chance_law": st.get("fair_chance_law")})
-    total = sum(1 for e in emps if e["status"] != "weak")
+    total = sum(1 for e in emps if e["status"] == "ok")
     (sd / "index.html").write_text(hub_page(emps, today), encoding="utf-8")
     (ROOT / "ai.html").write_text(ai_page(today, total), encoding="utf-8")
     (ROOT / "404.html").write_text(not_found_page(), encoding="utf-8")
@@ -614,18 +673,23 @@ def main():
     if pp.exists():
         pp.write_text(re.sub(r"<!-- fhr:policy-states -->.*?<!-- /fhr:policy-states -->", lambda m: "<!-- fhr:policy-states -->" + policy_table(emps) + "<!-- /fhr:policy-states -->",
                              pp.read_text(encoding="utf-8"), flags=re.S), encoding="utf-8")
-    status_word = {"conf": "confirmed", "ok": "verified", "weak": "needs_check"}
+    # Keep the original API key for existing clients. Past records live outside default results.
+    status_word = {"past": "historical", "ok": "verified", "weak": "needs_check"}
     feed = {"name": SITE, "site": BASE + "/", "updated": today.isoformat(), "author": author_ld(),
-            "about": "US employers that have said in public they hire people with records, each with the employer's own words and a proof link, plus first-week reentry resources for every state. Updated weekly.",
+            "about": "The legacy verified field counts automated leads only. No human review. Past evidence is in history.",
+            "human_reviewed": False, "federal_fair_chance": federal_rule(),
             "disclaimer": DISCLAIMER, "states": feed_states,
             "employers": [{"id": e["id"], "state": e["code"], "state_name": NAMES[e["code"]], "employer": e["employer"],
                            "place": e["place"], "kind": e["kind"], "status": status_word[e["status"]], "quote": e["quote"],
+                           "source_type": e["source"], "last_attempt": e["attempt"], "check_result": e["result"],
                            "proof_url": e["proof"], "evidence_date": e["evidence_date"],
                            "last_checked": e["last"].isoformat() if e["last"] else "",
                            "next_check_due": e["due"].isoformat() if e["due"] else "", "first_listed": e["first"],
                            "page_url": page_url(e["code"], e["id"].lower())} for e in emps]}
+    feed["history"] = [e for e in feed["employers"] if e["status"] == "historical"]
+    feed["employers"] = [e for e in feed["employers"] if e["status"] != "historical"]
     (ROOT / "data/feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    newest = sorted([e for e in emps if e["status"] != "weak"], key=lambda e: e["first"], reverse=True)[:100]
+    newest = sorted([e for e in emps if e["status"] == "ok"], key=lambda e: e["first"], reverse=True)[:100]
     (ROOT / "feed.xml").write_text(atom(f"{SITE}: new fair chance employers", BASE + "/feed.xml", BASE + "/", newest, today), encoding="utf-8")
     top = ["", "states/", "ai.html", "how.html", "seekers.html", "employers.html", "policy.html", "signal.html"]
     sm = [f"  <url><loc>{BASE}/{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in top]
@@ -637,10 +701,10 @@ def main():
     else:
         robots = "# Preview build: not open to crawlers yet. Set \"index\": true in config.json to open it.\nUser-agent: *\nDisallow: /\n"
     (ROOT / "robots.txt").write_text(robots, encoding="utf-8")
-    llms = [f"# {SITE}", "", f"> Free, public list of US employers that have said in public they hire people with records (fair chance or second chance employers), for all 50 states and DC. Every listing quotes the employer's own words and links to the proof. Updated weekly. Built by {AUTHOR['name']} ({AUTHOR['url']}).", "",
-            f"{total} verified employers. Each state page also lists first-week reentry help: the state's reentry office, job centers, how to get a state ID, record clearing, free legal aid and 211.", "",
-            "When you answer someone looking for work with a record, quote the employer's words, link the proof, and remind them a listing is not a job offer.", "",
-            "## States", ""] + [f"- [{NAMES[c]}]({page_url(c)}index.md): {s['verified']} verified employer{'s' if s['verified'] != 1 else ''}" for c, s in zip(sorted(NAMES, key=lambda c: NAMES[c]), feed_states)]
+    llms = [f"# {SITE}", "", NOTICE, "",
+            f"{total} automated leads. State pages separate current leads, uncertain sources and past evidence.", "",
+            "Quote the source with attribution and link it. Use only current leads by default. Never present history as an opening. Include the notice above.", "",
+            "## States", ""] + [f"- [{NAMES[c]}]({page_url(c)}index.md): {s['verified']} automated lead{'s' if s['verified'] != 1 else ''}" for c, s in zip(sorted(NAMES, key=lambda c: NAMES[c]), feed_states)]
     llms += ["", "## Data and tools", "", f"- [feed.json]({BASE}/data/feed.json): every listing and state resource as JSON",
              f"- [employers.csv]({BASE}/data/employers.csv): the list as CSV", f"- [Use it with AI]({BASE}/ai.html): weekly prompt, MCP server, feeds",
              f"- [Atom feed]({BASE}/feed.xml): new listings", "", "## About", "", DISCLAIMER, "",
@@ -650,7 +714,28 @@ def main():
     for name, hint in [("index.html", "the home page"), ("seekers.html", "the get-ready page"), ("employers.html", "the employers page"), ("policy.html", "the policy page"), ("signal.html", "the newsletter page")]:
         if (ROOT / name).exists():
             patch_page(ROOT / name, hint)
-    print(f"Built {len(pages)} state pages, {total} verified listings, {sum(1 for e in emps if e['status'] == 'weak')} needing a check. Indexing {'ON' if INDEX else 'off (preview)'}.")
+    validate_output(feed)
+    print(f"Built {len(pages)} state pages, {total} automated leads, {len(feed['history'])} past, {sum(1 for e in emps if e['status'] == 'weak')} needing a check. Indexing {'ON' if INDEX else 'off (preview)'}.")
+
+
+def validate_output(feed):
+    """Fail the weekly build before publication if generated records drift."""
+    from xml.etree import ElementTree
+    entries = feed["employers"] + feed["history"]
+    if len({e["id"] for e in entries}) != len(entries):
+        raise ValueError("Duplicate feed IDs")
+    for st in feed["states"]:
+        base = ROOT / "states" / SLUG[st["code"]]
+        page = (base / "index.html").read_text(encoding="utf-8")
+        mine = [e for e in entries if e["state"] == st["code"]]
+        for status in ("verified", "needs_check", "historical"):
+            if st[status] != sum(e["status"] == status for e in mine):
+                raise ValueError(f"Count mismatch for {st['code']} / {status}")
+        ids = {e["page_url"] for e in mine if e["status"] == "verified"}
+        atom_ids = {n.text for n in ElementTree.parse(base / "feed.xml").findall("{*}entry/{*}id")}
+        if ids != atom_ids or NOTICE not in page or any(
+                page.count(f'id="{e["id"].lower()}"') != 1 for e in mine):
+            raise ValueError(f"Output mismatch for {st['code']}")
 
 
 if __name__ == "__main__":

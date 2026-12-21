@@ -2,54 +2,58 @@
 
 Updated December 20, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
-3 Maine employers have said in public that they hire people with records. Each listing gives the employer's own words, copied exactly, and the page where they said it. A listing is proof, not a promise: it is not a job offer.
+Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-## Employers
+## Automated leads
 
-- **The Nonantum Resort** (resort hotel; Kennebunkport, ME). Their words: "We are incredibly proud to be an inclusive, second-chance employer." Proof: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last checked 2026-12-20.
-- **MaineWorks** (recovery and reentry employment nonprofit; Portland, ME). Their words: "provide meaningful employment opportunities for people in recovery from substance use disorder and reentry from jail and prison" Proof: https://legislature.maine.gov/testimony/resources/JUD20260108Walsh134106435403541207.pdf . Last checked 2026-12-19.
-- **Unlocked Labs** (software development; Portland, ME). Their words: "Unlocked Labs has employed both Cole and Preston as software engineers working remotely from Maine State Prison and Mountain View Correctional Center." Proof: https://www.maine.gov/corrections/node/323 . Last checked 2026-12-20.
+- **The Nonantum Resort** (resort hotel, Kennebunkport, ME). Employer page: “We are incredibly proud to be an inclusive, second-chance employer.” Source: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last recorded 2026-12-20.
+- **Unlocked Labs** (software development, Portland, ME). Government or program list: “Unlocked Labs has employed both Cole and Preston as software engineers working remotely from Maine State Prison and Mountain View Correctional Center.” Source: https://www.maine.gov/corrections/node/323 . Last recorded 2026-12-20.
+
+## Needs a check
+
+- **MaineWorks** (recovery and reentry employment nonprofit, Portland, ME). Government or program list: “provide meaningful employment opportunities for people in recovery from substance use disorder and reentry from jail and prison” Source: https://legislature.maine.gov/testimony/resources/JUD20260108Walsh134106435403541207.pdf . Last recorded 2026-12-19.
+
+## Past evidence
+
+These sources previously mentioned fair-chance hiring. The posting or wording is no longer available or has changed. That alone tells us nothing about the employer’s policy today. Contact the business directly.
+
+- No listings.
 
 ## First week home
 
-- Reentry help from the state: [Services for Successful Re-Entry | Department of Corrections](https://www.maine.gov/corrections/programs/reentry). Read how the Maine DOC starts release planning early and what services a person can get before and after release.
-- Find a job center: [Locations | Work Source Maine, Virtual CareerCenter](https://www.myworksourcemaine.gov/locations). Find a Maine CareerCenter near you for free job search and training help.
-- Get a state ID: [ID: Obtaining an Identification Card | SOS](https://www.maine.gov/sos/bmv/driver-licenses-and-ids/id). Read how to get a Maine state ID card, including the fee and the proof of Maine residency and U.S. legal presence required.
-- Clear or seal your record: [Sealing Your Criminal Record: State of Maine Judicial Branch](https://www.courts.maine.gov/help/criminal/sealing.html). Read which convictions can be sealed, the waiting periods, and how to file a motion to seal with the court.
-- Free legal help: [Pine Tree Legal Assistance](https://www.ptla.org/). Find free civil legal help and self-help forms; this group does not take criminal cases.
-- 211: local help: [211 Maine | Services Directory & Assistance Programs](https://211maine.org/). Call 211, text your zip code to 898-211, or search the directory to find local services.
+- Reentry help from the state: [Services for Successful Re-Entry | Department of Corrections](https://www.maine.gov/corrections/programs/reentry). Read how the Maine DOC starts release planning early and what services a person can get before and after release. Reviewed 2026-12-19.
+- Find a job center: [Locations | Work Source Maine, Virtual CareerCenter](https://www.myworksourcemaine.gov/locations). Find a Maine CareerCenter near you for free job search and training help. Reviewed 2026-12-19.
+- Get a state ID: [ID: Obtaining an Identification Card | SOS](https://www.maine.gov/sos/bmv/driver-licenses-and-ids/id). Read how to get a Maine state ID card, including the fee and the proof of Maine residency and U.S. legal presence required. Reviewed 2026-12-19.
+- Clear or seal your record: [Sealing Your Criminal Record: State of Maine Judicial Branch](https://www.courts.maine.gov/help/criminal/sealing.html). Read which convictions can be sealed, the waiting periods, and how to file a motion to seal with the court. Reviewed 2026-12-19.
+- Free legal help: [Pine Tree Legal Assistance](https://www.ptla.org/). Find free civil legal help and self-help forms; this group does not take criminal cases. Reviewed 2026-12-19.
+- 211: local help: [211 Maine | Services Directory & Assistance Programs](https://211maine.org/). Call 211, text your zip code to 898-211, or search the directory to find local services. Reviewed 2026-12-19.
 
 ## Do I check the box in Maine?
 
 - Maine's Fair Chance in Employment law covers private employers and local governments, and a separate law covers state government jobs. Employers cannot ask about criminal history on the first application, but can ask during an interview or once the person is found otherwise qualified. Source: https://legislature.maine.gov/statutes/26/title26sec600-A.html
-- Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
+- Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. Source: https://www.opm.gov/chcoc/transmittals/2023/Fair%20Chance%20Memo%20with%20Attachments.pdf
 
 ## Tell an employer
 
-- [Work Opportunity Tax Credit](https://www.dol.gov/agencies/eta/wotc): A federal tax credit employers can claim for hiring someone within a year of a felony conviction or release from prison. The employer files the paperwork within 28 days of your start date.
-- [Federal Bonding Program](https://bonds4jobs.com/): Free bonds that cover an employer for the first six months after hiring someone with a record. It costs you and the employer nothing.
+- [Federal Bonding Program](https://bonds4jobs.com/): Ask your local workforce office whether a free fidelity bond is available for this job and how to apply.
 
 ## Questions
 
-### Who hires people with felonies in Maine?
+### Where can I start my job search in Maine?
 
-3 Maine employers have said in public that they hire people with records: The Nonantum Resort, MaineWorks, Unlocked Labs. Each listing on this page shows the employer's own words and a link to where they said it.
+Start with these automated leads: The Nonantum Resort, Unlocked Labs. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Maine?
 
-Maine's Fair Chance in Employment law covers private employers and local governments, and a separate law covers state government jobs. Employers cannot ask about criminal history on the first application, but can ask during an interview or once the person is found otherwise qualified. Federal jobs anywhere: federal agencies, and contractors who hire for them, cannot ask about criminal history until after a conditional job offer, under the Fair Chance to Compete for Jobs Act. This is general information, not legal advice.
+Maine's Fair Chance in Employment law covers private employers and local governments, and a separate law covers state government jobs. Employers cannot ask about criminal history on the first application, but can ask during an interview or once the person is found otherwise qualified. Federal jobs anywhere: with exceptions, federal agencies and contractors acting for them must wait until a conditional offer to ask applicants for federal employment about criminal history. Check the agency’s rules. This is general information, not legal advice.
 
-### How do you know these employers hire people with records?
+### Where do the quotes come from?
 
-An employer goes on the list only after we find its own words, on its own site or a trusted public page, saying it hires people with records. We copy those words exactly, link to the page, and check that the words are still there every week. Anything we cannot re-confirm is marked for a fresh check.
+Each quote comes from the linked source. News reports and partner lists can describe past hires. Only the employer can explain its current policy.
 
-### Does a listing mean the employer is hiring right now?
+### How often are listings checked?
 
-No. A listing means the employer gives people with records a fair chance. It does not mean there is an opening today. Check the employer's careers page, or call and ask, and apply on your skills like anyone else.
-
-### How often is this page updated?
-
-Every week. Each week we re-open every proof link, confirm the employer's words are still there, and add new employers we have verified. The date at the top of this page is the last update.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence. A blocked or unreadable page goes under needs a check.
 
 ### Does this cost anything?
 
@@ -61,6 +65,6 @@ Some records can be sealed or cleared, depending on the case and the state's rul
 
 ## About
 
-Fair Hire Radar is an independent project and is not legal advice. A listing means an employer has said in public that it hires people with records. It is not an endorsement, a job offer, or a promise of a job, and it does not mean the employer is hiring today. Employers, programs and laws change, so check with the employer, the agency or a lawyer before you rely on anything here. Links to other sites are there to help you; we do not run those sites.
+Fair Hire Radar is independent. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location. Sources can change or be wrong. For legal questions, confirm the rules with the agency or a lawyer. This is general information only.
 
 Jarret Orcutt can speak to your sentencing commission, workforce board, university or company about fair chance hiring: https://jarretaorcutt.github.io/talks/

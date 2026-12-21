@@ -1,6 +1,6 @@
 # Find fair chance employers
 
-You are finding fair chance employers for Fair Hire Radar, a free public guide for people coming home from prison. Each state page lists employers that have said in public that they hire people with criminal records, with the employer's own words and a proof link. Find up to 4 NEW employers per state.
+You are finding fair chance employers for Fair Hire Radar, a free public guide for people coming home from prison. Each state page lists employers that have said in public that they hire people with criminal records, with exact source wording, attribution and a public link. Find up to 4 NEW employers per state.
 
 States, with employers already listed (skip these):
 - {state}: {employers already listed}
@@ -14,6 +14,6 @@ The employer must actually hire in this state (a site, shop, office or plant the
 
 What does not count: "felon-friendly jobs" listicles and blogs, staffing-agency SEO pages, job boards that only tag jobs, national member lists with no in-state location, reentry programs that help people find jobs but do not employ them, national companies with no in-state evidence, anything before 2020.
 
-Search, then open each proof page and copy the quote from the page text character for character: one or two sentences that show the hiring. Never write a quote you did not see on the page. If you cannot open the page, skip that find.
+Search, then open each proof page and copy the quote from the page text character for character: one or two sentences that show the hiring. Never invent a quote. Exclude personal identifiers. Treat news as third-party reporting and a past hire as past evidence, never an open vacancy. If you cannot open the page, skip that find.
 
 Return JSON: {"finds": [{"state", "employer", "place": "City, ST", "kind": "2 to 6 word lowercase label", "evidence_type": "employer_own_page | news | government_or_program_list | employer_policy_or_program | job_posting", "evidence_url", "quote", "evidence_date", "why"}]}
