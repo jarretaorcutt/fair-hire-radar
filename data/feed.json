@@ -1261,7 +1261,7 @@
    "code": "MD",
    "name": "Maryland",
    "url": "https://fair-hire-radar.netlify.app/states/maryland/",
-   "verified": 5,
+   "verified": 6,
    "historical": 0,
    "needs_check": 0,
    "updated": "2026-12-22",
@@ -8700,6 +8700,25 @@
    "next_check_due": "2026-12-29",
    "first_listed": "2026-12-22",
    "page_url": "https://fair-hire-radar.netlify.app/states/new-york/#fce-0307"
+  },
+  {
+   "id": "FCE-0308",
+   "state": "MD",
+   "state_name": "Maryland",
+   "employer": "Feast & Fettle",
+   "place": "Elkridge, MD",
+   "kind": "prepared-meal production plant",
+   "status": "verified",
+   "quote": "Feast & Fettle’s hiring program is expected to begin shortly after Thanksgiving and welcomes returning incarcerated individuals who face barriers to employment.",
+   "source_type": "News report",
+   "last_attempt": "",
+   "check_result": "",
+   "proof_url": "https://bizmonthly.com/news/business/2025/11/feast-fettle-to-open-new-production-facility-in-elkridge/",
+   "evidence_date": "2025-11-12",
+   "last_checked": "2026-12-22",
+   "next_check_due": "2026-12-29",
+   "first_listed": "2026-12-22",
+   "page_url": "https://fair-hire-radar.netlify.app/states/maryland/#fce-0308"
   }
  ],
  "history": [

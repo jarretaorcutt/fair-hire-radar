@@ -2,7 +2,7 @@
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-273 automated leads. State pages separate current leads, uncertain sources and past evidence.
+274 automated leads. State pages separate current leads, uncertain sources and past evidence.
 
 Quote the source with attribution and link it. Use only current leads by default. Never present history as an opening. Include the notice above.
 
@@ -28,7 +28,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 7 automated leads
 - [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 6 automated leads
 - [Maine](https://fair-hire-radar.netlify.app/states/maine/index.md): 3 automated leads
-- [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 5 automated leads
+- [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 6 automated leads
 - [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 8 automated leads
 - [Michigan](https://fair-hire-radar.netlify.app/states/michigan/index.md): 6 automated leads
 - [Minnesota](https://fair-hire-radar.netlify.app/states/minnesota/index.md): 5 automated leads

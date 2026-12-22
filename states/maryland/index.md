@@ -11,6 +11,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Roca, Inc. (Roca Baltimore)** (violence prevention nonprofit, Baltimore, MD). News report: “Roca leaders said their best candidates come from communities like those they serve. They value lived experience as much as formal credentials and have hired formerly incarcerated individuals” Source: https://www.thebanner.com/community/local-news/roca-baltimore-violence-prevention-program-PGSLEJE4ONHT5FYINMYZQVSLVI/ . Last recorded 2026-12-22.
 - **Second Chance, Inc.** (architectural salvage, Baltimore, MD). Employer page: “We are proud to provide background-friendly employment to those who need it most.” Source: https://secondchanceinc.org/news/renewing-the-past-the-second-chance-inc-guide-to-architectural-salvage/ . Last recorded 2026-12-22.
 - **Howard EcoWorks** (environmental conservation crews, Columbia, MD). Employer policy or program: “Consistent with our workforce-development mission, we also do not discriminate on the basis of socioeconomic status or prior justice involvement.” Source: https://www.howardecoworks.org/senior-conservation-crew-leader . Last recorded 2026-12-22.
+- **Feast & Fettle** (prepared-meal production plant, Elkridge, MD). News report: “Feast & Fettle’s hiring program is expected to begin shortly after Thanksgiving and welcomes returning incarcerated individuals who face barriers to employment.” Source: https://bizmonthly.com/news/business/2025/11/feast-fettle-to-open-new-production-facility-in-elkridge/ . Last recorded 2026-12-22.
 
 ## Needs a check
 
@@ -44,7 +45,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Maryland?
 
-Start with these automated leads: Flagger Force, Johns Hopkins University, Roca, Inc. (Roca Baltimore), Second Chance, Inc., Howard EcoWorks. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Flagger Force, Johns Hopkins University, Roca, Inc. (Roca Baltimore), Second Chance, Inc., Howard EcoWorks, Feast & Fettle. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Maryland?
 
