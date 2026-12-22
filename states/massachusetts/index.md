@@ -13,10 +13,11 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **The Doggy Port** (pet grooming, East Boston, MA). Government or program list: “Successful program graduates will be placed roles as entry-level professional pet groomers, mobile pet groomers, and grooming business/customer service associates at The Doggy Port and Happy Tails.” Source: https://commcorp.org/press-releases/healey-driscoll-administration-awards-2.25-million-to-connect-returning-citizens-with-jobs-and-career-training . Last recorded 2026-12-21.
 - **UTEC** (youth development nonprofit, Lowell, MA). Employer page: “UTEC's target population is young people ages 17-25 in Lowell, Lawrence, and Haverhill, MA, who are out of school and have histories of gang involvement or incarceration.” Source: https://utecinc.org/our-young-adults/ . Last recorded 2026-12-21.
 - **Wash Cycle Laundry** (commercial laundry, Lynn, MA). Employer page: “We hire people overcoming incarceration, homelessness, and other barriers to work.” Source: https://washcyclelaundry.com/careers/ . Last recorded 2026-12-21.
+- **Hampden County Sheriff's Workforce Initiative** (county sheriff workforce program, Springfield, MA). Government or program list: “prioritizes formerly incarcerated, homeless, or chronically unemployed job seekers in Springfield” Source: https://www.mass.gov/info-details/community-empowerment-and-reinvestment-grant-awards . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **Hampden County Sheriff's Workforce Initiative** (county sheriff workforce program, Springfield, MA). Government or program list: “prioritizes formerly incarcerated, homeless, or chronically unemployed job seekers in Springfield” Source: https://www.mass.gov/info-details/community-empowerment-and-reinvestment-grant-awards . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -58,7 +59,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

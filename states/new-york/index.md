@@ -8,11 +8,16 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 - **Nuthatch** (employer, , NY). Employer page: “to employ NYC residents who are often overlooked due to inexperience or criminal record” Source: https://nuthatchlocal.com/pages/community-impact . Last recorded 2026-12-21.
 - **Osborne Association** (reentry nonprofit and janitorial services, , NY). Employer page: “eligible for employment through JMS regardless of how long ago they were released from incarceration” Source: https://www.osborneny.org/our-services/janitorial-maintenance-services . Last recorded 2026-12-21.
+- **Center for Employment Opportunities (CEO) - Albany** (reentry employment nonprofit, Albany, NY). Government or program list: “After our participants complete our orientation class, CEO hires and provides them with immediate employment” Source: https://nyassembly.gov/write/upload/publichearing/001504/006508.pdf . Last recorded 2026-12-21.
+- **Center for Employment Opportunities (CEO) - Buffalo** (reentry employment nonprofit, Buffalo, NY). Government or program list: “After our participants complete our orientation class, CEO hires and provides them with immediate employment” Source: https://nyassembly.gov/write/upload/publichearing/001504/006508.pdf . Last recorded 2026-12-21.
 - **Drive Change Foods (Drive Change NYC)** (food business, New York City (Brooklyn), NY). Employer page: “providing meaningful employment and professional development for young people impacted by the justice system” Source: https://www.linkedin.com/posts/drive-change-inc_brooklyn-newyork-drivechange-activity-7424128479492829185-Plsw . Last recorded 2026-12-21.
 - **The Fortune Society** (reentry nonprofit, New York City (Long Island City, Queens), NY). Employer page: “approximately half of our staff who have criminal justice histories” Source: https://fortunesociety.org/careers/ . Last recorded 2026-12-21.
 - **The Fortune Society** (reentry nonprofit, New York City (Manhattan), NY). Employer page: “approximately half of our staff who have criminal justice histories” Source: https://fortunesociety.org/careers/ . Last recorded 2026-12-21.
 - **CASES** (reentry and employment nonprofit, New York City, NY). Employer page: “CASES actively recruits, hires, and encourages justice and system impacted individuals who may have prior involvement in the criminal legal system to apply.” Source: https://www.cases.org/join-us/ . Last recorded 2026-12-21.
+- **Lost Borough Ice Cream** (ice cream shop, New York City, NY). Government or program list: “Drive Change expanded our Hospitality for Social Justice (HSJ) network of employer partners in 2024, adding 17 new businesses committed to equitable workplace practices and providing opportunities for justice-involved young people.” Source: https://drivechangenyc.org/wp-content/uploads/2025/08/Drive-Change-2024-Impact-Report.pdf . Last recorded 2026-12-21.
+- **Neighborhood Defender Service of Harlem** (legal defense nonprofit, New York, NY). Employer page: “NDS encourages people with incarcerated loved ones, formerly incarcerated people, people of color” Source: https://careers-neighborhooddefender.icims.com/jobs/intro . Last recorded 2026-12-19.
 - **Women's Prison Association (WPA)** (women's reentry nonprofit, New York, NY). Employer page: “Individuals with criminal justice involvement are strongly encouraged to apply.” Source: https://www.wpaonline.org/careers/ . Last recorded 2026-12-21.
+- **Hudson Link for Higher Education in Prison** (higher education in prison nonprofit, Ossining, NY). Third-party report: “Hudson Link regularly hires formerly incarcerated people” Source: https://www.tandfonline.com/doi/full/10.1080/00405841.2025.2503291 . Last recorded 2026-12-21.
 - **Center for Employment Opportunities (CEO) - Rochester** (transitional jobs nonprofit, Rochester, NY). News report: “provides people returning from prison immediate paid employment and ongoing career support” Source: https://spectrumlocalnews.com/nys/rochester/Jobs/2025/05/01/center-for-employment-opportunities-post-prison-jobs . Last recorded 2026-12-21.
 - **Upstate Interiors LLC** (interior construction and renovation, Rochester, NY). Employer page: “the Center for Employment Opportunities (CEO) helped him get back on his feet by providing him with the opportunity to join Upstate Interiors Academy.” Source: https://upstateinteriorsllc.com/ . Last recorded 2026-12-21.
 - **Person Centered Care Services** (direct support care services, Staten Island, NY). Employer page: “PCCS prides ourselves in leading the way on implementing fair Chance forward hiring.” Source: https://www.pccsny.org/what-is-a-dsp . Last recorded 2026-12-21.
@@ -22,11 +27,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Needs a check
 
-- **Center for Employment Opportunities (CEO) - Albany** (reentry employment nonprofit, Albany, NY). Government or program list: “After our participants complete our orientation class, CEO hires and provides them with immediate employment” Source: https://nyassembly.gov/write/upload/publichearing/001504/006508.pdf . Last recorded 2026-12-21.
-- **Center for Employment Opportunities (CEO) - Buffalo** (reentry employment nonprofit, Buffalo, NY). Government or program list: “After our participants complete our orientation class, CEO hires and provides them with immediate employment” Source: https://nyassembly.gov/write/upload/publichearing/001504/006508.pdf . Last recorded 2026-12-21.
-- **Lost Borough Ice Cream** (ice cream shop, New York City, NY). Government or program list: “Drive Change expanded our Hospitality for Social Justice (HSJ) network of employer partners in 2024, adding 17 new businesses committed to equitable workplace practices and providing opportunities for justice-involved young people.” Source: https://drivechangenyc.org/wp-content/uploads/2025/08/Drive-Change-2024-Impact-Report.pdf . Last recorded 2026-12-21.
-- **Neighborhood Defender Service of Harlem** (legal defense nonprofit, New York, NY). Employer page: “NDS encourages people with incarcerated loved ones, formerly incarcerated people, people of color” Source: https://careers-neighborhooddefender.icims.com/jobs/intro . Last recorded 2026-12-19.
-- **Hudson Link for Higher Education in Prison** (higher education in prison nonprofit, Ossining, NY). Third-party report: “Hudson Link regularly hires formerly incarcerated people” Source: https://www.tandfonline.com/doi/full/10.1080/00405841.2025.2503291 . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -57,7 +58,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in New York?
 
-Start with these automated leads: Nuthatch, Osborne Association, Drive Change Foods (Drive Change NYC), The Fortune Society, The Fortune Society, CASES and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Nuthatch, Osborne Association, Center for Employment Opportunities (CEO) - Albany, Center for Employment Opportunities (CEO) - Buffalo, Drive Change Foods (Drive Change NYC), The Fortune Society and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in New York?
 
@@ -69,7 +70,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

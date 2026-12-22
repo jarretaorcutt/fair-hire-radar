@@ -19,6 +19,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Hose Master** (flexible metal hose manufacturing, Cleveland, OH). Employer page: “As a second chance employer, Hose Master believes in providing opportunities to individuals who are frequently overlooked.” Source: https://www.hosemaster.com/careers . Last recorded 2026-12-21.
 - **Masthead Brewing Co.** (brewery and restaurant, Cleveland, OH). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.mastheadbrewingco.com/careers . Last recorded 2026-12-21.
 - **Savour Hospitality** (restaurants and hotel, Cleveland, OH). Employer page: “Our company has been a second chance employer for many years.” Source: https://www.savourhospitality.com/restaurant-careers . Last recorded 2026-12-21.
+- **Center for Employment Opportunities (CEO) Columbus** (reentry employment nonprofit, Columbus, OH). News report: “providing immediate paid employment to those recently released from prison” Source: https://www.nbc4i.com/news/local-news/columbus/program-offers-former-convicts-a-job-and-a-chance/ . Last recorded 2026-12-21.
 - **CleanTurn Enterprises** (commercial cleaning, Columbus, OH). Employer page: “to create supportive jobs and change the community’s perception of those who have been incarcerated and those in recovery.” Source: https://www.cleanturn.com/ . Last recorded 2026-12-21.
 - **FC Industries** (manufacturing, Dayton, OH). News report: “At FC Industries, where we work, we always give people a chance, regardless of their history, because the company is pretty big on that kind of thing.” Source: https://www.wyso.org/community-news/2026-11-03/they-never-gave-up-on-me-decarlo-smith-finds-a-path-forward-after-prison . Last recorded 2026-12-21.
 - **Liquid Manufacturing Solutions** (liquid product manufacturing, Franklin, OH). News report: “Her boss, Russ Logue, gave her an opportunity to start a new chapter after incarceration.” Source: https://www.wyso.org/news/2026-11-17/a-fair-chance-at-work-helps-one-ohio-woman-find-purpose-after-prison . Last recorded 2026-12-21.
@@ -26,7 +27,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Needs a check
 
-- **Center for Employment Opportunities (CEO) Columbus** (reentry employment nonprofit, Columbus, OH). News report: “providing immediate paid employment to those recently released from prison” Source: https://www.nbc4i.com/news/local-news/columbus/program-offers-former-convicts-a-job-and-a-chance/ . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -68,7 +69,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

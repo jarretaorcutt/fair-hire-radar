@@ -56,7 +56,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

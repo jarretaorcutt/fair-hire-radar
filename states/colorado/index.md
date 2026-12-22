@@ -15,11 +15,11 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **R&R Head Labs** (employer, Denver, CO). Employer page: “providing a platform for formerly incarcerated individuals and other returning community members to flourish” Source: https://www.rrheadlabs.com/about . Last recorded 2026-12-21.
 - **Street2Life (Open Door Ministries)** (print shop social enterprise, Denver, CO). Employer page: “a real print shop where people coming off the street, through homelessness, abuse, addiction, trafficking, and incarceration, earn paid work” Source: https://www.street2life.com/our-story . Last recorded 2026-12-21.
 - **Urban Alchemy** (nonprofit social enterprise, Denver, CO). Employer page: “Urban Alchemy actively recruits persons with justice-involved backgrounds” Source: https://urban-alchemy.us/careers/ . Last recorded 2026-12-21.
+- **Women's Bean Project** (food products and transitional employment, Denver, CO). News report: “a transitional employment program that helps women who struggle to find and keep jobs, often due to chronic addiction, imprisonment, and/or homelessness.” Source: https://standtogether.org/stories/the-economy/womens-bean-project-is-helping-with-transitional-employment . Last recorded 2026-12-21.
 
 ## Needs a check
 
 - **Alliance for Higher Education in Prison** (higher education nonprofit, Denver, CO). Employer page: “working to ensuring that our team, at every level, includes people directly impacted by incarceration.” Source: https://www.higheredinprison.org/careers . Last recorded 2026-12-21.
-- **Women's Bean Project** (food products and transitional employment, Denver, CO). News report: “a transitional employment program that helps women who struggle to find and keep jobs, often due to chronic addiction, imprisonment, and/or homelessness.” Source: https://standtogether.org/stories/the-economy/womens-bean-project-is-helping-with-transitional-employment . Last recorded 2026-12-21.
 
 ## Past evidence
 
@@ -61,7 +61,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

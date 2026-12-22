@@ -6,12 +6,13 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
+- **The Jack Brewer Foundation** (health and reentry nonprofit, Plantation, FL). Employer page: “Most staff are former justice-involved fathers trained through the program, ensuring tailored case management and mentorship.” Source: https://thejackbrewerfoundation.org/postrelease/ . Last recorded 2026-12-21.
 - **Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program)** (thrift store, South Miami, FL). Employer page: “Dragonfly provides a first job post-prison through our employment training program.” Source: https://dragonflythrift.org/pages/about-us-1 . Last recorded 2026-12-21.
 - **Abe Brown Ministries** (faith-based workforce nonprofit, Tampa, FL). Employer policy or program: “inspHire has connected more than 1100 individuals with lived incarceration experience to meaningful employment through partnerships with 500+ businesses across Tampa Bay” Source: https://abebrown.org/insphire-become-a-business-partner/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **The Jack Brewer Foundation** (health and reentry nonprofit, Plantation, FL). Employer page: “Most staff are former justice-involved fathers trained through the program, ensuring tailored case management and mentorship.” Source: https://thejackbrewerfoundation.org/postrelease/ . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -42,7 +43,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Florida?
 
-Start with these automated leads: Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program), Abe Brown Ministries. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: The Jack Brewer Foundation, Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program), Abe Brown Ministries. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Florida?
 
@@ -54,7 +55,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

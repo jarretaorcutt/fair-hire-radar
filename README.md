@@ -15,7 +15,7 @@ The state-by-state employer pages of Steel Man Resumes inspired this project.
 ## What you can find
 
 - **Automated leads** link to employer pages, job postings, news stories and government or program lists. Quotes belong to the cited source. A report about one hire does not prove current policy.
-- **Needs a check** holds uncertain, blocked, unreadable or overdue sources. A temporary access problem tells us nothing about an employer’s decision.
+- **Needs a check** holds uncertain or overdue sources. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days, then moves here. A temporary access problem tells us nothing about an employer’s decision.
 - **Past evidence** keeps the original quote, link and date when a previously documented posting disappears or its wording changes. Use the menu on the map or the Past evidence section of any state page. Past listings stay out of current alerts, but they are still leads: an employer that opened its door to people with records before is worth asking. A past listing doesn't lower the bar or mean a job is open.
 
 Each state page includes reentry help, employment services, ID, records, legal aid and 211. Verify rules with the agency or a lawyer. Public GitHub reports should contain only business information and public links. Never include private contact details or case information.

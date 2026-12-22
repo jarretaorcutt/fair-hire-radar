@@ -7,11 +7,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 ## Automated leads
 
 - **The Nonantum Resort** (resort hotel, Kennebunkport, ME). Employer page: “We are incredibly proud to be an inclusive, second-chance employer.” Source: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last recorded 2026-12-21.
+- **MaineWorks** (recovery and reentry employment nonprofit, Portland, ME). Government or program list: “provide meaningful employment opportunities for people in recovery from substance use disorder and reentry from jail and prison” Source: https://legislature.maine.gov/testimony/resources/JUD20260108Walsh134106435403541207.pdf . Last recorded 2026-12-21.
 - **Unlocked Labs** (software development, Portland, ME). Government or program list: “Unlocked Labs has employed both Cole and Preston as software engineers working remotely from Maine State Prison and Mountain View Correctional Center.” Source: https://www.maine.gov/corrections/node/323 . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **MaineWorks** (recovery and reentry employment nonprofit, Portland, ME). Government or program list: “provide meaningful employment opportunities for people in recovery from substance use disorder and reentry from jail and prison” Source: https://legislature.maine.gov/testimony/resources/JUD20260108Walsh134106435403541207.pdf . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -41,7 +42,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Maine?
 
-Start with these automated leads: The Nonantum Resort, Unlocked Labs. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: The Nonantum Resort, MaineWorks, Unlocked Labs. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Maine?
 
@@ -53,7 +54,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

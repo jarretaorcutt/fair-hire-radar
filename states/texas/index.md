@@ -9,11 +9,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Cafe Momentum** (youth job training nonprofit, Dallas, TX). Employer page: “a paid internship for young people ages 15–19 with lived experience in the juvenile justice system within the last 12 months” Source: https://cafemomentum.org/cafe-momentum-internship/ . Last recorded 2026-12-21.
 - **City of Dallas** (city government, Dallas, TX). Employer policy or program: “The Fresh Start Employment Program helps unemployed or underemployed individuals with criminal backgrounds secure full-time jobs with the City of Dallas” Source: https://dallascityhall.com/departments/humanresources/Pages/Workforce-Initiative.aspx . Last recorded 2026-12-21.
 - **Miles of Freedom** (lawn service and reentry nonprofit, Dallas, TX). Employer page: “We do this through wraparound reentry services that include job readiness, case management, and transitional employment opportunities through our Lawn Service Social Enterprise.” Source: http://milesoffreedom.org/career-internships/ . Last recorded 2026-12-21.
+- **Ruthie's For Good** (restaurant, Dallas, TX). News report: “serves as a fresh start employer, hiring individuals who have served their time in prison and need a fresh start” Source: https://www.dallasexaminer.com/local-news/ruthies-cafe-healthy-meals-281715 . Last recorded 2026-12-21.
 - **Goodwill Industries of Houston** (nonprofit thrift stores and job training, Houston, TX). Employer page: “At Goodwill Houston, it is our mission to create and provide jobs for disabled in Houston TX as well as those with criminal histories” Source: https://www.goodwillhouston.org/houston-second-chance-employment/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **Ruthie's For Good** (restaurant, Dallas, TX). News report: “serves as a fresh start employer, hiring individuals who have served their time in prison and need a fresh start” Source: https://www.dallasexaminer.com/local-news/ruthies-cafe-healthy-meals-281715 . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -44,7 +45,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Texas?
 
-Start with these automated leads: Cafe Momentum, City of Dallas, Miles of Freedom, Goodwill Industries of Houston. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Cafe Momentum, City of Dallas, Miles of Freedom, Ruthie's For Good, Goodwill Industries of Houston. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Texas?
 
@@ -56,7 +57,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

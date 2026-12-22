@@ -8,11 +8,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 - **Bean's Cafe - Streets to Success / Motley Crew Enterprises** (nonprofit meal program and cafe, Anchorage, AK). Employer page: “They can also apply at Bean's Cafe to be a part of our workforce development as a Second Chance Employer.” Source: https://beanscafe.org/streets-to-success/ . Last recorded 2026-12-21.
 - **Naniq Global Logistics (Saltchuk company)** (freight logistics, Anchorage, AK). News report: “We pride ourselves on being a company of second chances, which makes it easier to hire candidates who have criminal histories, candidates in recovery for addiction” Source: https://www.saltchuk.com/anchorage-hiring-event-aims-to-proactively-address-challenges-remove-barriers/ . Last recorded 2026-12-21.
+- **State of Alaska (executive branch)** (state government agency, Juneau, AK). Employer policy or program: “A criminal conviction, whether misdemeanor or felony, will not automatically disqualify or exclude you from employment with the State of Alaska.” Source: http://doa.alaska.gov/dop/fileadmin/Human_Resource_Services/pdf/Pre-EmploymentCertification.pdf . Last recorded 2026-12-21.
 - **Working Hands LLC** (employer, Wasilla, AK). Employer page: “The vision of Working Hands LLC is to give former incarcerated men, who have paid their debt to society,” Source: https://workinghandsak.com/mission-and-vision/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **State of Alaska (executive branch)** (state government agency, Juneau, AK). Employer policy or program: “A criminal conviction, whether misdemeanor or felony, will not automatically disqualify or exclude you from employment with the State of Alaska.” Source: http://doa.alaska.gov/dop/fileadmin/Human_Resource_Services/pdf/Pre-EmploymentCertification.pdf . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -43,7 +44,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Alaska?
 
-Start with these automated leads: Bean's Cafe - Streets to Success / Motley Crew Enterprises, Naniq Global Logistics (Saltchuk company), Working Hands LLC. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Bean's Cafe - Streets to Success / Motley Crew Enterprises, Naniq Global Logistics (Saltchuk company), State of Alaska (executive branch), Working Hands LLC. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Alaska?
 
@@ -55,7 +56,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

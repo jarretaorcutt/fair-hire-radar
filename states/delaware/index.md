@@ -9,12 +9,13 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **The Way Home (WORCS Career Pathways)** (residential reentry program, Georgetown, DE). Employer policy or program: “The WORCS Program is a person-centered program that assists returning citizens to discover a career-pathway.” Source: https://www.twhprogram.org/residential-care . Last recorded 2026-12-21.
 - **Eastern Industrial Services** (industrial services company, New Castle, DE). News report: “ReEntry Delaware also works to identify employers willing to hire people with criminal records. One of those companies is New Castle-based Eastern Industrial Services, which says the approach has led to success.” Source: https://www.nbcphiladelphia.com/news/local/delaware-job-fair-helps-former-offenders-find-work-and-a-fresh-start/4443328/ . Last recorded 2026-12-21.
 - **M. Davis & Sons** (electrical and mechanical contractor, Newark, DE). Employer page: “M. Davis & Sons has provided career opportunities for four graduates who were formerly incarcerated, helping them rebuild their lives and create a sustainable future.” Source: https://www.mdavisinc.com/second-chances-workforce-development/ . Last recorded 2026-12-21.
+- **Delaware Center for Horticulture (Branches to Chances)** (horticulture workforce nonprofit, Wilmington, DE). Employer page: “for unemployed, underemployed, those in recovery and/or previously incarcerated individuals” Source: https://thedch.org/workforce-development/ . Last recorded 2026-12-21.
 - **Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay)** (nonprofit retail and workforce agency, Wilmington, DE). Employer page: “This is a 6-8 program that offers full-time employment, as well as job readiness training to justice-involved individuals.” Source: https://www.goodwillde.org/work-a-day-earn-a-pay/ . Last recorded 2026-12-21.
+- **The Trash Porters LLC** (junk removal and waste hauling company, Wilmington, DE). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.indeed.com/viewjob?jk=16bca4fbb0799fe3 . Last recorded 2026-12-20.
 
 ## Needs a check
 
-- **Delaware Center for Horticulture (Branches to Chances)** (horticulture workforce nonprofit, Wilmington, DE). Employer page: “for unemployed, underemployed, those in recovery and/or previously incarcerated individuals” Source: https://thedch.org/workforce-development/ . Last recorded 2026-12-21.
-- **The Trash Porters LLC** (junk removal and waste hauling company, Wilmington, DE). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.indeed.com/viewjob?jk=16bca4fbb0799fe3 . Last recorded 2026-12-20.
+- No listings.
 
 ## Past evidence
 
@@ -44,7 +45,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Delaware?
 
-Start with these automated leads: The Way Home (WORCS Career Pathways), Eastern Industrial Services, M. Davis & Sons, Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: The Way Home (WORCS Career Pathways), Eastern Industrial Services, M. Davis & Sons, Delaware Center for Horticulture (Branches to Chances), Goodwill of Delaware and Delaware County (Work A Day, Earn A Pay), The Trash Porters LLC. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Delaware?
 
@@ -56,7 +57,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

@@ -12,10 +12,11 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit, Louisville, KY). News report: “CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years” Source: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last recorded 2026-12-21.
 - **MegaCorp Logistics** (logistics, Northern Kentucky, KY). News report: “Logistics firm MegaCorp, manufacturer Mazak, and food processor Taylor Farms provide second chance employment, career development and a strong sense of community for Northern Kentuckians with criminal records.” Source: https://soapboxmedia.com/leading-nky-companies-offer-second-chances-career-opportunities-and-welcoming-environments/ . Last recorded 2026-12-21.
 - **Taylor Farms Kentucky** (fresh food processing, Northern Kentucky, KY). News report: “Logistics firm MegaCorp, manufacturer Mazak, and food processor Taylor Farms provide second chance employment, career development and a strong sense of community for Northern Kentuckians with criminal records.” Source: https://soapboxmedia.com/leading-nky-companies-offer-second-chances-career-opportunities-and-welcoming-environments/ . Last recorded 2026-12-21.
+- **More Than A Bakery** (bakery, Versailles, KY). Government or program list: “More Than A Bakery currently employs 22 active second chance hires, representing approximately 14 percent of its workforce” Source: https://secondchance.ky.gov/Minutes/2026-06-04%20Gov%20Council%20of%20Second%20Chance%20Employers%20Minutes.pdf . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **More Than A Bakery** (bakery, Versailles, KY). Government or program list: “More Than A Bakery currently employs 22 active second chance hires, representing approximately 14 percent of its workforce” Source: https://secondchance.ky.gov/Minutes/2026-06-04%20Gov%20Council%20of%20Second%20Chance%20Employers%20Minutes.pdf . Last recorded 2026-12-21.
+- No listings.
 
 ## Past evidence
 
@@ -45,7 +46,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Kentucky?
 
-Start with these automated leads: Mazak Corporation, Close the Loop, DV8 Kitchen (DV8 Vocational & Training Foundation), Center for Employment Opportunities (CEO) Louisville, MegaCorp Logistics, Taylor Farms Kentucky. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Mazak Corporation, Close the Loop, DV8 Kitchen (DV8 Vocational & Training Foundation), Center for Employment Opportunities (CEO) Louisville, MegaCorp Logistics, Taylor Farms Kentucky and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Kentucky?
 
@@ -57,7 +58,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 

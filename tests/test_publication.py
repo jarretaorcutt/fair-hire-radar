@@ -32,9 +32,16 @@ class EvidenceTests(unittest.TestCase):
 
     def test_past_is_separate_from_temporary_failure(self):
         for result, status in [("gone", "past"), ("words_missing", "past"), ("ok", "ok"),
-                               ("blocked", "weak"), ("thin", "weak"), ("pdf", "weak")]:
+                               ("blocked", "ok"), ("thin", "ok"), ("pdf", "ok")]:
             check = {"last_ok": "2026-12-19", "last_result": result, "last_try": "2026-12-21"}
             self.assertEqual(build.source_status(self.row, check, self.today), status)
+        # A same-day confirmation survives a later failed try; an old one does not.
+        same_day = {"last_ok": "2026-12-21", "last_result": "blocked", "last_try": "2026-12-21"}
+        self.assertEqual(build.source_status(self.row, same_day, self.today), "ok")
+        old_row = dict(self.row, our_check_date="2026-11-20")
+        for result in ("blocked", "thin", "pdf"):
+            stale = {"last_ok": "2026-12-01", "last_result": result, "last_try": "2026-12-21"}
+            self.assertEqual(build.source_status(old_row, stale, self.today), "weak")
         check["archived_since"] = "2026-12-20"
         self.assertEqual(build.source_status(self.row, check, self.today), "past")
 

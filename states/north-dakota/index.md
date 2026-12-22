@@ -8,6 +8,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 - **Diesel Dogs Contracting (Diesel Dogs Trucking LLC)** (heavy equipment contracting company, Fargo, ND). Job posting: “People with a criminal record are encouraged to apply.” Source: https://dieseldogs.hireclick.com/jb/heavy-equipment-operator/view/234378 . Last recorded 2026-12-21.
 - **Double J Manufacturing and Repair** (metal manufacturing and repair, Gackle, ND). Employer page: “Double J has often been referred to as the job for second chances.” Source: https://www.doublejmfg.com/copy-of-about . Last recorded 2026-12-21.
+- **Northwest Contracting, Inc.** (heavy construction contracting, ND). News report: ““I mean, they’re coming out,” said Northwest Contracting HR Director Keith Schmaltz, “and they’re looking for, you know, to get a second chance and find a job and hopefully make a career out of it. And we’re willing to offer that to them.”” Source: https://www.kxnet.com/news/state-news/fair-chance-job-fair-looks-to-remedy-americas-rising-unemployment-rates/ . Last recorded 2026-12-21.
 - **Pizza Hut (Veterans Mall location)** (franchise pizza restaurant, West Fargo, ND). News report: ““She was desperate and would give felons a second chance,” Otto said.” Source: https://www.inforum.com/news/west-fargo/how-the-workforce-shortage-pushed-a-west-fargo-business-to-look-for-ex-cons-to-help . Last recorded 2026-12-21.
 
 ## Needs a check
@@ -15,7 +16,6 @@ Automated search and weekly updates. No human has checked these listings. A lead
 - **Rough Rider Industries (ND Dept. of Corrections and Rehabilitation)** (state prison industries manufacturing, Bismarck, ND). Government or program list: “Since 1975, Rough Rider Industries (RRI) has worked to make top-quality goods and services while giving people a second chance.” Source: https://www.roughriderindustries.com/about-us/ . Last recorded 2026-12-21.
 - **Big Kernel Popcorn** (popcorn manufacturing, Fargo, ND). Government or program list: “This job fair is designed to assist people that may have possible barriers to employment, such as homelessness, lack of education, being recently dislocated, or a criminal background.” Source: https://www.jobsnd.com/fair-chance-job-fair-fargo . Last recorded 2026-12-19.
 - **GE Vernova (wind turbine blade plant)** (wind turbine blade manufacturing, Grand Forks, ND). Government or program list: “This Job Fair is designed to assist people that may have possible barriers to employment, such as homelessness, lack of education, recently dislocated, or a criminal background.” Source: https://www.jobsnd.com/fair-chance-job-fair-grand-forks . Last recorded 2026-12-19.
-- **Northwest Contracting, Inc.** (heavy construction contracting, ND). News report: ““I mean, they’re coming out,” said Northwest Contracting HR Director Keith Schmaltz, “and they’re looking for, you know, to get a second chance and find a job and hopefully make a career out of it. And we’re willing to offer that to them.”” Source: https://www.kxnet.com/news/state-news/fair-chance-job-fair-looks-to-remedy-americas-rising-unemployment-rates/ . Last recorded 2026-12-21.
 - **Ham's Well Service Inc. and H&L Rental & Well Service** (oilfield well service company, West Hope, ND). Employer page: “Answering yes to these questions does not constitute an automatic rejection for employment.” Source: https://www.hamswellservice.com/careers . Last recorded 2026-12-21.
 
 ## Past evidence
@@ -46,7 +46,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in North Dakota?
 
-Start with these automated leads: Diesel Dogs Contracting (Diesel Dogs Trucking LLC), Double J Manufacturing and Repair, Pizza Hut (Veterans Mall location). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Diesel Dogs Contracting (Diesel Dogs Trucking LLC), Double J Manufacturing and Repair, Northwest Contracting, Inc., Pizza Hut (Veterans Mall location). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in North Dakota?
 
@@ -58,7 +58,7 @@ Each quote comes from the linked source. News reports and partner lists can desc
 
 ### How often are listings checked?
 
-Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A blocked or unreadable page goes under needs a check.
+Each week software tries to match the recorded words. A missing source moves a previously supported lead to past evidence, where it stays listed: an employer that opened its door before is still worth asking. A page the software can’t open or read stays a lead while another automated check confirmed it in the last 14 days. After that it goes under needs a check.
 
 ### Does this cost anything?
 
