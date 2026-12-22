@@ -11,7 +11,9 @@ How the checker behaves:
   Retry-After. A 403 or 404 is never retried.
 - It reads PDF text itself when pypdf is installed. A PDF can only confirm a
   quote here, never count as a miss, because PDF text can come out garbled.
-- A page it can't open or read is no evidence either way.
+- A page it can't open or read is no evidence either way. Some sites answer
+  bots with 404 or 403 on every page, so a 404 only counts as "gone" when the
+  same site's home page opens for the checker; otherwise it is "blocked".
 - When it reads a page and the quote is missing, that is one miss. A source
   moves to past evidence after misses in two different weeks in a row, or at
   once when a job posting says it has expired.
@@ -36,7 +38,7 @@ EXPIRED = ("this job has expired", "this posting has expired", "this position ha
            "this job is no longer available", "this posting is no longer available")
 
 _guard = threading.Lock()
-_host_locks, _host_last, _robots = {}, {}, {}
+_host_locks, _host_last, _robots, _home = {}, {}, {}, {}
 
 
 def norm(s):
@@ -153,6 +155,24 @@ def robots_allow(url):
     return rules if isinstance(rules, bool) else rules.can_fetch(BOT, url)
 
 
+def site_turns_bots_away(url):
+    """True when the site's home page doesn't open for the checker either (a block, not a missing page)."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    home = urlunsplit((parts.scheme, parts.netloc, "/", "", ""))
+    if not robots_allow(home):
+        return True
+    with _lock_for(host):
+        if home not in _home:
+            _home[home] = _get(home, host, want_body=False)[0]
+    return _home[home] != 200
+
+
+def link_status(url):
+    code = fetch(url, want_body=False)[0]
+    return "blocked" if code in (404, 410) and site_turns_bots_away(url) else code
+
+
 def fetch(url, want_body=True):
     """(status, text, content type). For a PDF the text is its extracted text, "" if unreadable."""
     parts = urlsplit(url)
@@ -169,7 +189,7 @@ def fetch(url, want_body=True):
 def check_listing(r):
     code, body, ctype = fetch(r["evidence_url"])
     if code in (404, 410):
-        return r, "gone", code
+        return (r, "blocked", code) if site_turns_bots_away(r["evidence_url"]) else (r, "gone", code)
     if code != 200:
         return r, "blocked", code
     q = norm(r["quote"])
@@ -212,7 +232,7 @@ def main():
             add_source("US", info.get(key))
         links.append(("US", {"name": "Federal bonding", "url": "https://bonds4jobs.com/"}))
         urls = sorted({r["url"] for _, r in links})
-        codes = dict(zip(urls, ex.map(lambda u: fetch(u, want_body=False)[0], urls)))
+        codes = dict(zip(urls, ex.map(link_status, urls)))
     tally, problems, blocked = {}, [], []
     for r, result, code in results:
         c = checks.setdefault(r["ledger_id"], {})
@@ -231,7 +251,9 @@ def main():
                 c["blocked_weeks"] = c.get("blocked_weeks", 0) + 1
             if r["verdict"] == "HISTORICAL" or c.get("archived_since"):
                 continue
-            why = {"blocked": "the site's robots.txt asks bots not to check it" if code == ROBOTS else f"could not open (HTTP {code})",
+            why = {"blocked": "the site's robots.txt asks bots not to check it" if code == ROBOTS else
+                   f"the site turns bots away (HTTP {code} here and on its home page)" if code in (404, 410) else
+                   f"could not open (HTTP {code})",
                    "pdf": "PDF text didn't show the quote, confirm by hand or with AI",
                    "thin": "short or dynamic page, check in a browser"}[result]
             (problems if c["blocked_weeks"] >= 3 else blocked).append((r, f"{why}, {c['blocked_weeks']} week(s) running"))
@@ -256,8 +278,9 @@ def main():
     availability, dead_links = {}, []
     for url, status in codes.items():
         old = prior.get(url, {})
-        if status == ROBOTS:
-            availability[url] = {"attempt": TODAY, "status": "robots.txt"}
+        if status == ROBOTS or status in ("blocked", 401, 403, 429):
+            # The checker was turned away: no evidence the link is dead, so it never starts a failure clock.
+            availability[url] = {"attempt": TODAY, "status": "robots.txt" if status == ROBOTS else status}
             continue
         entry = {"attempt": TODAY, "status": status}
         if status != 200:
@@ -276,7 +299,7 @@ def main():
                "For each listing: open the proof link. If the employer still says it hires people with records, update the quote "
                "and evidence in data/employers.csv. Retain past evidence as HISTORICAL. Use WEAK for uncertain leads. Never delete past leads. Then run python scripts/build.py.", ""]
         out += [f"- [ ] {r['ledger_id']} ({r['state']}): {why}." for r, why in problems]
-        out += [f"- [ ] Resource or policy link needs review in {c} (HTTP {code}): {r['name']} {r['url']}" for c, r, _ in dead_links]
+        out += [f"- [ ] Resource or policy link needs review in {c} (HTTP {status}): {r['name']} {r['url']}" for c, r, status in dead_links]
         if blocked:
             out += ["", f"<details><summary>{len(blocked)} page(s) blocked automated visits this week (not a problem yet)</summary>", ""]
             out += [f"- {r['ledger_id']}: {why}" for r, why in blocked] + ["", "</details>"]

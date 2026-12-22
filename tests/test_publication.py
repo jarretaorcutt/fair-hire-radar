@@ -52,6 +52,16 @@ class EvidenceTests(unittest.TestCase):
             self.assertEqual(checker.check_listing({"quote": self.quote, "evidence_url": "https://e.example/"})[1:],
                              ("blocked", checker.ROBOTS))
 
+    def test_404_from_a_site_that_turns_bots_away(self):
+        listing = {"quote": self.quote, "evidence_url": "https://h.example/page"}
+        with patch.object(checker, "fetch", return_value=(404, "", "")), \
+                patch.object(checker, "robots_allow", return_value=True):
+            with patch.object(checker, "_get", return_value=(404, "", "", b"")):  # home page refused too
+                self.assertEqual(checker.check_listing(listing)[1], "blocked")
+            with patch.object(checker, "_get", return_value=(200, "", "text/html", b"")):
+                listing["evidence_url"] = "https://i.example/page"  # home page opens: the page is really gone
+                self.assertEqual(checker.check_listing(listing)[1], "gone")
+
     def test_retries_only_short_lived_errors(self):
         class Page:
             status, headers = 200, {"Content-Type": "text/html"}
@@ -109,7 +119,8 @@ class EvidenceTests(unittest.TestCase):
             (data / "state_resources.json").write_text('{"states":{}}', encoding="utf-8")
             def run(code, day, text="Hiring locally"):
                 with patch.object(checker, "TODAY", day), patch.object(checker, "fetch",
-                        return_value=(code, text, "text/html")):
+                        return_value=(code, text, "text/html")), \
+                        patch.object(checker, "site_turns_bots_away", return_value=False):
                     checker.main()
                 return json.loads((data / "checks.json").read_text(encoding="utf-8"))["FCE-0001"]
             first = run(404, "2026-12-21")  # one miss is not enough
