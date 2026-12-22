@@ -15,8 +15,11 @@ How the checker behaves:
   bots with 404 or 403 on every page, so a 404 only counts as "gone" when the
   same site's home page opens for the checker; otherwise it is "blocked".
 - When it reads a page and the quote is missing, that is one miss. A source
-  moves to past evidence after misses in two different weeks in a row, or at
-  once when a job posting says it has expired.
+  moves to past evidence after misses in two weekly checks in a row (a week
+  with no miss, or no check, starts the count again), or at once when a job
+  posting says it has expired and the quote is gone. A posting that shows an
+  expiry notice but still carries the quote counts as one miss, because the
+  notice may belong to another job on the same page.
 """
 import concurrent.futures as cf, csv, datetime as dt, email.utils, html, json, random, re, threading, time, unicodedata
 import urllib.error, urllib.request, urllib.robotparser
@@ -33,7 +36,7 @@ RETRY = {0, 408, 429, 500, 502, 503, 504}
 ATTEMPTS = 3
 PACE = 1.5             # seconds between requests to the same site
 MISSES_TO_PAST = 2
-MISS = ("gone", "words_missing", "expired")
+MISS = ("gone", "words_missing", "expired", "expired_notice")
 EXPIRED = ("this job has expired", "this posting has expired", "this position has been filled",
            "this job is no longer available", "this posting is no longer available")
 
@@ -197,17 +200,28 @@ def check_listing(r):
         # PDF text can come out garbled, so a PDF only ever confirms here; anything else is left for another check.
         return r, ("ok" if any(has_quote(q, v) for v in pdf_variants(body)) else "pdf"), code
     page = text_of(body)
-    if r.get("evidence_type") == "job_posting" and any(marker in page for marker in EXPIRED):
-        return r, "expired", code
+    expired = r.get("evidence_type") == "job_posting" and any(marker in page for marker in EXPIRED)
     if has_quote(q, page):
-        return r, "ok", code
+        # An expiry notice next to the quote may be about another job on the page: one miss, not a move.
+        return r, ("expired_notice" if expired else "ok"), code
+    if expired:
+        return r, "expired", code
     if len(page.split()) < 250:
         return r, "thin", code  # page builds its text with JavaScript; a browser or AI confirms these
     return r, "words_missing", code
 
 
+def _days_since(last):
+    return (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last)).days
+
+
 def _new_week(last):
-    return not last or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last)).days >= 6
+    return not last or _days_since(last) >= 6
+
+
+def _week_after(last):
+    """The last miss came from the previous weekly check (6-10 days ago, allowing for a late timer)."""
+    return bool(last) and 6 <= _days_since(last) <= 10
 
 
 def main():
@@ -260,12 +274,16 @@ def main():
         else:  # the page was read and the words weren't there
             c["blocked_weeks"] = 0
             if _new_week(c.get("last_miss")):
-                c["misses"], c["last_miss"] = c.get("misses", 0) + 1, TODAY
+                # Only back-to-back weekly misses add up; a gap (no check, or a check that couldn't read
+                # the page) starts the count again.
+                running = c.get("misses", 0) if _week_after(c.get("last_miss")) else 0
+                c["misses"], c["last_miss"] = running + 1, TODAY
             if r["verdict"] == "VERIFIED" and (result == "expired" or c["misses"] >= MISSES_TO_PAST):
                 c.setdefault("archived_since", TODAY)
             if r["verdict"] == "HISTORICAL" or (c.get("archived_since") and c["archived_since"] != TODAY):
                 continue
             what = {"gone": "page missing", "expired": "job posting says it has expired",
+                    "expired_notice": "job posting shows an expiry notice, though the quote is still there",
                     "words_missing": "source quote was not found"}[result]
             if c.get("archived_since"):
                 what += ", moved to past evidence"

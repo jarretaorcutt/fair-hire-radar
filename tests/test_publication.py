@@ -25,11 +25,15 @@ class EvidenceTests(unittest.TestCase):
             with patch.object(checker, "fetch", return_value=(200, text, "text/html")):
                 self.assertEqual(checker.check_listing(listing)[1], expected)
 
-    def test_expired_posting_with_old_quote(self):
+    def test_expired_posting(self):
         listing = {"quote": self.quote, "evidence_url": "https://example.org/", "evidence_type": "job_posting"}
-        html = "This job has expired. " + self.quote
-        with patch.object(checker, "fetch", return_value=(200, html, "text/html")):
-            self.assertEqual(checker.check_listing(listing)[1], "expired")
+        for text, expected in [("This job has expired. " + self.quote, "expired_notice"),  # notice may be another job's
+                               ("This job has expired. " + "Other words " * 300, "expired"),
+                               ("This position has been filled. " + self.quote, "expired_notice")]:
+            with patch.object(checker, "fetch", return_value=(200, text, "text/html")):
+                self.assertEqual(checker.check_listing(listing)[1], expected)
+        with patch.object(checker, "fetch", return_value=(200, "This job has expired. " + self.quote, "text/html")):
+            self.assertEqual(checker.check_listing(dict(listing, evidence_type="news"))[1], "ok")
 
     def test_pdf_only_confirms(self):
         listing = {"quote": self.quote, "evidence_url": "https://example.org/p.pdf"}
@@ -89,7 +93,7 @@ class EvidenceTests(unittest.TestCase):
                 self.assertEqual(m.call_count, 1)  # asked to wait an hour: stop, don't hammer
 
     def test_past_is_separate_from_temporary_failure(self):
-        for result, status in [("gone", "weak"), ("words_missing", "weak"), ("expired", "weak"), ("ok", "ok"),
+        for result, status in [("gone", "weak"), ("words_missing", "weak"), ("expired", "weak"), ("expired_notice", "weak"), ("ok", "ok"),
                                ("blocked", "ok"), ("thin", "ok"), ("pdf", "ok")]:
             check = {"last_ok": "2026-12-19", "last_result": result, "last_try": "2026-12-21"}
             self.assertEqual(build.source_status(self.row, check, self.today), status)
@@ -135,10 +139,16 @@ class EvidenceTests(unittest.TestCase):
             self.assertNotIn("archived_since", back)
             self.assertNotIn("misses", back)
             self.assertEqual(run(404, "2027-01-19")["misses"], 1)
-            self.assertEqual(run(403, "2027-01-26")["misses"], 1)  # a page that won't open neither adds nor clears a miss
-            self.assertIn("archived_since", run(200, "2027-02-02", text="Something else entirely " * 100))
+            self.assertEqual(run(403, "2027-01-26")["misses"], 1)  # a page that won't open adds no miss
+            gap = run(200, "2027-02-02", text="Something else entirely " * 100)
+            self.assertEqual(gap["misses"], 1)  # not back to back: the blocked week broke the run
+            self.assertNotIn("archived_since", gap)
+            self.assertIn("archived_since", run(200, "2027-02-10", text="Something else entirely " * 100))  # late timer
+            self.assertEqual(run(200, "2027-02-17")["last_result"], "ok")
+            self.assertEqual(run(404, "2027-02-24")["misses"], 1)
+            self.assertNotIn("archived_since", run(404, "2027-03-10"))  # a week with no check at all
 
-    def test_expired_posting_moves_at_once(self):
+    def test_expired_posting_moves(self):
         with tempfile.TemporaryDirectory() as temp, patch.object(checker, "ROOT", Path(temp)):
             data = Path(temp) / "data"
             data.mkdir()
@@ -146,11 +156,18 @@ class EvidenceTests(unittest.TestCase):
                 "ledger_id,state,employer,evidence_url,quote,verdict,evidence_type\n"
                 "FCE-0001,nevada,Example,https://example.org/,Hiring locally,VERIFIED,job_posting\n", encoding="utf-8")
             (data / "state_resources.json").write_text('{"states":{}}', encoding="utf-8")
-            with patch.object(checker, "TODAY", "2026-12-21"), patch.object(checker, "fetch",
-                    return_value=(200, "This job has expired. Hiring locally", "text/html")):
-                checker.main()
-            c = json.loads((data / "checks.json").read_text(encoding="utf-8"))["FCE-0001"]
-            self.assertEqual((c["last_result"], c["archived_since"]), ("expired", "2026-12-21"))
+            def run(day, text):
+                with patch.object(checker, "TODAY", day), patch.object(checker, "fetch",
+                        return_value=(200, text, "text/html")):
+                    checker.main()
+                return json.loads((data / "checks.json").read_text(encoding="utf-8"))["FCE-0001"]
+            notice = run("2026-12-21", "This job has expired. Hiring locally")  # quote still there: one miss
+            self.assertEqual((notice["last_result"], notice["misses"]), ("expired_notice", 1))
+            self.assertNotIn("archived_since", notice)
+            self.assertIn("archived_since", run("2026-12-28", "This job has expired. Hiring locally"))
+            self.assertNotIn("archived_since", run("2027-01-04", "Hiring locally"))  # back again: confirmed
+            gone = run("2027-01-11", "This job has expired. Apply for other roles")  # quote gone: at once
+            self.assertEqual((gone["last_result"], gone["archived_since"]), ("expired", "2027-01-11"))
 
     def test_source_links(self):
         with self.assertRaises(ValueError):

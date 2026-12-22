@@ -83,11 +83,12 @@ def source_status(row, check, today):
     if check.get("archived_since"):
         return "past"
     # Only a check that read the page can count against it, and one miss isn't enough: the weekly check
-    # sets archived_since after misses in two weeks running, or at once for an expired job posting. A
+    # sets archived_since after misses in two weekly checks in a row, or at once for an expired job
+    # posting whose quote is gone (an expiry notice beside the quote is one miss). A
     # first miss shows as needs a check. A page the checker could not open or read (blocked, thin, pdf)
     # is no evidence either way: it stays a lead while something confirmed it in the last 14 days,
     # whichever check happened to run last.
-    if last_try and (not reviewed or last_try >= reviewed) and check.get("last_result") in ("gone", "words_missing", "expired"):
+    if last_try and (not reviewed or last_try >= reviewed) and check.get("last_result") in ("gone", "words_missing", "expired", "expired_notice"):
         return "weak"
     last = max(filter(None, (reviewed, parse_date(check.get("last_ok")))), default=None)
     return "ok" if last and (today - last).days <= 14 else "weak"
