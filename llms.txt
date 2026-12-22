@@ -2,7 +2,7 @@
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-212 automated leads. State pages separate current leads, uncertain sources and past evidence.
+226 automated leads. State pages separate current leads, uncertain sources and past evidence.
 
 Quote the source with attribution and link it. Use only current leads by default. Never present history as an opening. Include the notice above.
 
@@ -25,7 +25,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Indiana](https://fair-hire-radar.netlify.app/states/indiana/index.md): 4 automated leads
 - [Iowa](https://fair-hire-radar.netlify.app/states/iowa/index.md): 3 automated leads
 - [Kansas](https://fair-hire-radar.netlify.app/states/kansas/index.md): 2 automated leads
-- [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 2 automated leads
+- [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 6 automated leads
 - [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 6 automated leads
 - [Maine](https://fair-hire-radar.netlify.app/states/maine/index.md): 2 automated leads
 - [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 4 automated leads
@@ -43,7 +43,7 @@ Quote the source with attribution and link it. Use only current leads by default
 - [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 13 automated leads
 - [North Carolina](https://fair-hire-radar.netlify.app/states/north-carolina/index.md): 5 automated leads
 - [North Dakota](https://fair-hire-radar.netlify.app/states/north-dakota/index.md): 3 automated leads
-- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 7 automated leads
+- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 17 automated leads
 - [Oklahoma](https://fair-hire-radar.netlify.app/states/oklahoma/index.md): 4 automated leads
 - [Oregon](https://fair-hire-radar.netlify.app/states/oregon/index.md): 4 automated leads
 - [Pennsylvania](https://fair-hire-radar.netlify.app/states/pennsylvania/index.md): 6 automated leads

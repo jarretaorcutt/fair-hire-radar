@@ -6,8 +6,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
+- **Mazak Corporation** (machine tool manufacturing, Florence, KY). News report: “Logistics firm MegaCorp, manufacturer Mazak, and food processor Taylor Farms provide second chance employment, career development and a strong sense of community for Northern Kentuckians with criminal records.” Source: https://soapboxmedia.com/leading-nky-companies-offer-second-chances-career-opportunities-and-welcoming-environments/ . Last recorded 2026-12-21.
+- **Close the Loop** (recycling, Hebron, KY). News report: “The company has given people with criminal backgrounds those opportunities for many years, said Close the Loop co-CEO Tom Ogonek.” Source: https://www.wcpo.com/news/our-community/tight-labor-market-prompts-more-n-ky-employers-to-hire-people-with-previous-criminal-convictions . Last recorded 2026-12-21.
 - **DV8 Kitchen (DV8 Vocational & Training Foundation)** (commercial kitchen and meal service, Lexington, KY). Employer page: “DV8 Kitchen is a second chance employer. We hire and train people in the early stages of recovery, and every order you place supports that work.” Source: https://www.dv8kitchen.com/ . Last recorded 2026-12-21.
 - **Center for Employment Opportunities (CEO) Louisville** (reentry employment nonprofit, Louisville, KY). News report: “CEO partners with businesses and organizations to provide transitional employment to those who have been released from prison within the past two years” Source: https://www.wdrbwave.com/2025/03/23/louisville-non-profit-helps-those-recently-released-prison-find-employment/ . Last recorded 2026-12-21.
+- **MegaCorp Logistics** (logistics, Northern Kentucky, KY). News report: “Logistics firm MegaCorp, manufacturer Mazak, and food processor Taylor Farms provide second chance employment, career development and a strong sense of community for Northern Kentuckians with criminal records.” Source: https://soapboxmedia.com/leading-nky-companies-offer-second-chances-career-opportunities-and-welcoming-environments/ . Last recorded 2026-12-21.
+- **Taylor Farms Kentucky** (fresh food processing, Northern Kentucky, KY). News report: “Logistics firm MegaCorp, manufacturer Mazak, and food processor Taylor Farms provide second chance employment, career development and a strong sense of community for Northern Kentuckians with criminal records.” Source: https://soapboxmedia.com/leading-nky-companies-offer-second-chances-career-opportunities-and-welcoming-environments/ . Last recorded 2026-12-21.
 
 ## Needs a check
 
@@ -41,7 +45,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Kentucky?
 
-Start with these automated leads: DV8 Kitchen (DV8 Vocational & Training Foundation), Center for Employment Opportunities (CEO) Louisville. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Mazak Corporation, Close the Loop, DV8 Kitchen (DV8 Vocational & Training Foundation), Center for Employment Opportunities (CEO) Louisville, MegaCorp Logistics, Taylor Farms Kentucky. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Kentucky?
 
