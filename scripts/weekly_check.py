@@ -3,13 +3,40 @@
 Run python scripts/weekly_check.py before the build. Save attempts and source
 availability separately from content reviews. The weekly Action opens an issue
 for changed sources, expired postings or repeated access problems.
+
+How the checker behaves:
+- It names itself (FairHireRadarBot), follows each site's robots.txt (RFC 9309)
+  and waits between visits to the same site.
+- It retries only short-lived errors (timeouts, 408, 429, 5xx), honouring
+  Retry-After. A 403 or 404 is never retried.
+- It reads PDF text itself when pypdf is installed. A PDF can only confirm a
+  quote here, never count as a miss, because PDF text can come out garbled.
+- A page it can't open or read is no evidence either way.
+- When it reads a page and the quote is missing, that is one miss. A source
+  moves to past evidence after misses in two different weeks in a row, or at
+  once when a job posting says it has expired.
 """
-import concurrent.futures as cf, csv, datetime as dt, html, json, re, urllib.error, urllib.request
+import concurrent.futures as cf, csv, datetime as dt, email.utils, html, json, random, re, threading, time, unicodedata
+import urllib.error, urllib.request, urllib.robotparser
+from io import BytesIO
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+BOT = "FairHireRadarBot"
+UA = f"{BOT}/1.0 (+https://fair-hire-radar.netlify.app/how.html)"
 TODAY = dt.date.today().isoformat()
+ROBOTS = -1            # status recorded when a site's robots.txt asks bots not to fetch the page
+RETRY = {0, 408, 429, 500, 502, 503, 504}
+ATTEMPTS = 3
+PACE = 1.5             # seconds between requests to the same site
+MISSES_TO_PAST = 2
+MISS = ("gone", "words_missing", "expired")
+EXPIRED = ("this job has expired", "this posting has expired", "this position has been filled",
+           "this job is no longer available", "this posting is no longer available")
+
+_guard = threading.Lock()
+_host_locks, _host_last, _robots = {}, {}, {}
 
 
 def norm(s):
@@ -23,17 +50,120 @@ def text_of(raw):
     return norm(re.sub(r"(?s)<[^>]+>", " ", raw))
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*"})
+def has_quote(q, page):
+    return bool(q) and (" " + q + " ") in (" " + page + " ")
+
+
+def pdf_text(data):
+    """Text of a PDF, or "" if pypdf is missing or the file can't be read."""
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            body = r.read(3_000_000)
-            ctype = r.headers.get("Content-Type", "")
-            return r.status, body.decode("utf-8", "replace") if "pdf" not in ctype else "", ctype
-    except urllib.error.HTTPError as e:
-        return e.code, "", ""
+        from pypdf import PdfReader
+    except ImportError:
+        return ""
+    try:
+        return "\n".join((p.extract_text() or "") for p in PdfReader(BytesIO(data)).pages[:300])
     except Exception:
-        return 0, "", ""
+        return ""
+
+
+def pdf_variants(text):
+    """The PDF text as is and with words re-joined across hyphenated line breaks."""
+    t = unicodedata.normalize("NFKC", text)
+    return {norm(t), norm(re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", t))}
+
+
+def _lock_for(host):
+    with _guard:
+        return _host_locks.setdefault(host, threading.Lock())
+
+
+def _wait_turn(host):
+    wait = _host_last.get(host, 0) + PACE - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+
+
+def _retry_delay(attempt, retry_after):
+    """Seconds to wait before the next try, or None to stop (the site asked for more than a minute)."""
+    floor = 0.0
+    if retry_after:
+        retry_after = retry_after.strip()
+        if retry_after.isdigit():
+            floor = float(retry_after)
+        else:
+            try:
+                floor = (email.utils.parsedate_to_datetime(retry_after) - dt.datetime.now(dt.timezone.utc)).total_seconds()
+            except (TypeError, ValueError):
+                floor = 0.0
+    if floor > 60:
+        return None
+    return max(floor, random.uniform(0, min(30, 2 * 2 ** attempt)))  # bounded backoff with full jitter
+
+
+def _get(url, host, want_body=True, limit=3_000_000):
+    """One polite GET with retries for short-lived errors. Returns (status, body, content type, raw bytes)."""
+    for attempt in range(ATTEMPTS):
+        _wait_turn(host)
+        req = urllib.request.Request(url, headers={"User-Agent": UA,
+                                                   "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8"})
+        after = None
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                ctype = r.headers.get("Content-Type", "")
+                if not want_body:
+                    return r.status, "", ctype, b""
+                if "pdf" in ctype.lower():
+                    return r.status, "", ctype, r.read(25_000_000)
+                return r.status, r.read(limit).decode("utf-8", "replace"), ctype, b""
+        except urllib.error.HTTPError as e:
+            code, after = e.code, e.headers.get("Retry-After") if e.headers else None
+        except Exception:
+            code = 0
+        finally:
+            _host_last[host] = time.monotonic()
+        if code not in RETRY or attempt == ATTEMPTS - 1:
+            return code, "", "", b""
+        delay = _retry_delay(attempt, after)
+        if delay is None:
+            return code, "", "", b""
+        time.sleep(delay)
+
+
+def _robots_rules(parts, host):
+    """True (all allowed), False (all disallowed) or a parser, per RFC 9309."""
+    origin = urlunsplit((parts.scheme, parts.netloc, "", "", ""))
+    if origin not in _robots:
+        code, body, _, _ = _get(origin + "/robots.txt", host, limit=500_000)
+        if code == 200:
+            rp = urllib.robotparser.RobotFileParser()
+            rp.parse(body.splitlines())
+            _robots[origin] = rp
+        else:
+            # 4xx (including 401/403): no usable rules, so everything is allowed.
+            # 5xx or no answer: the site can't say, so assume it asks bots to stay away.
+            _robots[origin] = 400 <= code < 500
+    return _robots[origin]
+
+
+def robots_allow(url):
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    with _lock_for(host):
+        rules = _robots_rules(parts, host)
+    return rules if isinstance(rules, bool) else rules.can_fetch(BOT, url)
+
+
+def fetch(url, want_body=True):
+    """(status, text, content type). For a PDF the text is its extracted text, "" if unreadable."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    if not robots_allow(url):
+        return ROBOTS, "", ""
+    with _lock_for(host):
+        code, body, ctype, raw = _get(url, host, want_body)
+    if raw:
+        body = pdf_text(raw)
+    return code, body, ctype
 
 
 def check_listing(r):
@@ -42,19 +172,22 @@ def check_listing(r):
         return r, "gone", code
     if code != 200:
         return r, "blocked", code
-    if "pdf" in ctype:
-        return r, "pdf", code  # PDF text is not checked here; an AI or person confirms these
     q = norm(r["quote"])
+    if "pdf" in ctype.lower():
+        # PDF text can come out garbled, so a PDF only ever confirms here; anything else is left for another check.
+        return r, ("ok" if any(has_quote(q, v) for v in pdf_variants(body)) else "pdf"), code
     page = text_of(body)
-    if r.get("evidence_type") == "job_posting" and any(marker in page for marker in (
-            "this job has expired", "this posting has expired", "this position has been filled",
-            "this job is no longer available", "this posting is no longer available")):
-        return r, "gone", code
-    if q and (" " + q + " ") in (" " + page + " "):
+    if r.get("evidence_type") == "job_posting" and any(marker in page for marker in EXPIRED):
+        return r, "expired", code
+    if has_quote(q, page):
         return r, "ok", code
     if len(page.split()) < 250:
         return r, "thin", code  # page builds its text with JavaScript; a browser or AI confirms these
     return r, "words_missing", code
+
+
+def _new_week(last):
+    return not last or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last)).days >= 6
 
 
 def main():
@@ -79,18 +212,16 @@ def main():
             add_source("US", info.get(key))
         links.append(("US", {"name": "Federal bonding", "url": "https://bonds4jobs.com/"}))
         urls = sorted({r["url"] for _, r in links})
-        codes = dict(zip(urls, ex.map(lambda u: fetch(u)[0], urls)))
+        codes = dict(zip(urls, ex.map(lambda u: fetch(u, want_body=False)[0], urls)))
     tally, problems, blocked = {}, [], []
     for r, result, code in results:
         c = checks.setdefault(r["ledger_id"], {})
-        prev = c.get("last_counted", c.get("last_try"))  # a hand run in the same week must not count as another week
-        new_week = not prev or (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(prev)).days >= 6
+        new_week = _new_week(c.get("last_counted", c.get("last_try")))  # a hand run in the same week must not count again
         c["last_try"], c["last_result"] = TODAY, result
         tally[result] = tally.get(result, 0) + 1
-        if result in ("gone", "words_missing") and r["verdict"] == "VERIFIED":
-            c.setdefault("archived_since", TODAY)
         if result == "ok":
-            c.pop("archived_since", None)
+            for k in ("archived_since", "misses", "last_miss"):
+                c.pop(k, None)
             if r["verdict"] == "HISTORICAL":
                 problems.append((r, "past source reappeared, review in context before restoring"))
             c["last_ok"], c["blocked_weeks"] = TODAY, 0
@@ -100,19 +231,34 @@ def main():
                 c["blocked_weeks"] = c.get("blocked_weeks", 0) + 1
             if r["verdict"] == "HISTORICAL" or c.get("archived_since"):
                 continue
-            why = {"blocked": f"could not open (HTTP {code})", "pdf": "PDF, confirm by hand or with AI", "thin": "short or dynamic page, check in a browser"}[result]
+            why = {"blocked": "the site's robots.txt asks bots not to check it" if code == ROBOTS else f"could not open (HTTP {code})",
+                   "pdf": "PDF text didn't show the quote, confirm by hand or with AI",
+                   "thin": "short or dynamic page, check in a browser"}[result]
             (problems if c["blocked_weeks"] >= 3 else blocked).append((r, f"{why}, {c['blocked_weeks']} week(s) running"))
-        else:
+        else:  # the page was read and the words weren't there
             c["blocked_weeks"] = 0
+            if _new_week(c.get("last_miss")):
+                c["misses"], c["last_miss"] = c.get("misses", 0) + 1, TODAY
+            if r["verdict"] == "VERIFIED" and (result == "expired" or c["misses"] >= MISSES_TO_PAST):
+                c.setdefault("archived_since", TODAY)
             if r["verdict"] == "HISTORICAL" or (c.get("archived_since") and c["archived_since"] != TODAY):
                 continue
-            problems.append((r, "page missing or posting expired" if result == "gone" else "source quote was not found"))
+            what = {"gone": "page missing", "expired": "job posting says it has expired",
+                    "words_missing": "source quote was not found"}[result]
+            if c.get("archived_since"):
+                what += ", moved to past evidence"
+            elif r["verdict"] == "VERIFIED":
+                what += ", first miss (moves to past evidence if next week's check misses it too)"
+            problems.append((r, what))
     # Availability and content review are separate. Never advance a review date here.
     lp = ROOT / "data/link_checks.json"
     prior = json.loads(lp.read_text(encoding="utf-8")) if lp.exists() else {}
     availability, dead_links = {}, []
     for url, status in codes.items():
         old = prior.get(url, {})
+        if status == ROBOTS:
+            availability[url] = {"attempt": TODAY, "status": "robots.txt"}
+            continue
         entry = {"attempt": TODAY, "status": status}
         if status != 200:
             entry["failed_since"] = old.get("failed_since", TODAY)

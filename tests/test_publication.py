@@ -3,6 +3,7 @@ import datetime as dt
 import json
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest.mock import patch
 from xml.etree import ElementTree as ET
@@ -28,10 +29,57 @@ class EvidenceTests(unittest.TestCase):
         listing = {"quote": self.quote, "evidence_url": "https://example.org/", "evidence_type": "job_posting"}
         html = "This job has expired. " + self.quote
         with patch.object(checker, "fetch", return_value=(200, html, "text/html")):
-            self.assertEqual(checker.check_listing(listing)[1], "gone")
+            self.assertEqual(checker.check_listing(listing)[1], "expired")
+
+    def test_pdf_only_confirms(self):
+        listing = {"quote": self.quote, "evidence_url": "https://example.org/p.pdf"}
+        hyphenated = self.quote.replace("convictions", "con-\nvictions").replace("fi", "\ufb01")
+        for text, expected in [(hyphenated, "ok"), ("Unrelated text " * 400, "pdf"), ("", "pdf")]:
+            with patch.object(checker, "fetch", return_value=(200, text, "application/pdf")):
+                self.assertEqual(checker.check_listing(listing)[1], expected)
+
+    def test_robots_txt(self):
+        rules = "User-agent: FairHireRadarBot\nDisallow: /private\n\nUser-agent: *\nDisallow: /\n"
+        cases = [((200, rules, "text/plain", b""), "https://a.example/private/x", False),
+                 ((200, rules, "text/plain", b""), "https://a.example/jobs", True),
+                 ((403, "", "", b""), "https://b.example/jobs", True),
+                 ((404, "", "", b""), "https://c.example/jobs", True),
+                 ((503, "", "", b""), "https://d.example/jobs", False)]
+        for answer, url, allowed in cases:
+            with patch.object(checker, "_get", return_value=answer):
+                self.assertEqual(checker.robots_allow(url), allowed, url)
+        with patch.object(checker, "robots_allow", return_value=False):
+            self.assertEqual(checker.check_listing({"quote": self.quote, "evidence_url": "https://e.example/"})[1:],
+                             ("blocked", checker.ROBOTS))
+
+    def test_retries_only_short_lived_errors(self):
+        class Page:
+            status, headers = 200, {"Content-Type": "text/html"}
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self, n): return b"hello"
+        def answers(*codes):
+            it = iter(codes)
+            def urlopen(req, timeout):
+                self.assertTrue(req.get_header("User-agent").startswith("FairHireRadarBot/"))
+                code = next(it)
+                if code == 200:
+                    return Page()
+                raise urllib.error.HTTPError(req.full_url, code, "x", {}, None)
+            return urlopen
+        with patch.object(checker.time, "sleep"):
+            for codes, expected, calls in [((503, 503, 200), 200, 3), ((403, 200), 403, 1), ((429, 429, 429), 429, 3)]:
+                opener = answers(*codes)
+                with patch.object(checker.urllib.request, "urlopen", side_effect=opener) as m:
+                    self.assertEqual(checker._get("https://f.example/", "f.example")[0], expected)
+                    self.assertEqual(m.call_count, calls)
+            with patch.object(checker.urllib.request, "urlopen",
+                              side_effect=urllib.error.HTTPError("u", 429, "x", {"Retry-After": "3600"}, None)) as m:
+                self.assertEqual(checker._get("https://g.example/", "g.example")[0], 429)
+                self.assertEqual(m.call_count, 1)  # asked to wait an hour: stop, don't hammer
 
     def test_past_is_separate_from_temporary_failure(self):
-        for result, status in [("gone", "past"), ("words_missing", "past"), ("ok", "ok"),
+        for result, status in [("gone", "weak"), ("words_missing", "weak"), ("expired", "weak"), ("ok", "ok"),
                                ("blocked", "ok"), ("thin", "ok"), ("pdf", "ok")]:
             check = {"last_ok": "2026-12-19", "last_result": result, "last_try": "2026-12-21"}
             self.assertEqual(build.source_status(self.row, check, self.today), status)
@@ -59,16 +107,39 @@ class EvidenceTests(unittest.TestCase):
                 "ledger_id,state,employer,evidence_url,quote,verdict\n"
                 "FCE-0001,nevada,Example,https://example.org/,Hiring locally,VERIFIED\n", encoding="utf-8")
             (data / "state_resources.json").write_text('{"states":{}}', encoding="utf-8")
-            def run(code, day):
+            def run(code, day, text="Hiring locally"):
                 with patch.object(checker, "TODAY", day), patch.object(checker, "fetch",
-                        return_value=(code, "Hiring locally", "text/html")):
+                        return_value=(code, text, "text/html")):
                     checker.main()
                 return json.loads((data / "checks.json").read_text(encoding="utf-8"))["FCE-0001"]
-            self.assertIn("archived_since", run(404, "2026-12-21"))
-            self.assertIn("archived_since", run(403, "2026-12-22"))
-            self.assertEqual(run(403, "2026-12-22")["blocked_weeks"], 1)
-            self.assertEqual(run(403, "2026-12-29")["blocked_weeks"], 2)
-            self.assertNotIn("archived_since", run(200, "2027-01-04"))
+            first = run(404, "2026-12-21")  # one miss is not enough
+            self.assertNotIn("archived_since", first)
+            self.assertEqual(first["misses"], 1)
+            self.assertEqual(run(404, "2026-12-22")["misses"], 1)  # a second run the same week doesn't count
+            self.assertIn("archived_since", run(404, "2026-12-28"))  # missing two weeks running
+            self.assertIn("archived_since", run(403, "2026-12-29"))
+            self.assertEqual(run(403, "2026-12-29")["blocked_weeks"], 1)
+            self.assertEqual(run(403, "2027-01-05")["blocked_weeks"], 2)
+            back = run(200, "2027-01-12")
+            self.assertNotIn("archived_since", back)
+            self.assertNotIn("misses", back)
+            self.assertEqual(run(404, "2027-01-19")["misses"], 1)
+            self.assertEqual(run(403, "2027-01-26")["misses"], 1)  # a page that won't open neither adds nor clears a miss
+            self.assertIn("archived_since", run(200, "2027-02-02", text="Something else entirely " * 100))
+
+    def test_expired_posting_moves_at_once(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(checker, "ROOT", Path(temp)):
+            data = Path(temp) / "data"
+            data.mkdir()
+            (data / "employers.csv").write_text(
+                "ledger_id,state,employer,evidence_url,quote,verdict,evidence_type\n"
+                "FCE-0001,nevada,Example,https://example.org/,Hiring locally,VERIFIED,job_posting\n", encoding="utf-8")
+            (data / "state_resources.json").write_text('{"states":{}}', encoding="utf-8")
+            with patch.object(checker, "TODAY", "2026-12-21"), patch.object(checker, "fetch",
+                    return_value=(200, "This job has expired. Hiring locally", "text/html")):
+                checker.main()
+            c = json.loads((data / "checks.json").read_text(encoding="utf-8"))["FCE-0001"]
+            self.assertEqual((c["last_result"], c["archived_since"]), ("expired", "2026-12-21"))
 
     def test_source_links(self):
         with self.assertRaises(ValueError):

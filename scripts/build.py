@@ -81,11 +81,13 @@ def source_status(row, check, today):
     reviewed = parse_date(row.get("our_check_date"))
     if check.get("archived_since"):
         return "past"
-    # Only a check that read the page can count against it. A page the checker could not open or read
-    # (blocked, thin, pdf) is no evidence either way: it stays a lead while something confirmed it in the
-    # last 14 days, whichever check happened to run last.
-    if last_try and (not reviewed or last_try >= reviewed) and check.get("last_result") in ("gone", "words_missing"):
-        return "past"
+    # Only a check that read the page can count against it, and one miss isn't enough: the weekly check
+    # sets archived_since after misses in two weeks running, or at once for an expired job posting. A
+    # first miss shows as needs a check. A page the checker could not open or read (blocked, thin, pdf)
+    # is no evidence either way: it stays a lead while something confirmed it in the last 14 days,
+    # whichever check happened to run last.
+    if last_try and (not reviewed or last_try >= reviewed) and check.get("last_result") in ("gone", "words_missing", "expired"):
+        return "weak"
     last = max(filter(None, (reviewed, parse_date(check.get("last_ok")))), default=None)
     return "ok" if last and (today - last).days <= 14 else "weak"
 
@@ -292,8 +294,9 @@ def faq_items(code, name, ok, res, law=None):
          "Each quote comes from the linked source. News reports and partner lists can describe past hires. "
          "Only the employer can explain its current policy."),
         ("How often are listings checked?",
-         "Each week software tries to match the recorded words. A missing source moves a previously supported lead "
-         "to past evidence, where it stays listed: an employer that opened its door before is still worth asking. "
+         "Each week software tries to match the recorded words. If they’re missing, the lead goes under needs a "
+         "check. If they’re still missing a week later, or a job posting says it has expired, it moves to past "
+         "evidence, where it stays listed: an employer that opened its door before is still worth asking. "
          "A page the software can’t open or read stays a lead while another automated check confirmed it in the "
          "last 14 days. After that it goes under needs a check."),
         ("Does this cost anything?", f"No. {SITE} is free, with no sign-up and no ads."),
@@ -565,7 +568,7 @@ def how_page(emps, today):
   </section>
   <section class="sec" aria-labelledby="w-h">
     <h2 id="w-h" class="h2">How it stays current</h2>
-    <p style="margin:0">Each week software tries to match the full quote, ignoring formatting. A page it can’t open or read, such as a blocked page or a PDF, stays a lead while another automated check (a browser with AI, or PDF text) confirmed it in the last 14 days. After that, or when a lead is uncertain, it goes under “Needs a check.” A missing page or changed quote moves a previously supported lead to past evidence. We keep its source and date, and it stays a lead. A link check alone cannot establish current hiring.</p>
+    <p style="margin:0">Each week software tries to match the full quote, ignoring formatting. A page it can’t open or read, such as a blocked page, stays a lead while another automated check (a browser with AI, or PDF text) confirmed it in the last 14 days. After that, or when a lead is uncertain, it goes under “Needs a check.” If the software reads the page and the quote is missing, the lead goes under “Needs a check.” If it’s still missing a week later, or a job posting says it has expired, the lead moves to past evidence. We keep its source and date, and it stays a lead. A link check alone cannot establish current hiring. Our checker names itself FairHireRadarBot, follows each site’s robots.txt and waits between visits to the same site.</p>
   </section>
   <section class="sec" aria-labelledby="n-h">
     <h2 id="n-h" class="h2">What we do not measure</h2>
