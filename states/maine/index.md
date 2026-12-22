@@ -6,7 +6,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **The Nonantum Resort** (resort hotel, Kennebunkport, ME). Employer page: “We are incredibly proud to be an inclusive, second-chance employer.” Source: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last recorded 2026-12-21.
+- **The Nonantum Resort** (resort hotel, Kennebunkport, ME). Employer page: “By hiring non-violent offenders we are actively working to break barriers and reduce the stigma associated with periods of incarceration.” Source: https://www.nonantumresort.com/careers . Last recorded 2026-12-22.
 - **MaineWorks** (recovery and reentry employment nonprofit, Portland, ME). Government or program list: “provide meaningful employment opportunities for people in recovery from substance use disorder and reentry from jail and prison” Source: https://legislature.maine.gov/testimony/resources/JUD20260108Walsh134106435403541207.pdf . Last recorded 2026-12-22.
 - **Unlocked Labs** (software development, Portland, ME). Government or program list: “Unlocked Labs has employed both Cole and Preston as software engineers working remotely from Maine State Prison and Mountain View Correctional Center.” Source: https://www.maine.gov/corrections/node/323 . Last recorded 2026-12-21.
 
@@ -16,9 +16,9 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Past evidence
 
-Each of these employers said in public, at some point, that it hires or welcomes people with records. That posting or page has since come down or changed. That doesn’t close the door: an employer that has opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires for, what it looks for and what it takes to get there.
+Each of these employers said in public, at some point, that it hires or welcomes people with records. Since then, that posting or page has come down or changed, or it sits on a site that asks automated checkers like ours to stay away. That doesn’t close the door: an employer that has opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires for, what it looks for and what it takes to get there.
 
-- No listings.
+- **The Nonantum Resort** (resort hotel, Kennebunkport, ME). Employer page: “We are incredibly proud to be an inclusive, second-chance employer.” Source: https://www.linkedin.com/posts/the-nonantum-resort_secondchancehiring-inclusiveworkplace-activity-7462532563782287360-GPf9 . Last recorded 2026-12-21.
 
 ## First week home
 

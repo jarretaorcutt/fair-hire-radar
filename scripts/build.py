@@ -64,7 +64,8 @@ NOTICE = ("Automated search and weekly updates. No human has checked these listi
 DISCLAIMER = (f"{SITE} is independent. {NOTICE} Sources can change or be wrong. "
               "For legal questions, confirm the rules with the agency or a lawyer. This is general information only.")
 PAST = ("Each of these employers said in public, at some point, that it hires or welcomes people with records. "
-        "That posting or page has since come down or changed. That doesn’t close the door: an employer that has "
+        "Since then, that posting or page has come down or changed, or it sits on a site that asks automated "
+        "checkers like ours to stay away. That doesn’t close the door: an employer that has "
         "opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it "
         "doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires "
         "for, what it looks for and what it takes to get there.")

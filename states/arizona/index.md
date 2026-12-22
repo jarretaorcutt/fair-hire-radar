@@ -6,7 +6,7 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **Awake Window & Door Co.** (window and door manufacturing, Gilbert, AZ). Employer page: “More than half of our workforce is made up of people who were formerly incarcerated” Source: https://www.linkedin.com/posts/awake-window-door-co_what-hiring-someone-who-served-20-years-in-activity-7419421571305402369-EE96 . Last recorded 2026-12-21.
+- **Awake Window & Door Co.** (window and door manufacturing, Gilbert, AZ). Employer page: “Whether you have a record or just want to work at a company that is part of the solution, Awake would love to have you join our team.” Source: https://awakewdc.com/careers . Last recorded 2026-12-22.
 - **Cuttin' Up Barbershop** (barbershop, Phoenix, AZ). News report: “he hires people transitioning out of the prison system to work in his shop.” Source: https://www.abc15.com/news/uplifting-arizona/valley-barbershop-provides-fresh-cuts-for-customers-fresh-starts-for-barbers . Last recorded 2026-12-22.
 - **JPMorgan Chase** (national bank, Phoenix, AZ). Employer page: “JPMorgan Chase announced today it has launched a community-based hiring model in Phoenix to help remove barriers for qualified people with criminal backgrounds to secure employment at JPMorgan Chase.” Source: https://www.jpmorganchase.com/newsroom/press-releases/2022/jpmc-expands-second-chance-hiring-efforts-to-phoenix . Last recorded 2026-12-22.
 - **Televerde** (sales and customer care company, Phoenix, AZ). Employer page: “We welcome talent from every background—including those ready to turn a second chance into a lifelong career.” Source: https://televerde.com/about/careers/ . Last recorded 2026-12-22.
@@ -18,9 +18,9 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Past evidence
 
-Each of these employers said in public, at some point, that it hires or welcomes people with records. That posting or page has since come down or changed. That doesn’t close the door: an employer that has opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires for, what it looks for and what it takes to get there.
+Each of these employers said in public, at some point, that it hires or welcomes people with records. Since then, that posting or page has come down or changed, or it sits on a site that asks automated checkers like ours to stay away. That doesn’t close the door: an employer that has opened its door to people with records before is still a fair chance lead. It doesn’t lower the bar, and it doesn’t mean a job is open now. If you want to work there, contact the business directly. Ask what it hires for, what it looks for and what it takes to get there.
 
-- No listings.
+- **Awake Window & Door Co.** (window and door manufacturing, Gilbert, AZ). Employer page: “More than half of our workforce is made up of people who were formerly incarcerated” Source: https://www.linkedin.com/posts/awake-window-door-co_what-hiring-someone-who-served-20-years-in-activity-7419421571305402369-EE96 . Last recorded 2026-12-21.
 
 ## First week home
 
