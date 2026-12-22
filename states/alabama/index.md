@@ -1,15 +1,15 @@
 # Fair chance jobs in Alabama
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Packers Sanitation Services Inc. (PSSI)** (industrial sanitation company, Baker Hill, AL). News report: “In interviews, some PSSI workers felt conflicted about PSSI’s safety record because they were grateful that the company hires people with felony convictions and pays above minimum wage.” Source: https://www.nbcnews.com/news/us-news/company-gives-formerly-incarcerated-people-second-chance-workers-face-job-n1266718 . Last recorded 2026-12-21.
+- **Packers Sanitation Services Inc. (PSSI)** (industrial sanitation company, Baker Hill, AL). News report: “In interviews, some PSSI workers felt conflicted about PSSI’s safety record because they were grateful that the company hires people with felony convictions and pays above minimum wage.” Source: https://www.nbcnews.com/news/us-news/company-gives-formerly-incarcerated-people-second-chance-workers-face-job-n1266718 . Last recorded 2026-12-22.
 - **DDS Solutions** (asset-based logistics agency, Birmingham, AL). News report: “Woods said 50% of his employees are either recovering addicts or have a criminal history.” Source: https://www.al.com/news/2023/10/second-chance-job-fair-these-jefferson-county-employers-are-hiring-people-with-records.html . Last recorded 2026-12-20.
-- **Urban Alchemy (Birmingham HEART team)** (reentry employment and street outreach nonprofit, Birmingham, AL). News report: “After being released from prison, Williams immediately joined Urban Alchemy's HEART team.” Source: https://www.wbrc.com/2025/04/03/urban-alchemys-heart-team-changes-lives-both-sides-birminghams-homelessness-crisis/ . Last recorded 2026-12-21.
-- **Turner Construction Company** (construction services company, Huntsville, AL). Government or program list: “This partnership focuses on providing job opportunities for probationers and parolees at the Huntsville Field Office and Day Reporting Center.” Source: https://paroles.alabama.gov/2021/08/19/alabama-bureau-of-pardons-and-paroles-collaborates-with-turner-construction-company-creates-job-opportunities-to-reduce-recidivism/ . Last recorded 2026-12-21.
+- **Urban Alchemy (Birmingham HEART team)** (reentry employment and street outreach nonprofit, Birmingham, AL). News report: “After being released from prison, Williams immediately joined Urban Alchemy's HEART team.” Source: https://www.wbrc.com/2025/04/03/urban-alchemys-heart-team-changes-lives-both-sides-birminghams-homelessness-crisis/ . Last recorded 2026-12-22.
+- **Turner Construction Company** (construction services company, Huntsville, AL). Government or program list: “This partnership focuses on providing job opportunities for probationers and parolees at the Huntsville Field Office and Day Reporting Center.” Source: https://paroles.alabama.gov/2021/08/19/alabama-bureau-of-pardons-and-paroles-collaborates-with-turner-construction-company-creates-job-opportunities-to-reduce-recidivism/ . Last recorded 2026-12-22.
 - **Expedited Transport Agency (ETA)** (trucking and logistics company, Vestavia Hills, AL). News report: “meaning they employ people with criminal records or people in addiction recovery.” Source: https://www.al.com/news/2023/04/our-past-mistakes-do-not-define-us-local-trucking-company-eta-to-add-additional-staff-in-2023.html . Last recorded 2026-12-20.
 
 ## Needs a check

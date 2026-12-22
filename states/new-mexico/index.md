@@ -1,17 +1,17 @@
 # Fair chance jobs in New Mexico
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Fathers Building Futures** (reentry job training nonprofit, Albuquerque, NM). News report: “It's paid on-the-job training, it's part-time temporary employment, 25 hours a week, $15 an hour.” Source: https://www.abqjournal.com/good-news/fathers-building-futures-help-ex-cons-rebuild-their-lives/565855 . Last recorded 2026-12-21.
-- **New Mexico Reentry Center (social enterprise print shop)** (reentry nonprofit social enterprise, Albuquerque, NM). Job posting: “Justice-impacted applicants encouraged; training provided” Source: https://nmreentrycenter.org/app3 . Last recorded 2026-12-21.
-- **PESCO** (pipefitting and industrial fabrication company, Farmington, NM). Employer page: “It was only four days after his release from prison that Pedro began his career at PESCO.” Source: https://www.pescoinc.biz/employee-spotlight-pedro-stevens . Last recorded 2026-12-21.
-- **Edifice (Structures with Character)** (portable building and shed manufacturer, Las Cruces, NM). News report: “We’ve had a few of these guys and, so far, they have been very good experiences.” Source: https://shedbusinessjournal.com/building-up-in-the-southwest/ . Last recorded 2026-12-21.
-- **Escondido** (restaurant, Santa Fe, NM). News report: “I want my employees to have criminal backgrounds,” Source: https://www.santafenewmexican.com/news/business/fernando-ruizs-escondido-restaurant-now-serving-classic-dishes-and-second-chances/article_00636d86-58cd-11ef-8289-f758ecdf0bef.html . Last recorded 2026-12-21.
-- **Urban Alchemy (Santa Fe, Agape House)** (nonprofit social enterprise, Santa Fe, NM). News report: “The nonprofit, which primarily hires people who have been incarcerated” Source: https://www.santafenewmexican.com/news/local_news/for-employees-urban-alchemy-presence-in-santa-fe-a-boon/article_25b4edcb-7335-4a0f-9d67-dc54c27ccdac.html . Last recorded 2026-12-21.
+- **Fathers Building Futures** (reentry job training nonprofit, Albuquerque, NM). News report: “It's paid on-the-job training, it's part-time temporary employment, 25 hours a week, $15 an hour.” Source: https://www.abqjournal.com/good-news/fathers-building-futures-help-ex-cons-rebuild-their-lives/565855 . Last recorded 2026-12-22.
+- **New Mexico Reentry Center (social enterprise print shop)** (reentry nonprofit social enterprise, Albuquerque, NM). Job posting: “Justice-impacted applicants encouraged; training provided” Source: https://nmreentrycenter.org/app3 . Last recorded 2026-12-22.
+- **PESCO** (pipefitting and industrial fabrication company, Farmington, NM). Employer page: “It was only four days after his release from prison that Pedro began his career at PESCO.” Source: https://www.pescoinc.biz/employee-spotlight-pedro-stevens . Last recorded 2026-12-22.
+- **Edifice (Structures with Character)** (portable building and shed manufacturer, Las Cruces, NM). News report: “We’ve had a few of these guys and, so far, they have been very good experiences.” Source: https://shedbusinessjournal.com/building-up-in-the-southwest/ . Last recorded 2026-12-22.
+- **Escondido** (restaurant, Santa Fe, NM). News report: “I want my employees to have criminal backgrounds,” Source: https://www.santafenewmexican.com/news/business/fernando-ruizs-escondido-restaurant-now-serving-classic-dishes-and-second-chances/article_00636d86-58cd-11ef-8289-f758ecdf0bef.html . Last recorded 2026-12-22.
+- **Urban Alchemy (Santa Fe, Agape House)** (nonprofit social enterprise, Santa Fe, NM). News report: “The nonprofit, which primarily hires people who have been incarcerated” Source: https://www.santafenewmexican.com/news/local_news/for-employees-urban-alchemy-presence-in-santa-fe-a-boon/article_25b4edcb-7335-4a0f-9d67-dc54c27ccdac.html . Last recorded 2026-12-22.
 
 ## Needs a check
 

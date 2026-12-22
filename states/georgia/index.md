@@ -1,14 +1,14 @@
 # Fair chance jobs in Georgia
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Center for Employment Opportunities (CEO) Atlanta** (reentry employment nonprofit, Atlanta, GA). News report: “The program hires participants who were recently released from incarceration or are on probation” Source: https://www.cbsnews.com/atlanta/news/an-atlanta-parks-program-is-helping-former-inmates-start-over/ . Last recorded 2026-12-21.
+- **Center for Employment Opportunities (CEO) Atlanta** (reentry employment nonprofit, Atlanta, GA). News report: “The program hires participants who were recently released from incarceration or are on probation” Source: https://www.cbsnews.com/atlanta/news/an-atlanta-parks-program-is-helping-former-inmates-start-over/ . Last recorded 2026-12-22.
 - **DNS Logistics, LLC** (logistics company, McDonough, GA). Job posting: “We believe in second chances – SAP and felon-friendly” Source: https://www.snagajob.com/jobs/1321588040 . Last recorded 2026-12-21.
-- **Four Fourty Trucking Company, LLC** (trucking, Stone Mountain, GA). Government or program list: “Currently, 90% of the company's drivers were once incarcerated” Source: https://cviog.uga.edu/news/072926-second-chance-hiring.html . Last recorded 2026-12-21.
+- **Four Fourty Trucking Company, LLC** (trucking, Stone Mountain, GA). Government or program list: “Currently, 90% of the company's drivers were once incarcerated” Source: https://cviog.uga.edu/news/072926-second-chance-hiring.html . Last recorded 2026-12-22.
 
 ## Needs a check
 

@@ -1,25 +1,25 @@
 # Fair chance jobs in Colorado
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Bridge House (Ready to Work)** (homelessness services nonprofit, Boulder, CO). Employer policy or program: “He was released from probation and graduated in 2023 to his own apartment and a position as a Ready to Work Outdoor crew supervisor.” Source: https://boulderbridgehouse.org/success-story/scott-cs-story/ . Last recorded 2026-12-21.
-- **Center for Employment Opportunities (CEO) Colorado Springs** (reentry employment nonprofit, Colorado Springs, CO). Employer page: “CEO Colorado Springs has offered immediate, effective, and comprehensive employment services exclusively to individuals who have recently returned home from incarceration.” Source: https://www.ceoworks.org/locations/colorado-springs . Last recorded 2026-12-21.
-- **Bud's Warehouse (Belay Enterprises)** (apprenticeship-based shop, Denver, CO). Employer page: “Our shop is powered by apprentices—men and women rebuilding their lives after incarceration, homelessness, or addiction.” Source: https://www.budswarehouse.org/service/careers-at-buds/ . Last recorded 2026-12-21.
-- **Center for Employment Opportunities (CEO) Denver** (transitional jobs nonprofit, Denver, CO). Employer page: “The Center for Employment Opportunities (CEO) Denver provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration.” Source: https://www.ceoworks.org/locations/denver . Last recorded 2026-12-21.
-- **Esperanza Productions** (employer, Denver, CO). Employer page: “We partner with local nonprofits to support immigrants, people impacted by the justice system” Source: https://www.esperanzaproductionsllc.com/ . Last recorded 2026-12-21.
-- **Mile High WorkShop** (reentry workforce nonprofit, Denver, CO). Employer page: “One in three adults has a criminal record. That doesn't define them” Source: https://www.milehighworkshop.org/our-program . Last recorded 2026-12-21.
-- **R&R Head Labs** (employer, Denver, CO). Employer page: “providing a platform for formerly incarcerated individuals and other returning community members to flourish” Source: https://www.rrheadlabs.com/about . Last recorded 2026-12-21.
-- **Street2Life (Open Door Ministries)** (print shop social enterprise, Denver, CO). Employer page: “a real print shop where people coming off the street, through homelessness, abuse, addiction, trafficking, and incarceration, earn paid work” Source: https://www.street2life.com/our-story . Last recorded 2026-12-21.
-- **Urban Alchemy** (nonprofit social enterprise, Denver, CO). Employer page: “Urban Alchemy actively recruits persons with justice-involved backgrounds” Source: https://urban-alchemy.us/careers/ . Last recorded 2026-12-21.
+- **Bridge House (Ready to Work)** (homelessness services nonprofit, Boulder, CO). Employer policy or program: “He was released from probation and graduated in 2023 to his own apartment and a position as a Ready to Work Outdoor crew supervisor.” Source: https://boulderbridgehouse.org/success-story/scott-cs-story/ . Last recorded 2026-12-22.
+- **Center for Employment Opportunities (CEO) Colorado Springs** (reentry employment nonprofit, Colorado Springs, CO). Employer page: “CEO Colorado Springs has offered immediate, effective, and comprehensive employment services exclusively to individuals who have recently returned home from incarceration.” Source: https://www.ceoworks.org/locations/colorado-springs . Last recorded 2026-12-22.
+- **Bud's Warehouse (Belay Enterprises)** (apprenticeship-based shop, Denver, CO). Employer page: “Our shop is powered by apprentices—men and women rebuilding their lives after incarceration, homelessness, or addiction.” Source: https://www.budswarehouse.org/service/careers-at-buds/ . Last recorded 2026-12-22.
+- **Center for Employment Opportunities (CEO) Denver** (transitional jobs nonprofit, Denver, CO). Employer page: “The Center for Employment Opportunities (CEO) Denver provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration.” Source: https://www.ceoworks.org/locations/denver . Last recorded 2026-12-22.
+- **Esperanza Productions** (employer, Denver, CO). Employer page: “We partner with local nonprofits to support immigrants, people impacted by the justice system” Source: https://www.esperanzaproductionsllc.com/ . Last recorded 2026-12-22.
+- **Mile High WorkShop** (reentry workforce nonprofit, Denver, CO). Employer page: “One in three adults has a criminal record. That doesn't define them” Source: https://www.milehighworkshop.org/our-program . Last recorded 2026-12-22.
+- **R&R Head Labs** (employer, Denver, CO). Employer page: “providing a platform for formerly incarcerated individuals and other returning community members to flourish” Source: https://www.rrheadlabs.com/about . Last recorded 2026-12-22.
+- **Street2Life (Open Door Ministries)** (print shop social enterprise, Denver, CO). Employer page: “a real print shop where people coming off the street, through homelessness, abuse, addiction, trafficking, and incarceration, earn paid work” Source: https://www.street2life.com/our-story . Last recorded 2026-12-22.
+- **Urban Alchemy** (nonprofit social enterprise, Denver, CO). Employer page: “Urban Alchemy actively recruits persons with justice-involved backgrounds” Source: https://urban-alchemy.us/careers/ . Last recorded 2026-12-22.
 - **Women's Bean Project** (food products and transitional employment, Denver, CO). News report: “a transitional employment program that helps women who struggle to find and keep jobs, often due to chronic addiction, imprisonment, and/or homelessness.” Source: https://standtogether.org/stories/the-economy/womens-bean-project-is-helping-with-transitional-employment . Last recorded 2026-12-21.
 
 ## Needs a check
 
-- **Alliance for Higher Education in Prison** (higher education nonprofit, Denver, CO). Employer page: “working to ensuring that our team, at every level, includes people directly impacted by incarceration.” Source: https://www.higheredinprison.org/careers . Last recorded 2026-12-21.
+- **Alliance for Higher Education in Prison** (higher education nonprofit, Denver, CO). Employer page: “working to ensuring that our team, at every level, includes people directly impacted by incarceration.” Source: https://www.higheredinprison.org/careers . Last recorded 2026-12-22.
 
 ## Past evidence
 

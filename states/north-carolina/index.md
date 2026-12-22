@@ -1,17 +1,17 @@
 # Fair chance jobs in North Carolina
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Deep Time (Deep Time Coffee)** (coffee shop and cafe, Asheville, NC). News report: “provides second-chance employment and support for people returning to society after incarceration” Source: https://wlos.com/news/local/asheville-deep-time-coffee-shop-second-chance-prison-release-employment-formerly-incarcerated-sojourner-program . Last recorded 2026-12-21.
-- **Center for Employment Opportunities (CEO) Charlotte** (reentry employment nonprofit, Charlotte, NC). Third-party report: “meets a community-identified need for second chance employment by providing reentry support to individuals returning home from prison” Source: https://greenlightfund.org/organization/center-for-employment-opportunities/charlotte/ . Last recorded 2026-12-21.
+- **Deep Time (Deep Time Coffee)** (coffee shop and cafe, Asheville, NC). News report: “provides second-chance employment and support for people returning to society after incarceration” Source: https://wlos.com/news/local/asheville-deep-time-coffee-shop-second-chance-prison-release-employment-formerly-incarcerated-sojourner-program . Last recorded 2026-12-22.
+- **Center for Employment Opportunities (CEO) Charlotte** (reentry employment nonprofit, Charlotte, NC). Third-party report: “meets a community-identified need for second chance employment by providing reentry support to individuals returning home from prison” Source: https://greenlightfund.org/organization/center-for-employment-opportunities/charlotte/ . Last recorded 2026-12-22.
 - **City of Durham (Transitional Jobs Program)** (city government, Durham, NC). Government or program list: “offers specific programming for eligible people with criminal backgrounds/convictions” Source: https://www.durhamnc.gov/571/Justice-Involved . Last recorded 2026-12-21.
-- **D3 Delivery LLC** (moving company, Fayetteville, NC). News report: “The first thing I say in my interviews is that having a criminal history here is not a big deal.” Source: https://abc11.com/post/second-chance-nc-business-d3-delivery-moving-company-helps-formerly-incarcerated-individuals-find-work-fayetteville/18900730/ . Last recorded 2026-12-21.
-- **Benevolence Farm** (farm and reentry program, Graham, NC). Employer policy or program: “In their first jobs after prison, residents re-adjust to the workforce within a supportive community here at Benevolence Farm.” Source: https://www.benevolencefarm.org/programs . Last recorded 2026-12-21.
-- **City of Winston-Salem (SOAR: Successful Outcomes After Release)** (city government, Winston-Salem, NC). Government or program list: “SOAR is a 6-month paid job training program for people who have been incarcerated or involved in the justice system.” Source: https://www.cityofws.org/3442/Reintegration-and-Youth-Development-Prog . Last recorded 2026-12-21.
+- **D3 Delivery LLC** (moving company, Fayetteville, NC). News report: “The first thing I say in my interviews is that having a criminal history here is not a big deal.” Source: https://abc11.com/post/second-chance-nc-business-d3-delivery-moving-company-helps-formerly-incarcerated-individuals-find-work-fayetteville/18900730/ . Last recorded 2026-12-22.
+- **Benevolence Farm** (farm and reentry program, Graham, NC). Employer policy or program: “In their first jobs after prison, residents re-adjust to the workforce within a supportive community here at Benevolence Farm.” Source: https://www.benevolencefarm.org/programs . Last recorded 2026-12-22.
+- **City of Winston-Salem (SOAR: Successful Outcomes After Release)** (city government, Winston-Salem, NC). Government or program list: “SOAR is a 6-month paid job training program for people who have been incarcerated or involved in the justice system.” Source: https://www.cityofws.org/3442/Reintegration-and-Youth-Development-Prog . Last recorded 2026-12-22.
 
 ## Needs a check
 

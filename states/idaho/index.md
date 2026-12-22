@@ -1,15 +1,15 @@
 # Fair chance jobs in Idaho
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Dennis Dillon Auto Park** (auto dealership group, Boise, ID). News report: “Dwayne Sessions is the president of Dennis Dillon, one of the last family-owned dealership groups in the Treasure Valley, and has been practicing what he calls second chance hiring for more than 20 years.” Source: https://www.ahlquistdev.com/the-idaho-workforce-and-more-second-chance-hiring/ . Last recorded 2026-12-21.
-- **Idaho Botanical Garden** (botanical garden, Boise, ID). News report: “We try to make the onboarding experience for them as much like what we do for any of the employees we hire.” Source: https://idahobusinessreview.com/2026/04/27/idaho-botanical-garden-east-boise-center-train-women/ . Last recorded 2026-12-21.
-- **Westside Drive In** (drive-in restaurant, Boise, ID). News report: “almost 90% of our employees at both places are either out of prison, in prison, homeless, you name it. So, we try to help them to rehabilitate them.” Source: https://www.kivitv.com/news/local-news/in-your-neighborhood/ada-county/america-250-famous-idaho-ice-cream-potato-helps-put-boise-landmark-on-the-map . Last recorded 2026-12-21.
-- **American Staffing Inc.** (staffing agency, Meridian, ID). Employer page: “We will not turn you away due to your background, most of our employers work with criminal records dependent on their policies and open position.” Source: https://americanstaffinginc.net/apply-today/ . Last recorded 2026-12-21.
+- **Dennis Dillon Auto Park** (auto dealership group, Boise, ID). News report: “Dwayne Sessions is the president of Dennis Dillon, one of the last family-owned dealership groups in the Treasure Valley, and has been practicing what he calls second chance hiring for more than 20 years.” Source: https://www.ahlquistdev.com/the-idaho-workforce-and-more-second-chance-hiring/ . Last recorded 2026-12-22.
+- **Idaho Botanical Garden** (botanical garden, Boise, ID). News report: “We try to make the onboarding experience for them as much like what we do for any of the employees we hire.” Source: https://idahobusinessreview.com/2026/04/27/idaho-botanical-garden-east-boise-center-train-women/ . Last recorded 2026-12-22.
+- **Westside Drive In** (drive-in restaurant, Boise, ID). News report: “almost 90% of our employees at both places are either out of prison, in prison, homeless, you name it. So, we try to help them to rehabilitate them.” Source: https://www.kivitv.com/news/local-news/in-your-neighborhood/ada-county/america-250-famous-idaho-ice-cream-potato-helps-put-boise-landmark-on-the-map . Last recorded 2026-12-22.
+- **American Staffing Inc.** (staffing agency, Meridian, ID). Employer page: “We will not turn you away due to your background, most of our employers work with criminal records dependent on their policies and open position.” Source: https://americanstaffinginc.net/apply-today/ . Last recorded 2026-12-22.
 
 ## Needs a check
 

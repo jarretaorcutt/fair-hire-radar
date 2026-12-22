@@ -1,16 +1,16 @@
 # Fair chance jobs in Hawaii
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Hawaii Foodservice Alliance (Maui Division)** (foodservice distribution, , HI). Employer page: “Through its Restorative Transitions Initiative, HFA offers opportunities to formerly incarcerated individuals” Source: https://www.hfahawaii.com/news/hawaii-employers-council-innovation-in-human-resources-award/ . Last recorded 2026-12-21.
-- **IHOP (Hilo restaurant)** (restaurant, Hilo, HI). News report: “has offered jobs to hundreds of people coming out of prison” Source: https://www.hawaiibusiness.com/secrets-of-success-after-prison/ . Last recorded 2026-12-21.
-- **Re-use Hawai'i** (nonprofit reuse and recycling, Honolulu, HI). News report: “Forty percent of our staff are folks that face barriers to employment, previously incarcerated folks, justice-involved folks.” Source: https://www.hawaiipublicradio.org/the-conversation/2026-11-30/recycling-nonprofit-celebrates-20-years-of-giving-new-life-to-old-waste . Last recorded 2026-12-21.
-- **Waikiki Business Improvement District (Aloha Ambassadors)** (business improvement district clean team, Honolulu, HI). News report: “The program employs low-risk, incarcerated people, and recently released people.” Source: https://www.staradvertiser.com/2024/05/15/hawaii-news/second-chance-former-inmate-hiring-program-supports-waikikis-aloha-ambassadors/ . Last recorded 2026-12-21.
-- **Waioli Kitchen & Bake Shop** (restaurant and bakeshop, Honolulu, HI). News report: “Waioli offers the women a bridge from cell to society.” Source: https://www.hawaiinewsnow.com/2022/10/15/waioli-restaurant-manoa-marks-100-years-serving-food-second-chances/ . Last recorded 2026-12-21.
+- **Hawaii Foodservice Alliance (Maui Division)** (foodservice distribution, , HI). Employer page: “Through its Restorative Transitions Initiative, HFA offers opportunities to formerly incarcerated individuals” Source: https://www.hfahawaii.com/news/hawaii-employers-council-innovation-in-human-resources-award/ . Last recorded 2026-12-22.
+- **IHOP (Hilo restaurant)** (restaurant, Hilo, HI). News report: “has offered jobs to hundreds of people coming out of prison” Source: https://www.hawaiibusiness.com/secrets-of-success-after-prison/ . Last recorded 2026-12-22.
+- **Re-use Hawai'i** (nonprofit reuse and recycling, Honolulu, HI). News report: “Forty percent of our staff are folks that face barriers to employment, previously incarcerated folks, justice-involved folks.” Source: https://www.hawaiipublicradio.org/the-conversation/2026-11-30/recycling-nonprofit-celebrates-20-years-of-giving-new-life-to-old-waste . Last recorded 2026-12-22.
+- **Waikiki Business Improvement District (Aloha Ambassadors)** (business improvement district clean team, Honolulu, HI). News report: “The program employs low-risk, incarcerated people, and recently released people.” Source: https://www.staradvertiser.com/2024/05/15/hawaii-news/second-chance-former-inmate-hiring-program-supports-waikikis-aloha-ambassadors/ . Last recorded 2026-12-22.
+- **Waioli Kitchen & Bake Shop** (restaurant and bakeshop, Honolulu, HI). News report: “Waioli offers the women a bridge from cell to society.” Source: https://www.hawaiinewsnow.com/2022/10/15/waioli-restaurant-manoa-marks-100-years-serving-food-second-chances/ . Last recorded 2026-12-22.
 
 ## Needs a check
 

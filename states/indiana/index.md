@@ -1,16 +1,16 @@
 # Fair chance jobs in Indiana
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Goodwill of Central and Southern Indiana (New Beginnings)** (nonprofit thrift stores and job training, Indianapolis, IN). Employer page: “Goodwill of Central & Southern Indiana is a proud second-chance employer, offering a career path and family-sustaining incomes to people with past experiences with the criminal justice system.” Source: https://www.goodwillindy.org/wp-content/uploads/2024/04/2024-Goodwill-New-Beginnings-Reentry-Celebration.pdf . Last recorded 2026-12-19.
-- **RecycleForce** (recycling and electronics refurbishing, Indianapolis, IN). News report: “RecycleForce will hire any person after they get out, regardless of the charges on their record, according to chief operating officer Tiana Johnson.” Source: https://mirrorindy.org/second-chance-employment-guide-prison-jail-reentry-indianapolis-jobs-2026/ . Last recorded 2026-12-21.
-- **Volumod** (employer, Indianapolis, IN). Employer page: “Volumod believes in second chances! We hire out of incarceration or addiction recovery and invest in our re-entry program” Source: https://www.volumod.com/impact . Last recorded 2026-12-21.
+- **Goodwill of Central and Southern Indiana (New Beginnings)** (nonprofit thrift stores and job training, Indianapolis, IN). Employer page: “Goodwill of Central & Southern Indiana is a proud second-chance employer, offering a career path and family-sustaining incomes to people with past experiences with the criminal justice system.” Source: https://www.goodwillindy.org/wp-content/uploads/2024/04/2024-Goodwill-New-Beginnings-Reentry-Celebration.pdf . Last recorded 2026-12-22.
+- **RecycleForce** (recycling and electronics refurbishing, Indianapolis, IN). News report: “RecycleForce will hire any person after they get out, regardless of the charges on their record, according to chief operating officer Tiana Johnson.” Source: https://mirrorindy.org/second-chance-employment-guide-prison-jail-reentry-indianapolis-jobs-2026/ . Last recorded 2026-12-22.
+- **Volumod** (employer, Indianapolis, IN). Employer page: “Volumod believes in second chances! We hire out of incarceration or addiction recovery and invest in our re-entry program” Source: https://www.volumod.com/impact . Last recorded 2026-12-22.
 - **Willoughby Industries** (employer, Indianapolis, IN). Employer page: “You have a long practice of hiring ex-offenders, which I find very interesting—especially because the retention rate is so great for you.” Source: https://willoughby-ind.com/knowledge-hub/news/willoughby-featured-on-wfyi-indianapolis/ . Last recorded 2026-12-21.
-- **Crossroads Solar** (solar manufacturing, South Bend, IN). Employer page: “We hire formerly incarcerated men and women, paying living wages with benefits and equipping them with valuable manufacturing skills.” Source: https://crossroads-solar.com/ . Last recorded 2026-12-21.
+- **Crossroads Solar** (solar manufacturing, South Bend, IN). Employer page: “We hire formerly incarcerated men and women, paying living wages with benefits and equipping them with valuable manufacturing skills.” Source: https://crossroads-solar.com/ . Last recorded 2026-12-22.
 
 ## Needs a check
 

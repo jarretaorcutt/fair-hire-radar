@@ -1,14 +1,14 @@
 # Fair chance jobs in Vermont
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Rhino Foods** (ice cream and food manufacturing, Burlington, VT). Government or program list: “Yes. Rhino Foods hires people with criminal records.” Source: https://secondchanceemployers.org/employer/rhino-foods . Last recorded 2026-12-21.
-- **Glavel** (foam glass gravel manufacturer, Essex, VT). News report: “Glavel has also found ways to promote social justice by working with the organization Working Fields, which connects Glavel with job candidates who have been previously incarcerated.” Source: https://passivehouseaccelerator.com/articles/exploring-glavel-s-new-saxon-hill-facility-with-founder-rob-conboy . Last recorded 2026-12-21.
-- **Middlebury College** (private liberal arts college, Middlebury, VT). News report: “Middlebury College hires them as regular employees of Dining Services.” Source: https://www.middlebury.edu/stories/news/2023/04/middleburys-inclusive-hiring-pilot-provides-opportunity-formerly-incarcerated-women . Last recorded 2026-12-21.
+- **Rhino Foods** (ice cream and food manufacturing, Burlington, VT). Government or program list: “Yes. Rhino Foods hires people with criminal records.” Source: https://secondchanceemployers.org/employer/rhino-foods . Last recorded 2026-12-22.
+- **Glavel** (foam glass gravel manufacturer, Essex, VT). News report: “Glavel has also found ways to promote social justice by working with the organization Working Fields, which connects Glavel with job candidates who have been previously incarcerated.” Source: https://passivehouseaccelerator.com/articles/exploring-glavel-s-new-saxon-hill-facility-with-founder-rob-conboy . Last recorded 2026-12-22.
+- **Middlebury College** (private liberal arts college, Middlebury, VT). News report: “Middlebury College hires them as regular employees of Dining Services.” Source: https://www.middlebury.edu/stories/news/2023/04/middleburys-inclusive-hiring-pilot-provides-opportunity-formerly-incarcerated-women . Last recorded 2026-12-22.
 
 ## Needs a check
 

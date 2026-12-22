@@ -1,22 +1,22 @@
 # Fair chance jobs in North Dakota
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Diesel Dogs Contracting (Diesel Dogs Trucking LLC)** (heavy equipment contracting company, Fargo, ND). Job posting: “People with a criminal record are encouraged to apply.” Source: https://dieseldogs.hireclick.com/jb/heavy-equipment-operator/view/234378 . Last recorded 2026-12-21.
-- **Double J Manufacturing and Repair** (metal manufacturing and repair, Gackle, ND). Employer page: “Double J has often been referred to as the job for second chances.” Source: https://www.doublejmfg.com/copy-of-about . Last recorded 2026-12-21.
+- **Diesel Dogs Contracting (Diesel Dogs Trucking LLC)** (heavy equipment contracting company, Fargo, ND). Job posting: “People with a criminal record are encouraged to apply.” Source: https://dieseldogs.hireclick.com/jb/heavy-equipment-operator/view/234378 . Last recorded 2026-12-22.
+- **Double J Manufacturing and Repair** (metal manufacturing and repair, Gackle, ND). Employer page: “Double J has often been referred to as the job for second chances.” Source: https://www.doublejmfg.com/copy-of-about . Last recorded 2026-12-22.
 - **Northwest Contracting, Inc.** (heavy construction contracting, ND). News report: ““I mean, they’re coming out,” said Northwest Contracting HR Director Keith Schmaltz, “and they’re looking for, you know, to get a second chance and find a job and hopefully make a career out of it. And we’re willing to offer that to them.”” Source: https://www.kxnet.com/news/state-news/fair-chance-job-fair-looks-to-remedy-americas-rising-unemployment-rates/ . Last recorded 2026-12-21.
-- **Pizza Hut (Veterans Mall location)** (franchise pizza restaurant, West Fargo, ND). News report: ““She was desperate and would give felons a second chance,” Otto said.” Source: https://www.inforum.com/news/west-fargo/how-the-workforce-shortage-pushed-a-west-fargo-business-to-look-for-ex-cons-to-help . Last recorded 2026-12-21.
+- **Pizza Hut (Veterans Mall location)** (franchise pizza restaurant, West Fargo, ND). News report: ““She was desperate and would give felons a second chance,” Otto said.” Source: https://www.inforum.com/news/west-fargo/how-the-workforce-shortage-pushed-a-west-fargo-business-to-look-for-ex-cons-to-help . Last recorded 2026-12-22.
 
 ## Needs a check
 
-- **Rough Rider Industries (ND Dept. of Corrections and Rehabilitation)** (state prison industries manufacturing, Bismarck, ND). Government or program list: “Since 1975, Rough Rider Industries (RRI) has worked to make top-quality goods and services while giving people a second chance.” Source: https://www.roughriderindustries.com/about-us/ . Last recorded 2026-12-21.
+- **Rough Rider Industries (ND Dept. of Corrections and Rehabilitation)** (state prison industries manufacturing, Bismarck, ND). Government or program list: “Since 1975, Rough Rider Industries (RRI) has worked to make top-quality goods and services while giving people a second chance.” Source: https://www.roughriderindustries.com/about-us/ . Last recorded 2026-12-22.
 - **Big Kernel Popcorn** (popcorn manufacturing, Fargo, ND). Government or program list: “This job fair is designed to assist people that may have possible barriers to employment, such as homelessness, lack of education, being recently dislocated, or a criminal background.” Source: https://www.jobsnd.com/fair-chance-job-fair-fargo . Last recorded 2026-12-19.
 - **GE Vernova (wind turbine blade plant)** (wind turbine blade manufacturing, Grand Forks, ND). Government or program list: “This Job Fair is designed to assist people that may have possible barriers to employment, such as homelessness, lack of education, recently dislocated, or a criminal background.” Source: https://www.jobsnd.com/fair-chance-job-fair-grand-forks . Last recorded 2026-12-19.
-- **Ham's Well Service Inc. and H&L Rental & Well Service** (oilfield well service company, West Hope, ND). Employer page: “Answering yes to these questions does not constitute an automatic rejection for employment.” Source: https://www.hamswellservice.com/careers . Last recorded 2026-12-21.
+- **Ham's Well Service Inc. and H&L Rental & Well Service** (oilfield well service company, West Hope, ND). Employer page: “Answering yes to these questions does not constitute an automatic rejection for employment.” Source: https://www.hamswellservice.com/careers . Last recorded 2026-12-22.
 
 ## Past evidence
 

@@ -1,18 +1,18 @@
 # Fair chance jobs in Massachusetts
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Jobs for the Future (JFF)** (workforce nonprofit, Boston, MA). Employer page: “We do not conduct background checks as a standard practice, and we encourage applications from people with records.” Source: https://www.jff.org/about/jff-careers/hiring-process/ . Last recorded 2026-12-21.
-- **New England Board of Higher Education (NEBHE)** (higher education policy nonprofit, Boston, MA). Employer page: “We are also committed to fair chance hiring and will consider qualified applicants with criminal histories” Source: https://www.nebhe.org/careers . Last recorded 2026-12-21.
-- **Project Place** (reentry nonprofit, Boston, MA). Employer page: “Finally, we offer transitional employment opportunities so clients can learn hands-on in a supportive environment.” Source: https://projectplace.org/who-we-help/incarcerated/ . Last recorded 2026-12-21.
-- **Roca, Inc.** (youth and adult intervention nonprofit, Chelsea, MA). Employer policy or program: “In TEP, participants work on Roca-supervised work crews and earn real wages for real work, while learning critical work skills.” Source: https://rocainc.org/who-we-are/our-story/ . Last recorded 2026-12-21.
-- **The Doggy Port** (pet grooming, East Boston, MA). Government or program list: “Successful program graduates will be placed roles as entry-level professional pet groomers, mobile pet groomers, and grooming business/customer service associates at The Doggy Port and Happy Tails.” Source: https://commcorp.org/press-releases/healey-driscoll-administration-awards-2.25-million-to-connect-returning-citizens-with-jobs-and-career-training . Last recorded 2026-12-21.
-- **UTEC** (youth development nonprofit, Lowell, MA). Employer page: “UTEC's target population is young people ages 17-25 in Lowell, Lawrence, and Haverhill, MA, who are out of school and have histories of gang involvement or incarceration.” Source: https://utecinc.org/our-young-adults/ . Last recorded 2026-12-21.
-- **Wash Cycle Laundry** (commercial laundry, Lynn, MA). Employer page: “We hire people overcoming incarceration, homelessness, and other barriers to work.” Source: https://washcyclelaundry.com/careers/ . Last recorded 2026-12-21.
+- **Jobs for the Future (JFF)** (workforce nonprofit, Boston, MA). Employer page: “We do not conduct background checks as a standard practice, and we encourage applications from people with records.” Source: https://www.jff.org/about/jff-careers/hiring-process/ . Last recorded 2026-12-22.
+- **New England Board of Higher Education (NEBHE)** (higher education policy nonprofit, Boston, MA). Employer page: “We are also committed to fair chance hiring and will consider qualified applicants with criminal histories” Source: https://www.nebhe.org/careers . Last recorded 2026-12-22.
+- **Project Place** (reentry nonprofit, Boston, MA). Employer page: “Finally, we offer transitional employment opportunities so clients can learn hands-on in a supportive environment.” Source: https://projectplace.org/who-we-help/incarcerated/ . Last recorded 2026-12-22.
+- **Roca, Inc.** (youth and adult intervention nonprofit, Chelsea, MA). Employer policy or program: “In TEP, participants work on Roca-supervised work crews and earn real wages for real work, while learning critical work skills.” Source: https://rocainc.org/who-we-are/our-story/ . Last recorded 2026-12-22.
+- **The Doggy Port** (pet grooming, East Boston, MA). Government or program list: “Successful program graduates will be placed roles as entry-level professional pet groomers, mobile pet groomers, and grooming business/customer service associates at The Doggy Port and Happy Tails.” Source: https://commcorp.org/press-releases/healey-driscoll-administration-awards-2.25-million-to-connect-returning-citizens-with-jobs-and-career-training . Last recorded 2026-12-22.
+- **UTEC** (youth development nonprofit, Lowell, MA). Employer page: “UTEC's target population is young people ages 17-25 in Lowell, Lawrence, and Haverhill, MA, who are out of school and have histories of gang involvement or incarceration.” Source: https://utecinc.org/our-young-adults/ . Last recorded 2026-12-22.
+- **Wash Cycle Laundry** (commercial laundry, Lynn, MA). Employer page: “We hire people overcoming incarceration, homelessness, and other barriers to work.” Source: https://washcyclelaundry.com/careers/ . Last recorded 2026-12-22.
 - **Hampden County Sheriff's Workforce Initiative** (county sheriff workforce program, Springfield, MA). Government or program list: “prioritizes formerly incarcerated, homeless, or chronically unemployed job seekers in Springfield” Source: https://www.mass.gov/info-details/community-empowerment-and-reinvestment-grant-awards . Last recorded 2026-12-21.
 
 ## Needs a check

@@ -1,15 +1,15 @@
 # Fair chance jobs in Utah
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **The Other Side Thrift Boutique** (thrift store social enterprise, Murray, UT). News report: “As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves.” Source: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/ . Last recorded 2026-12-21.
-- **Advantage Services, Inc.** (nonprofit social enterprise (landscaping, custodial, moving), Salt Lake City, UT). Employer policy or program: “Over the years we have adapted into a Social Enterprise model to provide supportive and permanent employment to anyone with any disability or those who are disadvantaged (homeless, coming out of Jail or prison, living below the poverty level. etc.).” Source: https://asofutah.com/wp-content/uploads/2023/02/2022-Final-Employment-Report.pdf . Last recorded 2026-12-21.
-- **LiveSwitch** (real-time video software company, Salt Lake City, UT). News report: “LiveSwitch believes in second chances.” Source: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/ . Last recorded 2026-12-21.
-- **Rize Sweet Rollz** (cinnamon roll bakery, South Salt Lake, UT). News report: “hires other former inmates who are also having a hard time finding work” Source: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/ . Last recorded 2026-12-21.
+- **The Other Side Thrift Boutique** (thrift store social enterprise, Murray, UT). News report: “As an enterprise run by former addicts and convicted felons, we have to go above and beyond to prove ourselves.” Source: https://voyageutah.com/interview/inspiring-conversations-with-sierra-belka-of-the-other-thrift-boutique/ . Last recorded 2026-12-22.
+- **Advantage Services, Inc.** (nonprofit social enterprise (landscaping, custodial, moving), Salt Lake City, UT). Employer policy or program: “Over the years we have adapted into a Social Enterprise model to provide supportive and permanent employment to anyone with any disability or those who are disadvantaged (homeless, coming out of Jail or prison, living below the poverty level. etc.).” Source: https://asofutah.com/wp-content/uploads/2023/02/2022-Final-Employment-Report.pdf . Last recorded 2026-12-22.
+- **LiveSwitch** (real-time video software company, Salt Lake City, UT). News report: “LiveSwitch believes in second chances.” Source: https://www.utahbusiness.com/press-releases/2026/07/01/liveswitch-launches-second-chance-hiring-initiative-justice-involved/ . Last recorded 2026-12-22.
+- **Rize Sweet Rollz** (cinnamon roll bakery, South Salt Lake, UT). News report: “hires other former inmates who are also having a hard time finding work” Source: https://www.deseret.com/utah/2026/05/30/casey-vanderhoef-cinnamon-roll-company-rise-sweet-rolls-life-after-incarceration/ . Last recorded 2026-12-22.
 
 ## Needs a check
 

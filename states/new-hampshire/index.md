@@ -1,14 +1,14 @@
 # Fair chance jobs in New Hampshire
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **MaineWorks (Manchester, NH branch)** (staffing agency, Manchester, NH). Employer page: “they've been overlooked by traditional employers because of things like incarceration” Source: https://maineworks.com/the-power-of-a-second-chance-why-maineworks-hires-differently/ . Last recorded 2026-12-21.
-- **Fold'd Community Diner (SOS Recovery Community Organization)** (community diner restaurant, Somersworth, NH). News report: “Seventy-five percent or higher of our employees are either in recovery or identify as in recovery, or they’re people who have come out of incarceration as well,” Source: https://www.nhbr.com/foldd-offers-a-second-chance/ . Last recorded 2026-12-21.
-- **4 Aces Diner** (classic diner restaurant, West Lebanon, NH). Government or program list: “Another 4 Aces tradition Doug and Stephanie uphold is their belief in giving people coming out of incarceration a fresh start.” Source: https://www.dismasofvt.org/about-us/how-it-all-started.html/article/2026/04/02/compassionate-employers . Last recorded 2026-12-21.
+- **MaineWorks (Manchester, NH branch)** (staffing agency, Manchester, NH). Employer page: “they've been overlooked by traditional employers because of things like incarceration” Source: https://maineworks.com/the-power-of-a-second-chance-why-maineworks-hires-differently/ . Last recorded 2026-12-22.
+- **Fold'd Community Diner (SOS Recovery Community Organization)** (community diner restaurant, Somersworth, NH). News report: “Seventy-five percent or higher of our employees are either in recovery or identify as in recovery, or they’re people who have come out of incarceration as well,” Source: https://www.nhbr.com/foldd-offers-a-second-chance/ . Last recorded 2026-12-22.
+- **4 Aces Diner** (classic diner restaurant, West Lebanon, NH). Government or program list: “Another 4 Aces tradition Doug and Stephanie uphold is their belief in giving people coming out of incarceration a fresh start.” Source: https://www.dismasofvt.org/about-us/how-it-all-started.html/article/2026/04/02/compassionate-employers . Last recorded 2026-12-22.
 
 ## Needs a check
 

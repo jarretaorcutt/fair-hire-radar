@@ -1,20 +1,20 @@
 # Fair chance jobs in West Virginia
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
 - **First Choice Services** (behavioral health nonprofit, Charleston, WV). News report: “First Choice Services is proud that of its roughly 200 employees—about 30%—are second-chance employees.” Source: https://www.wboy.com/news/west-virginia/how-first-choice-services-is-giving-a-second-chance-to-people-with-a-criminal-record/ . Last recorded 2026-12-21.
-- **Coalfield Development** (workforce development nonprofit, Huntington, WV). Third-party report: “Workforce programs are intentionally inclusive, with outreach that engages a broad range of applicants, including those facing employment barriers due to a criminal record.” Source: https://www.jff.org/idea/work-based-learning-framework/exemplars/ . Last recorded 2026-12-21.
-- **Facing Hunger Foodbank** (food bank, Huntington, WV). News report: “Facing Hunger Foodbank is one of the businesses in the area that will hire those with existing felonies on their records” Source: https://www.wvgazettemail.com/news/facing-hunger-foodbank-expansion-project-will-be-another-opportunity-to-hire-second-chance-workforce/article_27b34ddc-6174-534e-bcb3-a0edb5e86516.html . Last recorded 2026-12-21.
-- **Huntington Steel** (steel fabrication company, Huntington, WV). Employer page: “As a second-chance employer, we believe in helping people rebuild and succeed” Source: https://www.huntingtonsteel.com/careers/ . Last recorded 2026-12-21.
-- **Cornerstone Building Brands (via WDRI second-chance hiring pathway)** (building products manufacturer, Martinsburg, WV). Employer policy or program: “WDRI is proud to partner with Cornerstone Building Brands in Martinsburg, West Virginia” Source: https://wdri.org/forms . Last recorded 2026-12-21.
+- **Coalfield Development** (workforce development nonprofit, Huntington, WV). Third-party report: “Workforce programs are intentionally inclusive, with outreach that engages a broad range of applicants, including those facing employment barriers due to a criminal record.” Source: https://www.jff.org/idea/work-based-learning-framework/exemplars/ . Last recorded 2026-12-22.
+- **Facing Hunger Foodbank** (food bank, Huntington, WV). News report: “Facing Hunger Foodbank is one of the businesses in the area that will hire those with existing felonies on their records” Source: https://www.wvgazettemail.com/news/facing-hunger-foodbank-expansion-project-will-be-another-opportunity-to-hire-second-chance-workforce/article_27b34ddc-6174-534e-bcb3-a0edb5e86516.html . Last recorded 2026-12-22.
+- **Huntington Steel** (steel fabrication company, Huntington, WV). Employer page: “As a second-chance employer, we believe in helping people rebuild and succeed” Source: https://www.huntingtonsteel.com/careers/ . Last recorded 2026-12-22.
+- **Cornerstone Building Brands (via WDRI second-chance hiring pathway)** (building products manufacturer, Martinsburg, WV). Employer policy or program: “WDRI is proud to partner with Cornerstone Building Brands in Martinsburg, West Virginia” Source: https://wdri.org/forms . Last recorded 2026-12-22.
 
 ## Needs a check
 
-- **Solar Holler** (solar installation, Huntington, WV). Employer page: “Coalfield Development designs pre-apprenticeships and apprenticeships for people facing barriers to employment (including Substance Use Disorder, long-term unemployment, and justice-system involvement).” Source: https://www.solarholler.com/wp-content/uploads/2024/04/Act-Now-Training-Agreement-12623.docx.pdf . Last recorded 2026-12-21.
+- **Solar Holler** (solar installation, Huntington, WV). Employer page: “Coalfield Development designs pre-apprenticeships and apprenticeships for people facing barriers to employment (including Substance Use Disorder, long-term unemployment, and justice-system involvement).” Source: https://www.solarholler.com/wp-content/uploads/2024/04/Act-Now-Training-Agreement-12623.docx.pdf . Last recorded 2026-12-22.
 
 ## Past evidence
 

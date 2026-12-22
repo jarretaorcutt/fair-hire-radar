@@ -1,14 +1,14 @@
 # Fair chance jobs in Florida
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **The Jack Brewer Foundation** (health and reentry nonprofit, Plantation, FL). Employer page: “Most staff are former justice-involved fathers trained through the program, ensuring tailored case management and mentorship.” Source: https://thejackbrewerfoundation.org/postrelease/ . Last recorded 2026-12-21.
-- **Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program)** (thrift store, South Miami, FL). Employer page: “Dragonfly provides a first job post-prison through our employment training program.” Source: https://dragonflythrift.org/pages/about-us-1 . Last recorded 2026-12-21.
-- **Abe Brown Ministries** (faith-based workforce nonprofit, Tampa, FL). Employer policy or program: “inspHire has connected more than 1100 individuals with lived incarceration experience to meaningful employment through partnerships with 500+ businesses across Tampa Bay” Source: https://abebrown.org/insphire-become-a-business-partner/ . Last recorded 2026-12-21.
+- **The Jack Brewer Foundation** (health and reentry nonprofit, Plantation, FL). Employer page: “Most staff are former justice-involved fathers trained through the program, ensuring tailored case management and mentorship.” Source: https://thejackbrewerfoundation.org/postrelease/ . Last recorded 2026-12-22.
+- **Dragonfly Thrift Boutique (LEAP, Ladies Empowerment & Action Program)** (thrift store, South Miami, FL). Employer page: “Dragonfly provides a first job post-prison through our employment training program.” Source: https://dragonflythrift.org/pages/about-us-1 . Last recorded 2026-12-22.
+- **Abe Brown Ministries** (faith-based workforce nonprofit, Tampa, FL). Employer policy or program: “inspHire has connected more than 1100 individuals with lived incarceration experience to meaningful employment through partnerships with 500+ businesses across Tampa Bay” Source: https://abebrown.org/insphire-become-a-business-partner/ . Last recorded 2026-12-22.
 
 ## Needs a check
 

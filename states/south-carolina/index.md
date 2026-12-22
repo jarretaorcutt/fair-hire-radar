@@ -1,14 +1,14 @@
 # Fair chance jobs in South Carolina
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **Soteria at Work (Soteria CDC)** (employer network and job training, Greenville, SC). Employer policy or program: “Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training.” Source: https://www.soteriacdc.org/programs . Last recorded 2026-12-21.
-- **Turn90** (employer, North Charleston, SC). Employer page: “We intentionally hire people with the longest criminal records, violent charges, no work history” Source: https://turnninety.com/wp-content/uploads/2025/02/Issued-Audited-Financial-Statements-Turn-90-for-the-year-ended-December-31-2023.pdf . Last recorded 2026-12-21.
-- **JUMPSTART Landscaping (JUMPSTART SC)** (landscaping, Spartanburg, SC). Employer page: “One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed” Source: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc . Last recorded 2026-12-21.
+- **Soteria at Work (Soteria CDC)** (employer network and job training, Greenville, SC). Employer policy or program: “Soteria offers a network of employers who hire individuals with criminal backgrounds, and we also operate a social enterprise to offer job training.” Source: https://www.soteriacdc.org/programs . Last recorded 2026-12-22.
+- **Turn90** (employer, North Charleston, SC). Employer page: “We intentionally hire people with the longest criminal records, violent charges, no work history” Source: https://turnninety.com/wp-content/uploads/2025/02/Issued-Audited-Financial-Statements-Turn-90-for-the-year-ended-December-31-2023.pdf . Last recorded 2026-12-22.
+- **JUMPSTART Landscaping (JUMPSTART SC)** (landscaping, Spartanburg, SC). Employer page: “One of the greatest obstacles people face when transitioning out of prison is finding steady employment, and JUMPSTART Landscaping provides a way for individuals to be employed” Source: https://www.jumpstartvision.org/post/jumpstart-landscaping-premium-landscape-services-in-greenville-and-spartanburg-sc . Last recorded 2026-12-22.
 
 ## Needs a check
 

@@ -1,19 +1,19 @@
 # Fair chance jobs in Montana
 
-Updated December 21, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
-- **CM+E Construction LLC** (construction company, Billings, MT). News report: “while they give their employees a second chance, the company still holds them accountable and hopes to help change their lives around.” Source: https://www.kulr8.com/community/local-construction-company-keeps-doors-open-for-incarcerated-workforce/article_3c8f8c9a-0786-11ec-b751-07759f0dd601.html . Last recorded 2026-12-21.
-- **Flathead County** (county government, Kalispell, MT). Employer page: “A criminal conviction does not automatically disqualify an applicant from employment.” Source: https://flatheadcounty.gov/department-directory/human-resources/apply . Last recorded 2026-12-21.
-- **Missoula Interfaith Collaborative** (poverty relief and workforce nonprofit, Missoula, MT). Employer page: “laser-focused on addressing poverty among those with barriers to employment - such as previous incarceration, experiencing homelessness, or physical limitations” Source: https://www.missoulaworks.com/ . Last recorded 2026-12-21.
+- **CM+E Construction LLC** (construction company, Billings, MT). News report: “while they give their employees a second chance, the company still holds them accountable and hopes to help change their lives around.” Source: https://www.kulr8.com/community/local-construction-company-keeps-doors-open-for-incarcerated-workforce/article_3c8f8c9a-0786-11ec-b751-07759f0dd601.html . Last recorded 2026-12-22.
+- **Flathead County** (county government, Kalispell, MT). Employer page: “A criminal conviction does not automatically disqualify an applicant from employment.” Source: https://flatheadcounty.gov/department-directory/human-resources/apply . Last recorded 2026-12-22.
+- **Missoula Interfaith Collaborative** (poverty relief and workforce nonprofit, Missoula, MT). Employer page: “laser-focused on addressing poverty among those with barriers to employment - such as previous incarceration, experiencing homelessness, or physical limitations” Source: https://www.missoulaworks.com/ . Last recorded 2026-12-22.
 
 ## Needs a check
 
 - **Billings RV** (recreational vehicle dealership, Billings, MT). Employer page: “Conviction will not necessarily disqualify an applicant from employment.” Source: https://www.billingsrv.com/careers . Last recorded 2026-12-21.
-- **Jonas Sprinklers & Fertilization** (lawn sprinkler service company, Great Falls, MT). Employer page: “A criminal record or a conviction will not automatically bar employment” Source: https://jonassprinklers.com/join-our-team/ . Last recorded 2026-12-21.
+- **Jonas Sprinklers & Fertilization** (lawn sprinkler service company, Great Falls, MT). Employer page: “A criminal record or a conviction will not automatically bar employment” Source: https://jonassprinklers.com/join-our-team/ . Last recorded 2026-12-22.
 
 ## Past evidence
 
