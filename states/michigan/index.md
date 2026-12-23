@@ -6,12 +6,12 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **Spectrum E-Coat** (industrial coating services, Belding, MI). Employer page: “Being a second chance employer has given us the opportunity to employ some really driven individuals seeking to re-enter the workforce.” Source: https://specind.com/ . Last recorded 2026-12-22.
-- **Center for Employment Opportunities (CEO) Detroit** (reentry employment nonprofit, Detroit, MI). Employer page: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration” Source: https://www.ceoworks.org/locations/detroit . Last recorded 2026-12-22.
-- **Goodwill Industries of Greater Detroit (Green Works)** (electronics recycling, Detroit, MI). Employer page: “GGW provides a second chance for employees and trainees to redirect their own lives” Source: https://goodwillsgreenworks.com/jobs-volunteers . Last recorded 2026-12-22.
-- **Cascade Engineering** (manufacturing and engineering, Grand Rapids, MI). Employer page: “We believe in second chances. That's why Cascade Engineering actively hires returning citizens” Source: https://www.cascadeng.com/about/people/ . Last recorded 2026-12-22.
-- **Eastside Fish Fry & Grill** (restaurant and grill, Lansing, MI). Employer page: “he now employs and trains non-violent felons to pay it forward” Source: https://eastsidefishfry.com/ . Last recorded 2026-12-22.
-- **Center for Employment Opportunities (CEO) Pontiac** (reentry employment nonprofit, Pontiac, MI). Employer page: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration” Source: https://www.ceoworks.org/locations/pontiac . Last recorded 2026-12-22.
+- **Spectrum E-Coat** (industrial coating services, Belding, MI). Employer page: “Being a second chance employer has given us the opportunity to employ some really driven individuals seeking to re-enter the workforce.” Source: https://specind.com/ . Source date not listed. Checked 2026-12-22.
+- **Center for Employment Opportunities (CEO) Detroit** (reentry employment nonprofit, Detroit, MI). Employer page: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration” Source: https://www.ceoworks.org/locations/detroit . Source date not listed. Checked 2026-12-22.
+- **Goodwill Industries of Greater Detroit (Green Works)** (electronics recycling, Detroit, MI). Employer page: “GGW provides a second chance for employees and trainees to redirect their own lives” Source: https://goodwillsgreenworks.com/jobs-volunteers . Source date not listed. Checked 2026-12-22.
+- **Cascade Engineering** (manufacturing and engineering, Grand Rapids, MI). Employer page: “We believe in second chances. That's why Cascade Engineering actively hires returning citizens” Source: https://www.cascadeng.com/about/people/ . Source from 2026. Checked 2026-12-22.
+- **Eastside Fish Fry & Grill** (restaurant and grill, Lansing, MI). Employer page: “he now employs and trains non-violent felons to pay it forward” Source: https://eastsidefishfry.com/ . Source from 2026. Checked 2026-12-22.
+- **Center for Employment Opportunities (CEO) Pontiac** (reentry employment nonprofit, Pontiac, MI). Employer page: “provides immediate, effective, and comprehensive employment services exclusively to people recently released from incarceration” Source: https://www.ceoworks.org/locations/pontiac . Source date not listed. Checked 2026-12-22.
 
 ## Needs a check
 

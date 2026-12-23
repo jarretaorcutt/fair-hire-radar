@@ -112,6 +112,34 @@ def fmt(d):
     return f"{d:%B} {d.day}, {d.year}" if d else ""
 
 
+def source_date(s):
+    """The source's own date as (ISO, words): ("2019-10", "October 2019"). ("", "") when it has none.
+    A range gives its first year, so a source never looks newer than it is. A year from a copyright line or site footer says nothing about when the words were written."""
+    s = (s or "").strip()
+    if "\u00a9" in s or re.search(r"copyright|footer", s, re.I):
+        return "", ""
+    m = re.match(r"((?:19|20)\d\d)(?:-(\d\d))?(?:-(\d\d))?(?!\d)", s)
+    if not m:
+        for f in ("%B %d, %Y", "%b %d, %Y"):
+            try:
+                d = dt.datetime.strptime(s, f).date()
+                return d.isoformat(), fmt(d)
+            except ValueError:
+                pass
+        years = re.findall(r"(?:19|20)\d\d", s)
+        return (years[0], years[0]) if years else ("", "")
+    y, mo, day = m.groups()
+    try:
+        d = dt.date(int(y), int(mo or 1), int(day or 1))
+    except ValueError:
+        return y, y
+    return (d.isoformat(), fmt(d)) if day else (f"{y}-{mo}", f"{d:%B} {y}") if mo else (y, y)
+
+
+def source_words(e):
+    return f"Source from {e['source_date']}" if e["source_date"] else "Source date not listed"
+
+
 COVERAGE = {"private_and_public": "Private and government employers", "public_only": "Government jobs only", "none": "No statewide rule"}
 
 
@@ -178,7 +206,8 @@ def load(today):
         emps.append({"id": r["ledger_id"], "code": code, "employer": r["employer"].strip(), "place": place.strip(),
                      "source": SOURCES[r["evidence_type"]], "attempt": check.get("last_try", ""),
                      "result": check.get("last_result", ""), "kind": (kind or "employer").strip(), "status": status, "quote": r["quote"].strip(),
-                     "proof": r["evidence_url"].strip(), "evidence_date": r["evidence_date"][:10],
+                     "proof": r["evidence_url"].strip(), "evidence_date": source_date(r["evidence_date"])[0],
+                     "source_date": source_date(r["evidence_date"])[1],
                      "last": last, "due": max(parse_date(check.get("last_try")) or last, last) + dt.timedelta(days=7),
                      "first": first[r["ledger_id"]]})
     fp.write_text(json.dumps(dict(sorted(first.items())), indent=1) + "\n", encoding="utf-8")
@@ -269,7 +298,7 @@ def emp_card(e, today):
     label, cls = MARK[e["status"]]
     late = ' <span class="tag late">CHECK OVERDUE</span>' if e["due"] and e["due"] < today else ""
     link_text = "Original link (may be offline)" if e["status"] == "past" else "Open source"
-    stamp = "Last recorded" if e["status"] == "past" else "Source date on file"
+    stamp = "Last recorded" if e["status"] == "past" else "Checked"
     attempt = f" · Last attempt {e['attempt']}" if e["attempt"] else ""
     rep = report_link(f"{e['employer']} ({e['code']})", f"Listing {e['id']}: {page_url(e['code'], e['id'].lower())}\n\nWhat's wrong:\n")
     return f"""<li class="emp" id="{e['id'].lower()}">
@@ -277,7 +306,7 @@ def emp_card(e, today):
   <p class="place"><span class="tag {cls}">{label}</span>{late} {E(e['kind'])} · {E(e['place'])}</p>
   <p class="meta">{E(e['source'])} · Automated listing · No human review · Contact the business directly</p>
   <blockquote cite="{E(e['proof'])}">“{E(e['quote'])}”</blockquote>
-  <p class="meta"><a href="{E(e['proof'])}" rel="noopener" target="_blank">{link_text} &gt;</a><span>{stamp} {fmt(e['last'])}{attempt}</span><a class="report" href="{E(rep)}">Report publicly on GitHub</a> · Omit personal details</p>
+  <p class="meta"><a href="{E(e['proof'])}" rel="noopener" target="_blank">{link_text} &gt;</a><span>{E(source_words(e))} · {stamp} {fmt(e['last'])}{attempt}</span><a class="report" href="{E(rep)}">Report publicly on GitHub</a> · Omit personal details</p>
 </li>"""
 
 
@@ -437,7 +466,7 @@ def state_page(code, emps, res, today):
         if group is past:
             md += [PAST, ""]
         md += [f"- **{e['employer']}** ({e['kind']}, {e['place']}). {e['source']}: “{e['quote']}” "
-               f"Source: {e['proof']} . Last recorded {e['last']}." for e in group] or ["- No listings."]
+               f"Source: {e['proof']} . {source_words(e)}. {'Last recorded' if group is past else 'Checked'} {e['last']}." for e in group] or ["- No listings."]
     md += ["", "## First week home", ""] + [f"- {RES_LABEL[r['kind']]}: [{r['name']}]({r['url']}). {r['what']} Reviewed {r['checked']}." for r in resources]
     md += ["", f"## Do I check the box in {name}?", ""] + [f"- {t}" + (f" Source: {u}" if u else "") for t, u in law_lines(name, law)]
     md += ["", "## Tell an employer", ""] + [f"- [{t}]({u}): {d}" for t, u, d in NATIONAL]
@@ -695,7 +724,7 @@ def main():
             "employers": [{"id": e["id"], "state": e["code"], "state_name": NAMES[e["code"]], "employer": e["employer"],
                            "place": e["place"], "kind": e["kind"], "status": status_word[e["status"]], "quote": e["quote"],
                            "source_type": e["source"], "last_attempt": e["attempt"], "check_result": e["result"],
-                           "proof_url": e["proof"], "evidence_date": e["evidence_date"],
+                           "proof_url": e["proof"], "evidence_date": e["evidence_date"], "source_date": e["source_date"],
                            "last_checked": e["last"].isoformat() if e["last"] else "",
                            "next_check_due": e["due"].isoformat() if e["due"] else "", "first_listed": e["first"],
                            "page_url": page_url(e["code"], e["id"].lower())} for e in emps]}

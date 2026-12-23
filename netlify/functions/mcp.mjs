@@ -39,7 +39,7 @@ const TAG = { verified: "AUTOMATED LEAD", historical: "PAST EVIDENCE", needs_che
 function fmtEmp(e) {
   return `- ${e.employer} (${e.kind}, ${e.place}) [${TAG[e.status]}]\n` +
     `  ${e.source_type || "Source"}: “${e.quote}”\n  Link: ${e.proof_url}\n` +
-    `  Recorded ${e.last_checked || "unknown"} · first listed ${e.first_listed} · ${e.page_url}`;
+    `  ${e.source_date ? `Source from ${e.source_date}` : "Source date not listed"} · checked ${e.last_checked || "unknown"} · first listed ${e.first_listed} · ${e.page_url}`;
 }
 
 function paginate(rows, args, dflt) {

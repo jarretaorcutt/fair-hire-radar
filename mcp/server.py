@@ -68,7 +68,7 @@ def fmt_emp(e):
     tag = {"verified": "AUTOMATED LEAD", "historical": "PAST EVIDENCE", "needs_check": "NEEDS A CHECK"}[e["status"]]
     return (f"- {e['employer']} ({e['kind']}, {e['place']}) [{tag}]\n"
             f"  {e.get('source_type', 'Source')}: “{e['quote']}”\n  Link: {e['proof_url']}\n"
-            f"  Recorded {e['last_checked'] or 'unknown'} · first listed {e['first_listed']} · {e['page_url']}")
+            f"  {'Source from ' + e['source_date'] if e.get('source_date') else 'Source date not listed'} · checked {e['last_checked'] or 'unknown'} · first listed {e['first_listed']} · {e['page_url']}")
 
 
 def paginate(rows, args, default):

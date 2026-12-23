@@ -25,6 +25,17 @@ class EvidenceTests(unittest.TestCase):
             with patch.object(checker, "fetch", return_value=(200, text, "text/html")):
                 self.assertEqual(checker.check_listing(listing)[1], expected)
 
+    def test_source_date(self):
+        for raw, iso, words in [("2014", "2014", "2014"), ("2019-10", "2019-10", "October 2019"),
+                                ("2019-10-03", "2019-10-03", "October 3, 2019"), ("July 15, 2025", "2025-07-15", "July 15, 2025"),
+                                ("Nov 30, 2026", "2026-11-30", "November 30, 2026"), ("Fall 2025", "2025", "2025"),
+                                ("2026-02-26 (dated news item listed on the page)", "2026-02-26", "February 26, 2026"),
+                                ("2025-2026", "2025", "2025"), ("Spring 2024 to 2026", "2024", "2024"), ("", "", ""), ("\u00a9 2003-2026", "", ""),
+                                ("2026 (site footer)", "", ""), ("2026 (copyright footer only)", "", "")]:
+            self.assertEqual(build.source_date(raw), (iso, words), raw)
+        self.assertEqual(build.source_words({"source_date": "2014"}), "Source from 2014")
+        self.assertEqual(build.source_words({"source_date": ""}), "Source date not listed")
+
     def test_expired_posting(self):
         listing = {"quote": self.quote, "evidence_url": "https://example.org/", "evidence_type": "job_posting"}
         for text, expected in [("This job has expired. " + self.quote, "expired_notice"),  # notice may be another job's

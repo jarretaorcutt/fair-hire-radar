@@ -6,14 +6,19 @@ Automated search and weekly updates. No human has checked these listings. A lead
 
 ## Automated leads
 
-- **Goodwill Industries of Wyoming** (nonprofit thrift stores and job training, Cheyenne, WY). Employer page: “Goodwill Wyoming also offers many community services to include foster youth, adoption efforts, senior worker employment opportunities, second chance efforts for returning citizens, partnership programs with other non-profits and so much more!” Source: https://www.goodwillwy.org/about-us.html . Last recorded 2026-12-22.
-- **HireQuest Direct Cheyenne** (staffing agency, Cheyenne, WY). Employer page: “Second-chance employer that considers qualified applicants with certain felony backgrounds” Source: https://hirequestdirect.com/jobs/cheyenne-production-2/ . Last recorded 2026-12-22.
-- **Union Pacific Railroad** (railroad, Cheyenne, WY). Employer policy or program: “Union Pacific is a Proud Second Chance Employer” Source: https://up.jobs/content/Why-Work-Here/?locale=en_US . Last recorded 2026-12-22.
-- **Pirate Ship** (employer, Jackson, WY). Employer page: “Pirate Ship is all about second chances! We proudly consider qualified applicants with prior arrest or conviction records.” Source: https://job-boards.greenhouse.io/pirateship/jobs/4637000007 . Last recorded 2026-12-22.
+- **Altria Group Distribution Company** (Tobacco sales and distribution, Cheyenne, WY). Job posting: “We are committed to providing individuals with criminal records, including formerly incarcerated individuals and individuals with conviction records, a fair chance at employment.” Source: https://careers.altria.com/job/Sales-Manager-Cheyenne%2C-WY/2437-en_US/ . Source date not listed. Checked 2026-12-22.
+- **Goodwill Industries of Wyoming** (nonprofit thrift stores and job training, Cheyenne, WY). Employer page: “Goodwill Wyoming also offers many community services to include foster youth, adoption efforts, senior worker employment opportunities, second chance efforts for returning citizens, partnership programs with other non-profits and so much more!” Source: https://www.goodwillwy.org/about-us.html . Source date not listed. Checked 2026-12-22.
+- **HireQuest Direct Cheyenne** (staffing agency, Cheyenne, WY). Employer page: “Second-chance employer that considers qualified applicants with certain felony backgrounds” Source: https://hirequestdirect.com/jobs/cheyenne-production-2/ . Source from November 5, 2026. Checked 2026-12-22.
+- **Union Pacific Railroad** (railroad, Cheyenne, WY). Employer policy or program: “Union Pacific is a Proud Second Chance Employer” Source: https://up.jobs/content/Why-Work-Here/?locale=en_US . Source date not listed. Checked 2026-12-22.
+- **Broken Link Energy** (Oilfield rig moving and trucking, Gillette, WY). Job posting: “People with a criminal record are encouraged to apply” Source: https://energyjobfinder.com/job/truck-pusher/ . Source from December 8, 2026. Checked 2026-12-22.
+- **LongShot Fabrication and Repair** (Machine shop and fabrication, Gillette, WY). Job posting: “People with a criminal record are encouraged to apply” Source: https://workhands.com/organizations/longshot-fabrication-and-repair/openings/machinist-machinist-apprentice . Source from October 14, 2026. Checked 2026-12-22.
+- **Pirate Ship** (employer, Jackson, WY). Employer page: “Pirate Ship is all about second chances! We proudly consider qualified applicants with prior arrest or conviction records.” Source: https://job-boards.greenhouse.io/pirateship/jobs/4637000007 . Source from January 29, 2025. Checked 2026-12-22.
+- **Mr. D's Food Center** (Independent grocery store, Lander, WY). News report: “We’re one of the few businesses that hire felons in Fremont County.” Source: https://dailyyonder.com/people-you-meet-the-motherway-family-and-mr-ds-food-center/2022/01/14/ . Source from January 14, 2022. Checked 2026-12-22.
+- **Mydland Market** (Restaurant and market, Sheridan, WY). Job posting: “People with a criminal record are encouraged to apply” Source: https://www.collective.work/jobs/en/line-cook-cmxxlhw5u1cnv01n6bpex90io-wojz . Source from December 21, 2026. Checked 2026-12-22.
 
 ## Needs a check
 
-- **Hospice of Laramie** (hospice care, Laramie, WY). News report: “When Climb introduced Heidi to an opportunity at Hospice of Laramie, she knew it was the perfect match.” Source: https://climbwyoming.org/progressreport2025/ . Last recorded 2026-12-22.
+- **Hospice of Laramie** (hospice care, Laramie, WY). News report: “When Climb introduced Heidi to an opportunity at Hospice of Laramie, she knew it was the perfect match.” Source: https://climbwyoming.org/progressreport2025/ . Source from 2025. Checked 2026-12-22.
 
 ## Past evidence
 
@@ -44,7 +49,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in Wyoming?
 
-Start with these automated leads: Goodwill Industries of Wyoming, HireQuest Direct Cheyenne, Union Pacific Railroad, Pirate Ship. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: Altria Group Distribution Company, Goodwill Industries of Wyoming, HireQuest Direct Cheyenne, Union Pacific Railroad, Broken Link Energy, LongShot Fabrication and Repair and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in Wyoming?
 

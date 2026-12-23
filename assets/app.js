@@ -69,7 +69,8 @@
     const link = el("a", null, r.status === "historical" ? "Original link (may be offline)" : "Open source >");
     link.href = r.proof_url; link.rel = "noopener noreferrer"; link.target = "_blank";
     meta.append(link, el("span", "src", host(r.proof_url)),
-      el("span", "dates", "Last recorded " + fmtDate(r.last_checked)),
+      el("span", "dates", (r.source_date ? "Source from " + r.source_date : "Source date not listed") + " · " +
+        (r.status === "historical" ? "Last recorded " : "Checked ") + fmtDate(r.last_checked)),
       el("span", null, "Automated · No human review · Contact the business directly"));
     a.append(meta);
     return a;
