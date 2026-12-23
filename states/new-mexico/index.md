@@ -1,15 +1,22 @@
 # Fair chance jobs in New Mexico
 
-Updated December 22, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
+Updated December 23, 2026 by Fair Hire Radar (https://fair-hire-radar.netlify.app/), a project by Jarret Orcutt (https://jarretaorcutt.github.io/).
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ## Automated leads
 
+- **All Around Forestry LLC** (forestry thinning and wildfire work, Albuquerque, NM). News report: “All Around Forestry has six employees, all of whom worked through the same program, and the co-founders have encouraged other former inmates to apply.” Source: https://goodmorningamerica.com/news/story/inmates-start-forestry-company-working-firefighters-prison-69047697 . Source from 2020. Checked 2026-12-23.
+- **Bernalillo County** (county government, Albuquerque, NM). Third-party report: “places people in need of a “second chance,” including homeless and justice-involved individuals, into job positions in four county departments over the course of a year.” Source: https://naco.org/news/participants-get-second-chance-training-county-jobs . Source from October 21, 2024. Checked 2026-12-23.
 - **Fathers Building Futures** (reentry job training nonprofit, Albuquerque, NM). News report: “It's paid on-the-job training, it's part-time temporary employment, 25 hours a week, $15 an hour.” Source: https://www.abqjournal.com/good-news/fathers-building-futures-help-ex-cons-rebuild-their-lives/565855 . Source from January 4, 2024. Checked 2026-12-22.
+- **JPMorganChase** (banking and financial services, Albuquerque, NM). Employer page: “Nearly 10% of JPMorganChase U.S. hires over the past 5 years had a prior record with no bearing on their roles.” Source: https://www.jpmorganchase.com/impact/careers-and-skills/second-chance-agenda . Source date not listed. Checked 2026-12-23.
+- **La Plazita Institute** (nonprofit farm and community programs, Albuquerque, NM). News report: “The farm program originated as a way to give system-impacted or previously incarcerated people an opportunity to put some money in their pockets” Source: https://www.ediblenm.com/from-the-street-to-kitchen/ . Source date not listed. Checked 2026-12-23.
 - **New Mexico Reentry Center (social enterprise print shop)** (reentry nonprofit social enterprise, Albuquerque, NM). Job posting: “Justice-impacted applicants encouraged; training provided” Source: https://nmreentrycenter.org/app3 . Source date not listed. Checked 2026-12-22.
 - **PESCO** (pipefitting and industrial fabrication company, Farmington, NM). Employer page: “It was only four days after his release from prison that Pedro began his career at PESCO.” Source: https://www.pescoinc.biz/employee-spotlight-pedro-stevens . Source from November 8, 2022. Checked 2026-12-22.
 - **Edifice (Structures with Character)** (portable building and shed manufacturer, Las Cruces, NM). News report: “We’ve had a few of these guys and, so far, they have been very good experiences.” Source: https://shedbusinessjournal.com/building-up-in-the-southwest/ . Source from February 19, 2025. Checked 2026-12-22.
+- **Goodwill Industries of New Mexico** (nonprofit thrift retail and workforce, New Mexico (statewide)). Job posting: “GINM is a second chance employer offering cross training in different departments and advancement opportunities.” Source: https://simplify.jobs/p/5fc983bc-d512-4dbb-9841-f1e6cb35bd44/Retail-Associate . Source from August 23, 2025. Checked 2026-12-23.
+- **New Mexico Forestry Division (EMNRD)** (state forestry and wildland firefighting, New Mexico (statewide)). Government or program list: “Many former inmates have gone on to work as wildland firefighters for the Forestry Division after serving their time.” Source: https://www.emnrd.nm.gov/sfd/contact-us/inmate-work-camp-iwc/ . Source date not listed. Checked 2026-12-23.
+- **Union Pacific Railroad** (freight railroad, New Mexico (statewide)). Employer page: “why Union Pacific is involved in Second Chance Hiring – the practice of hiring individuals with a criminal record.” Source: https://www.up.com/news/service/second-chance-hiring-it-220713 . Source from July 13, 2022. Checked 2026-12-23.
 - **Escondido** (restaurant, Santa Fe, NM). News report: “I want my employees to have criminal backgrounds,” Source: https://www.santafenewmexican.com/news/business/fernando-ruizs-escondido-restaurant-now-serving-classic-dishes-and-second-chances/article_00636d86-58cd-11ef-8289-f758ecdf0bef.html . Source from August 19, 2024. Checked 2026-12-22.
 - **Urban Alchemy (Santa Fe, Agape House)** (nonprofit social enterprise, Santa Fe, NM). News report: “The nonprofit, which primarily hires people who have been incarcerated” Source: https://www.santafenewmexican.com/news/local_news/for-employees-urban-alchemy-presence-in-santa-fe-a-boon/article_25b4edcb-7335-4a0f-9d67-dc54c27ccdac.html . Source from March 22, 2026. Checked 2026-12-22.
 
@@ -45,7 +52,7 @@ Each of these employers said in public, at some point, that it hires or welcomes
 
 ### Where can I start my job search in New Mexico?
 
-Start with these automated leads: Fathers Building Futures, New Mexico Reentry Center (social enterprise print shop), PESCO, Edifice (Structures with Character), Escondido, Urban Alchemy (Santa Fe, Agape House). Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
+Start with these automated leads: All Around Forestry LLC, Bernalillo County, Fathers Building Futures, JPMorganChase, La Plazita Institute, New Mexico Reentry Center (social enterprise print shop) and more. Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
 ### Do I have to check the box about my record on a job application in New Mexico?
 

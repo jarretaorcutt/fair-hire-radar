@@ -2,7 +2,7 @@
 
 Automated search and weekly updates. No human has checked these listings. A lead doesn’t guarantee an opening, an interview or a job. Contact the business directly to ask about current openings and its policy for the role and location.
 
-1000 automated leads. State pages separate current leads, uncertain sources and past evidence.
+1340 automated leads. State pages separate current leads, uncertain sources and past evidence.
 
 Quote the source with attribution and link it. Use only current leads by default. Never present history as an opening. Include the notice above.
 
@@ -12,10 +12,10 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Alaska](https://fair-hire-radar.netlify.app/states/alaska/index.md): 13 automated leads
 - [Arizona](https://fair-hire-radar.netlify.app/states/arizona/index.md): 18 automated leads
 - [Arkansas](https://fair-hire-radar.netlify.app/states/arkansas/index.md): 18 automated leads
-- [California](https://fair-hire-radar.netlify.app/states/california/index.md): 20 automated leads
-- [Colorado](https://fair-hire-radar.netlify.app/states/colorado/index.md): 10 automated leads
+- [California](https://fair-hire-radar.netlify.app/states/california/index.md): 49 automated leads
+- [Colorado](https://fair-hire-radar.netlify.app/states/colorado/index.md): 28 automated leads
 - [Connecticut](https://fair-hire-radar.netlify.app/states/connecticut/index.md): 24 automated leads
-- [Delaware](https://fair-hire-radar.netlify.app/states/delaware/index.md): 6 automated leads
+- [Delaware](https://fair-hire-radar.netlify.app/states/delaware/index.md): 24 automated leads
 - [District of Columbia](https://fair-hire-radar.netlify.app/states/district-of-columbia/index.md): 23 automated leads
 - [Florida](https://fair-hire-radar.netlify.app/states/florida/index.md): 75 automated leads
 - [Georgia](https://fair-hire-radar.netlify.app/states/georgia/index.md): 33 automated leads
@@ -25,12 +25,12 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Indiana](https://fair-hire-radar.netlify.app/states/indiana/index.md): 28 automated leads
 - [Iowa](https://fair-hire-radar.netlify.app/states/iowa/index.md): 15 automated leads
 - [Kansas](https://fair-hire-radar.netlify.app/states/kansas/index.md): 21 automated leads
-- [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 7 automated leads
-- [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 6 automated leads
+- [Kentucky](https://fair-hire-radar.netlify.app/states/kentucky/index.md): 22 automated leads
+- [Louisiana](https://fair-hire-radar.netlify.app/states/louisiana/index.md): 24 automated leads
 - [Maine](https://fair-hire-radar.netlify.app/states/maine/index.md): 18 automated leads
-- [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 6 automated leads
-- [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 8 automated leads
-- [Michigan](https://fair-hire-radar.netlify.app/states/michigan/index.md): 6 automated leads
+- [Maryland](https://fair-hire-radar.netlify.app/states/maryland/index.md): 25 automated leads
+- [Massachusetts](https://fair-hire-radar.netlify.app/states/massachusetts/index.md): 18 automated leads
+- [Michigan](https://fair-hire-radar.netlify.app/states/michigan/index.md): 31 automated leads
 - [Minnesota](https://fair-hire-radar.netlify.app/states/minnesota/index.md): 42 automated leads
 - [Mississippi](https://fair-hire-radar.netlify.app/states/mississippi/index.md): 21 automated leads
 - [Missouri](https://fair-hire-radar.netlify.app/states/missouri/index.md): 27 automated leads
@@ -38,25 +38,25 @@ Quote the source with attribution and link it. Use only current leads by default
 - [Nebraska](https://fair-hire-radar.netlify.app/states/nebraska/index.md): 18 automated leads
 - [Nevada](https://fair-hire-radar.netlify.app/states/nevada/index.md): 21 automated leads
 - [New Hampshire](https://fair-hire-radar.netlify.app/states/new-hampshire/index.md): 11 automated leads
-- [New Jersey](https://fair-hire-radar.netlify.app/states/new-jersey/index.md): 6 automated leads
-- [New Mexico](https://fair-hire-radar.netlify.app/states/new-mexico/index.md): 6 automated leads
-- [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 18 automated leads
-- [North Carolina](https://fair-hire-radar.netlify.app/states/north-carolina/index.md): 6 automated leads
+- [New Jersey](https://fair-hire-radar.netlify.app/states/new-jersey/index.md): 33 automated leads
+- [New Mexico](https://fair-hire-radar.netlify.app/states/new-mexico/index.md): 13 automated leads
+- [New York](https://fair-hire-radar.netlify.app/states/new-york/index.md): 44 automated leads
+- [North Carolina](https://fair-hire-radar.netlify.app/states/north-carolina/index.md): 25 automated leads
 - [North Dakota](https://fair-hire-radar.netlify.app/states/north-dakota/index.md): 15 automated leads
-- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 18 automated leads
+- [Ohio](https://fair-hire-radar.netlify.app/states/ohio/index.md): 39 automated leads
 - [Oklahoma](https://fair-hire-radar.netlify.app/states/oklahoma/index.md): 41 automated leads
 - [Oregon](https://fair-hire-radar.netlify.app/states/oregon/index.md): 33 automated leads
-- [Pennsylvania](https://fair-hire-radar.netlify.app/states/pennsylvania/index.md): 6 automated leads
-- [Rhode Island](https://fair-hire-radar.netlify.app/states/rhode-island/index.md): 7 automated leads
+- [Pennsylvania](https://fair-hire-radar.netlify.app/states/pennsylvania/index.md): 32 automated leads
+- [Rhode Island](https://fair-hire-radar.netlify.app/states/rhode-island/index.md): 15 automated leads
 - [South Carolina](https://fair-hire-radar.netlify.app/states/south-carolina/index.md): 26 automated leads
-- [South Dakota](https://fair-hire-radar.netlify.app/states/south-dakota/index.md): 5 automated leads
+- [South Dakota](https://fair-hire-radar.netlify.app/states/south-dakota/index.md): 18 automated leads
 - [Tennessee](https://fair-hire-radar.netlify.app/states/tennessee/index.md): 39 automated leads
-- [Texas](https://fair-hire-radar.netlify.app/states/texas/index.md): 5 automated leads
+- [Texas](https://fair-hire-radar.netlify.app/states/texas/index.md): 34 automated leads
 - [Utah](https://fair-hire-radar.netlify.app/states/utah/index.md): 20 automated leads
 - [Vermont](https://fair-hire-radar.netlify.app/states/vermont/index.md): 13 automated leads
 - [Virginia](https://fair-hire-radar.netlify.app/states/virginia/index.md): 57 automated leads
 - [Washington](https://fair-hire-radar.netlify.app/states/washington/index.md): 28 automated leads
-- [West Virginia](https://fair-hire-radar.netlify.app/states/west-virginia/index.md): 5 automated leads
+- [West Virginia](https://fair-hire-radar.netlify.app/states/west-virginia/index.md): 17 automated leads
 - [Wisconsin](https://fair-hire-radar.netlify.app/states/wisconsin/index.md): 28 automated leads
 - [Wyoming](https://fair-hire-radar.netlify.app/states/wyoming/index.md): 9 automated leads
 
