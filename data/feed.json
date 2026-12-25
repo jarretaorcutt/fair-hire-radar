@@ -1,7 +1,7 @@
 {
  "name": "Fair Hire Radar",
  "site": "https://fair-hire-radar.netlify.app/",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "author": {
   "@type": "Person",
   "name": "Jarret Orcutt",
@@ -2575,10 +2575,10 @@
    "code": "SD",
    "name": "South Dakota",
    "url": "https://fair-hire-radar.netlify.app/states/south-dakota/",
-   "verified": 18,
+   "verified": 19,
    "historical": 0,
    "needs_check": 0,
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "resources": [
     {
      "kind": "reentry",
@@ -30330,6 +30330,26 @@
    "next_check_due": "2026-12-30",
    "first_listed": "2026-12-23",
    "page_url": "https://fair-hire-radar.netlify.app/states/west-virginia/#fce-1374"
+  },
+  {
+   "id": "FCE-1375",
+   "state": "SD",
+   "state_name": "South Dakota",
+   "employer": "Metal Craft Industries",
+   "place": "Baltic, SD",
+   "kind": "metal manufacturing",
+   "status": "verified",
+   "quote": "the former inmates who now work for his new shop near Baltic",
+   "source_type": "News report",
+   "last_attempt": "",
+   "check_result": "",
+   "proof_url": "https://southdakotasearchlight.com/2024/09/27/private-employers-say-they-were-pushed-out-of-state-prisons/",
+   "evidence_date": "2024-09-27",
+   "source_date": "September 27, 2024",
+   "last_checked": "2026-12-24",
+   "next_check_due": "2026-12-31",
+   "first_listed": "2026-12-24",
+   "page_url": "https://fair-hire-radar.netlify.app/states/south-dakota/#fce-1375"
   }
  ],
  "history": [
